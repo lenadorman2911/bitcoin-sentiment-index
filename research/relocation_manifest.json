@@ -1,0 +1,62 @@
+[
+  {
+    "stage": "fixed_weight_crisis_2026_11_30",
+    "original_script_sha256": "4dd8d68757865612653d91ba3d2506a8a7a7f6781593b908837b79f98111f1c0",
+    "relocated_script_sha256": "003fae92e1674d3174b482132a351b732afac213e48a11125479ffde5d1a1f15",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "investment_extension_2026_11_30",
+    "original_script_sha256": "6c434982ab72c1300aa25f3257cc4a9f2bc3474ccf8f62dc4a0e93a745649028",
+    "relocated_script_sha256": "0e1c8b35162a69306e2bd3585eaee377a1c039c20f179b8b9607bd2c89a8139a",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "systematic_crisis_2026_11_30",
+    "original_script_sha256": "8204320c2ac9544367c19151597498318ee5fa2497f1c7cc4061d145500f75f0",
+    "relocated_script_sha256": "00dad3c03603d808414808608da7fd9ed4f3cb53f347325503b544368acfc93e",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "weight_stability_2026_11_30",
+    "original_script_sha256": "4aab3cd037e7065fa7e16acec8d7f3cd92a8b7b9f1b06827389d2125a134f8ec",
+    "relocated_script_sha256": "80e60d8952f2b0b1db929a2eb688e091c27dcdfc85131cb7521a3c649a9364d8",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "coverage_missingness_2026_11_30",
+    "original_script_sha256": "9bfd265435e4d54d1178af2e96ee78272df7b069b3fae25a3a2e7b9a20671a42",
+    "relocated_script_sha256": "e76aaae05a5df3a73b7e7622d409309b1666e094951144cc9e74ce141a702c3d",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "directional_index_2026_12_01",
+    "original_script_sha256": "b7b82532750b1ea1fc73718ca83ef81f196dd772fcb759a8b27b972114b94441",
+    "relocated_script_sha256": "c3114212c672e2709981a977d20cd5826cd810646d6c44a1542d665f8b70232d",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "forward_returns_2026_12_01",
+    "original_script_sha256": "0e3a09bc73e0352520121e5f446c04b7ba061ef2eb8301be9397c28be6467a63",
+    "relocated_script_sha256": "80d040ada153347c79c473ebc20bfce4967833e827e174f032ccc6f6aa14566f",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "sample_regime_2026_12_01",
+    "original_script_sha256": "42089fb05ea4312351dce7a5b8b77c14c238ddc0f59bac8b2bb0f91a4bed5521",
+    "relocated_script_sha256": "8346e253ca142e8e051d113bf879c03c207bf694e5158730b07a052aaea58f68",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "remaining_diagnostics_2026_12_01",
+    "original_script_sha256": "3523c3acfde2a0fab66de62caefd3d1dd111e2d72c97905d1275e53ab4486505",
+    "relocated_script_sha256": "a8d50d3f3d721f4d268fa351b07e0af7c09a9d5c4aa4e5a0c4ceeb32b0ff4e4f",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  },
+  {
+    "stage": "source_checks_2026_12_01",
+    "original_script_sha256": "fa2ce7bf2a72fe081f55ff00fe9ad88446d91579f80223f63306ad82c017ada5",
+    "relocated_script_sha256": "e6c0c6861933be0f41d6fd558dcc5f8a386a1069e8cd93016f64c04879ef01e4",
+    "changes": "Explicit portable paths; no network retrieval; omit platform-specific PNG rendering. Remaining diagnostics excludes commercial-provider identity and vintage sub-blocks. Numerical formulas retained."
+  }
+]

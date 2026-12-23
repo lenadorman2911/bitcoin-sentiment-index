@@ -1,0 +1,7 @@
+{
+  "sofr_sha256": "3ae04832f3e9e873b53ce00d613712069e8547f0fe65485ec25318df2a402dd0",
+  "sofr_source": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2024-12-01&endDate=2026-08-26",
+  "source_snapshot_manifest_sha256": "38b4fae15f745b1b30bc3653da368d4060130ed8ada05df90da42b29faeba77f",
+  "retained_usdt_sha256": "92faf3cbaa1539ee3d8a57c041a7a98bd5fd0317cb80941883190d572eb9992b",
+  "policy": "Supply authorized frozen responses explicitly. Do not silently download a different vintage. These external responses and retained raw share data are not bundled."
+}

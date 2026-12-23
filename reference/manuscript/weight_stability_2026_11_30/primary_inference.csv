@@ -1,0 +1,41 @@
+config_id,specification,window,comparison,index_a,index_b,difference,ci_lower,ci_upper,p_two_sided,valid_draws,bootstrap_draws,block_days,holm_p_40
+full_w7_expanded_q90,Full,7,Original mixed change,CW global,EW equal families,-0.004133267001606267,-0.05306518378997661,0.03718534595341249,0.8676,4999,4999,60,1.0
+full_w7_expanded_q90,Full,7,Equal-family control,CW equal families,EW equal families,-0.03214679111785557,-0.07895461480590456,0.015281223922654519,0.1944,4999,4999,60,1.0
+full_w7_expanded_q90,Full,7,Matched-CW-family control,CW global,EW matched CW families,-0.05203496857702107,-0.10917440848852299,0.012472900300317367,0.099,4999,4999,60,1.0
+full_w7_expanded_q90,Full,7,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.015752124990102118,-0.039942774422066674,0.009277659651472637,0.22,4999,4999,60,1.0
+full_w7_expanded_q90,Full,7,Change in family allocation,CW equal families,CW global,-0.0280135241162493,-0.05743086611284369,0.0022124157439611567,0.0662,4999,4999,60,1.0
+full_w30_expanded_q90,Full,30,Original mixed change,CW global,EW equal families,-0.0011841454376682325,-0.06690024228648903,0.0668218938271008,0.9746,4999,4999,60,1.0
+full_w30_expanded_q90,Full,30,Equal-family control,CW equal families,EW equal families,-0.051298944031904936,-0.12362734074824477,0.024258400315515245,0.1726,4999,4999,60,1.0
+full_w30_expanded_q90,Full,30,Matched-CW-family control,CW global,EW matched CW families,-0.037043934567496356,-0.12006953468892678,0.05543079082687144,0.4148,4999,4999,60,1.0
+full_w30_expanded_q90,Full,30,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.02261417042837141,-0.05661829273828884,0.01312163896048528,0.2042,4999,4999,60,1.0
+full_w30_expanded_q90,Full,30,Change in family allocation,CW equal families,CW global,-0.050114798594236704,-0.07797888048261051,-0.01996114351391742,0.0016,4999,4999,60,0.0608
+full_w60_expanded_q90,Full,60,Original mixed change,CW global,EW equal families,-0.07448048174987781,-0.1579146557287798,0.007398961967609325,0.0828,4999,4999,60,1.0
+full_w60_expanded_q90,Full,60,Equal-family control,CW equal families,EW equal families,-0.10832042905338779,-0.17979967478175318,-0.031170062225702115,0.0038,4999,4999,60,0.1254
+full_w60_expanded_q90,Full,60,Matched-CW-family control,CW global,EW matched CW families,-0.10030108560468565,-0.1837849904772804,-0.010604121432427487,0.0224,4999,4999,60,0.5824
+full_w60_expanded_q90,Full,60,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.043802435584015365,-0.07619820166125162,-0.009660841322146613,0.0088,4999,4999,60,0.2464
+full_w60_expanded_q90,Full,60,Change in family allocation,CW equal families,CW global,-0.033839947303509976,-0.0692190621924811,0.0017352094131657836,0.0632,4999,4999,60,1.0
+full_w90_expanded_q90,Full,90,Original mixed change,CW global,EW equal families,-0.07354746075164481,-0.17100730518918944,0.013850285777576963,0.1236,4999,4999,60,1.0
+full_w90_expanded_q90,Full,90,Equal-family control,CW equal families,EW equal families,-0.11683261032295106,-0.19445433658622183,-0.03689610256119745,0.0036,4999,4999,60,0.1224
+full_w90_expanded_q90,Full,90,Matched-CW-family control,CW global,EW matched CW families,-0.10053738942249646,-0.19653553974821655,-0.0050371797752869745,0.0396,4999,4999,60,0.7524000000000001
+full_w90_expanded_q90,Full,90,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.04785302818539772,-0.0844609841030741,-0.011332845473851475,0.0088,4999,4999,60,0.2464
+full_w90_expanded_q90,Full,90,Change in family allocation,CW equal families,CW global,-0.04328514957130625,-0.09239390910303376,0.005911689051067829,0.0866,4999,4999,60,1.0
+reduced_w7_expanded_q90,Reduced,7,Original mixed change,CW global,EW equal families,-0.03667331364828111,-0.08466043372457385,0.015549449656424541,0.1612,4999,4999,60,1.0
+reduced_w7_expanded_q90,Reduced,7,Equal-family control,CW equal families,EW equal families,-0.06921815863364678,-0.1280355183377021,-0.005073292968067064,0.0234,4999,4999,60,0.5824
+reduced_w7_expanded_q90,Reduced,7,Matched-CW-family control,CW global,EW matched CW families,-0.07944149231332057,-0.14536462277481868,-0.006393359488627169,0.0226,4999,4999,60,0.5824
+reduced_w7_expanded_q90,Reduced,7,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.0332698828057556,-0.06293175177569209,-0.0002734370326771472,0.0344,4999,4999,60,0.7348
+reduced_w7_expanded_q90,Reduced,7,Change in family allocation,CW equal families,CW global,-0.03254484498536567,-0.06337110309744924,-0.0027032980143947465,0.0348,4999,4999,60,0.7348
+reduced_w30_expanded_q90,Reduced,30,Original mixed change,CW global,EW equal families,-0.045124737243879914,-0.1264674010895066,0.03462300038325385,0.2912,4999,4999,60,1.0
+reduced_w30_expanded_q90,Reduced,30,Equal-family control,CW equal families,EW equal families,-0.09225368207031528,-0.17504043743863018,-0.004405144573884061,0.0334,4999,4999,60,0.7348
+reduced_w30_expanded_q90,Reduced,30,Matched-CW-family control,CW global,EW matched CW families,-0.09462703679173018,-0.20079996258397803,0.01873267341486153,0.097,4999,4999,60,1.0
+reduced_w30_expanded_q90,Reduced,30,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.040178653938883896,-0.07611354475727213,-0.0027038047736761303,0.0306,4999,4999,60,0.7038
+reduced_w30_expanded_q90,Reduced,30,Change in family allocation,CW equal families,CW global,-0.04712894482643537,-0.08034197411151515,-0.01618688776561231,0.0056,4999,4999,60,0.1624
+reduced_w60_expanded_q90,Reduced,60,Original mixed change,CW global,EW equal families,-0.17914485082713577,-0.3096382488998331,-0.04131520284086642,0.0054,4999,4999,60,0.162
+reduced_w60_expanded_q90,Reduced,60,Equal-family control,CW equal families,EW equal families,-0.18904390714052421,-0.31235673626593025,-0.04484550155304355,0.0038,4999,4999,60,0.1254
+reduced_w60_expanded_q90,Reduced,60,Matched-CW-family control,CW global,EW matched CW families,-0.22714545286455,-0.38041044731220075,-0.052511725843648535,0.0042,4999,4999,60,0.13019999999999998
+reduced_w60_expanded_q90,Reduced,60,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.0850681270757313,-0.13923696794701948,-0.02427399968828241,0.0032,4999,4999,60,0.11520000000000001
+reduced_w60_expanded_q90,Reduced,60,Change in family allocation,CW equal families,CW global,-0.009899056313388443,-0.045644467882813,0.02432687208866956,0.5804,4999,4999,60,1.0
+reduced_w90_expanded_q90,Reduced,90,Original mixed change,CW global,EW equal families,-0.1943147929071884,-0.33071191356625734,-0.06128263695630291,0.0034,4999,4999,60,0.119
+reduced_w90_expanded_q90,Reduced,90,Equal-family control,CW equal families,EW equal families,-0.2035072783139066,-0.31703978114472475,-0.0766292248571054,0.001,4999,4999,60,0.04
+reduced_w90_expanded_q90,Reduced,90,Matched-CW-family control,CW global,EW matched CW families,-0.2610371748887284,-0.4159771467366434,-0.0975561476498682,0.001,4999,4999,60,0.04
+reduced_w90_expanded_q90,Reduced,90,50% shrinkage control,Shrunk CW equal families,EW equal families,-0.08935084383398373,-0.14458433276863356,-0.032177734268781,0.0018,4999,4999,60,0.06659999999999999
+reduced_w90_expanded_q90,Reduced,90,Change in family allocation,CW equal families,CW global,-0.009192485406718215,-0.06193220796998108,0.03923763559221008,0.73,4999,4999,60,1.0

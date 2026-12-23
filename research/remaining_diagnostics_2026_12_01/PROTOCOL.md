@@ -1,0 +1,47 @@
+# Commercial-series identity, persistence and downside-volatility sensitivity
+
+Exploratory follow-up to the completed stages. Fix these definitions before examining the new outcomes. Keep original files, earlier analytical outputs, Word documents and GitHub unchanged. Preserve source hashes and provenance. The archive ends 26 August 2026.
+
+## Commercial records
+
+Read the provider files identified by the existing comparison script in Desktop/python_index_project/scripts/compare_all_fgi_indices.py. This stage does not run the collectors or overwrite their outputs. Include Alternative.me, CoinMarketCap, CFGI.io, CoinStats, BitDegree, CoinCodex, BTCTools, Bitcoin Magazine Pro, Adalytica, Milk Road and Binance Square. CNN and its VIX component are separate non-crypto comparators. Retain CoinGlass chart-extracted scores as approximate diagnostics only, never as independently verified provider observations. Do not substitute the separate chart-extracted BTC price file for its sentiment series.
+
+Apply the documented explicit date conventions. Reject conflicting same-day values. Collapse only identical same-day duplicates with a recorded count. Exclude missing/nonfinite scores, post-archive dates and CoinGlass rows without actual image estimates. Never interpolate, fill a provider using another provider, round scores to force agreement or optimize calendar alignment. Report input rows, exclusions, periods, gaps and SHA-256 hashes.
+
+On each pair's exact shared dates, report count, Pearson correlation at full precision, exact numeric matches, maximum/mean absolute difference, signed mean difference, and affine OLS y=a+b*x with residual maximum and RMSE. Keep insufficient/constant samples unavailable. Separately classify exact identity and affine identity using residual tolerance 1e-9. Correlation close to one is not sufficient for either claim. Treat overlaps below 30 as short descriptive comparisons. All claims concern the retained files, not independently proven current provider methodology or data licensing.
+
+For every source versus Alternative.me, also show all three fixed alignment diagnostics: provider(date-1), provider(date), provider(date+1). These are diagnostics only. They never change the primary zero-lag pairing or supply a selected replacement series. Record source-file snapshot disagreements on shared dates between the Desktop BitDegree/CoinCodex and earlier Downloads copies, without treating different vintages as different providers.
+
+## Persistence and normalization windows
+
+Use the unchanged 33 frozen score series from the independently verified forward-return stage. Analyze eight non-PCA indices at W7/W30/W60/W90 on identical later dates, 1 January 2025 to 26 August 2026. Alternative.me is a repeated reference, not four independent observations. PCA has only W90 and is excluded from this window contrast.
+
+For every series/window report lag-one autocorrelation, reference correlation of levels, reference correlation of one-day changes, and reference correlation of AR(1) innovations. Fit separate intercept/AR(1) slopes for each index and Alternative.me using only complete common training dates from 30 January 2022 through 31 December 2024. All eight indices at all four windows and their prior-day values must be available on each training date. Freeze these AR coefficients before calculating later innovations. The previous-day value may come from the day immediately before the later period. Calculate transformations on the calendar before bootstrap resampling.
+
+For seven constructed indices report W90-minus-W7 correlation differences for levels, changes and innovations: 21 declared contrasts. Paired circular 60-day blocks, 4,999 draws, seed 20261205. Fixed transformations/AR parameters. Report percentile 95% intervals and centered two-sided bootstrap tail probabilities with a plus-one correction, Holm across the 21 contrasts. No adjustment covers earlier model design, and conditional intervals do not refit training parameters. Innovations/differences are diagnostics, not proof that persistence causally explains a level-correlation increase.
+
+## Downside-volatility replacement
+
+Compute a 30-calendar-day downside deviation sqrt(mean(min(r,0)^2)) using the same simple daily returns as the retained ordinary-volatility component. Target zero, all 30 observations required, no demeaning or annualization. First reconstruct ordinary 30-day sample SD and verify it against the retained component. Trailing W7/W30/W60/W90 z-scores use sample SD and full-window availability. Treat downside deviation as a negatively signed risk component, not a psychologically validated sentiment measure.
+
+Replace only volatility_30d in Full EW, Full CW, Reduced EW and Reduced CW. Keep the previously frozen training weights, family allocations, other components and available-component denominators. Verify the raw difference equals the original effective volatility coefficient times minus(new_z-old_z), whenever availability matches. Do not re-estimate weights.
+
+Use exactly the 705 prior common training-reference dates. Show the baseline score, the replacement raw value mapped to the BASELINE reference distribution, and the replacement mapped to its OWN distribution on the same reference dates. The shared-reference comparison isolates scale changes from the changed raw distribution. Retain both mappings rather than selecting the better result.
+
+Report LUNA on 11 May 2022 and FTX on 8 November 2022, matching the original highlighted dates, all four windows and all four parents. These are retrospective diagnostics using calibration through 2024, not historical forecasts. Report raw values, effective coefficients and both percentile mappings. For formal retrospective origins 30 January 2022 onward and later origins in 2025 separately, report high>=75 on daily losses<=-5%, low<=25 on gains>=5%, complete counts and reference correlations. Counts are descriptive, not prospectively estimated error rates.
+
+At W90, fit level-plus-controls return forecasts for each baseline parent and its two replacement mappings at horizons 1/7/14/30/90. Use the expanded no-PCA common eligibility and target purging from the preceding sample stage. Market controls remain the original momentum, ordinary volatility and daily log return, all lagged one day. This isolates changing the index rather than changing both index and controls. Freeze all forecasting coefficients at the end of 2024. Reproduce the 20 baseline forecasts. Keep the resulting 60 forecast specifications, including 40 replacements.
+
+Compare against the same expanded-panel training mean and controls-only predictions. Report SSE/RMSE/MAE and R2 against both. Add conditional paired intervals for all 40 replacements against their baseline model, own mean and controls: 4,999 circular paired draws, block max(60,h), seed 20261206. No refitting, model selection correction, profitability test or new trading strategy. These intervals do not establish nested-model forecast-test significance. Baseline intervals need not duplicate the preceding stage.
+
+## Unavailable alternatives and verification
+
+Document the actual local BTC-dominance file as a BTC/ETH price ratio. Do not relabel it as market-cap dominance or use a selected-coin market-cap sum as total crypto capitalization. Current official documentation identifies authenticated historical global-cap and liquidation endpoints. No new account, paid subscription, key discovery or external message is authorized. DefiLlama circulating-supply history is a potential separate alternative, not automatically exchange flow or observed investor demand. This stage does not claim actual liquidations, true market-cap dominance or stablecoin exchange flows have been tested.
+
+Independently check all identity pairs from the saved aligned values, with separate affine formulas; AR parameters and transformations with QR; bootstrap contrasts and Holm; downside rolling arithmetic with explicit windows; fixed-weight decompositions, baseline replication, crisis values, counts and all forecast metrics/intervals. Check unchanged input hashes and post-cutoff invariance. Produce one Excel with clear labels, native formulas and editable charts. Recalculate, perturb/restore dependencies, scan errors, inspect the saved XLSX and visually review every sheet. Native Excel validation is not claimed.
+
+## Recorded descriptive archive extension
+
+The first identity audit found that the merged CoinStats archive is not exactly identical to CMC, whereas the earlier paper reported a 365-date overlap. Inspect the retained original 365-day CoinStats download as an additional vintage, alongside the two already specified snapshot checks. Show its entire overlap, the merged series on those same dates, and all additional merged dates separately. Keep the primary full-archive comparison unchanged. Also check both raw Alternative.me/CMC archives against the retained combined input. These are descriptive provenance checks, not new inferential hypotheses or selected replacement samples.
+
+The independent numerical audit detected accumulated rolling-variance error in a nearly flat W7 downside window in 2017, outside the analysis period. Use direct per-window mean/sample-SD calculations for the new component to avoid this cancellation. The statistical definition, full-window requirement and original retained normalization series are unchanged.

@@ -1,0 +1,391 @@
+scope,window,method,return_threshold,high_threshold,low_threshold,loss_days,high_on_loss,low_on_loss,gain_days,high_on_gain,low_on_gain
+Retrospective A,7,Directional four,0.03,75,25,146,9,91,162,90,6
+Retrospective A,7,Directional four,0.03,90,10,146,1,59,162,51,2
+Retrospective A,7,Directional four,0.05,75,25,50,1,42,59,39,1
+Retrospective A,7,Directional four,0.05,90,10,50,0,33,59,23,0
+Retrospective A,7,Directional four,0.075,75,25,14,0,10,26,18,1
+Retrospective A,7,Directional four,0.075,90,10,14,0,9,26,12,0
+Retrospective A,7,Without momentum,0.03,75,25,146,10,74,162,68,14
+Retrospective A,7,Without momentum,0.03,90,10,146,2,47,162,40,2
+Retrospective A,7,Without momentum,0.05,75,25,50,0,36,59,27,6
+Retrospective A,7,Without momentum,0.05,90,10,50,0,26,59,17,1
+Retrospective A,7,Without momentum,0.075,75,25,14,0,10,26,15,3
+Retrospective A,7,Without momentum,0.075,90,10,14,0,8,26,10,0
+Retrospective A,7,Full EW,0.03,75,25,146,9,94,162,31,53
+Retrospective A,7,Full EW,0.03,90,10,146,3,57,162,5,16
+Retrospective A,7,Full EW,0.05,75,25,50,1,42,59,6,25
+Retrospective A,7,Full EW,0.05,90,10,50,0,33,59,0,9
+Retrospective A,7,Full EW,0.075,75,25,14,0,11,26,4,12
+Retrospective A,7,Full EW,0.075,90,10,14,0,9,26,0,4
+Retrospective A,7,Full CW,0.03,75,25,146,6,107,162,17,67
+Retrospective A,7,Full CW,0.03,90,10,146,3,73,162,4,26
+Retrospective A,7,Full CW,0.05,75,25,50,1,45,59,3,32
+Retrospective A,7,Full CW,0.05,90,10,50,1,41,59,0,15
+Retrospective A,7,Full CW,0.075,75,25,14,0,13,26,2,14
+Retrospective A,7,Full CW,0.075,90,10,14,0,13,26,0,7
+Retrospective A,7,Reduced EW,0.03,75,25,146,12,65,162,69,16
+Retrospective A,7,Reduced EW,0.03,90,10,146,6,34,162,30,3
+Retrospective A,7,Reduced EW,0.05,75,25,50,1,32,59,30,5
+Retrospective A,7,Reduced EW,0.05,90,10,50,1,17,59,11,0
+Retrospective A,7,Reduced EW,0.075,75,25,14,0,10,26,10,2
+Retrospective A,7,Reduced EW,0.075,90,10,14,0,4,26,5,0
+Retrospective A,7,Reduced CW,0.03,75,25,146,13,90,162,62,30
+Retrospective A,7,Reduced CW,0.03,90,10,146,7,40,162,28,7
+Retrospective A,7,Reduced CW,0.05,75,25,50,1,39,59,17,10
+Retrospective A,7,Reduced CW,0.05,90,10,50,1,20,59,7,2
+Retrospective A,7,Reduced CW,0.075,75,25,14,0,13,26,8,4
+Retrospective A,7,Reduced CW,0.075,90,10,14,0,6,26,2,1
+Retrospective A,7,Momentum-volatility,0.03,75,25,146,4,105,162,36,32
+Retrospective A,7,Momentum-volatility,0.03,90,10,146,2,68,162,17,15
+Retrospective A,7,Momentum-volatility,0.05,75,25,50,1,46,59,4,11
+Retrospective A,7,Momentum-volatility,0.05,90,10,50,1,33,59,3,5
+Retrospective A,7,Momentum-volatility,0.075,75,25,14,0,13,26,1,6
+Retrospective A,7,Momentum-volatility,0.075,90,10,14,0,11,26,1,4
+Retrospective A,7,Alternative.me,0.03,75,25,146,16,43,162,18,47
+Retrospective A,7,Alternative.me,0.03,90,10,146,1,5,162,0,10
+Retrospective A,7,Alternative.me,0.05,75,25,50,6,14,59,3,22
+Retrospective A,7,Alternative.me,0.05,90,10,50,1,2,59,0,4
+Retrospective A,7,Alternative.me,0.075,75,25,14,1,4,26,3,11
+Retrospective A,7,Alternative.me,0.075,90,10,14,0,1,26,0,3
+Later evaluation,7,Directional four,0.03,75,25,43,3,28,41,24,1
+Later evaluation,7,Directional four,0.03,90,10,43,0,19,41,16,0
+Later evaluation,7,Directional four,0.05,75,25,11,0,9,13,6,0
+Later evaluation,7,Directional four,0.05,90,10,11,0,9,13,4,0
+Later evaluation,7,Directional four,0.075,75,25,2,0,1,3,2,0
+Later evaluation,7,Directional four,0.075,90,10,2,0,1,3,2,0
+Later evaluation,7,Without momentum,0.03,75,25,43,5,21,41,18,4
+Later evaluation,7,Without momentum,0.03,90,10,43,1,15,41,12,1
+Later evaluation,7,Without momentum,0.05,75,25,11,0,9,13,4,2
+Later evaluation,7,Without momentum,0.05,90,10,11,0,7,13,3,1
+Later evaluation,7,Without momentum,0.075,75,25,2,0,1,3,2,0
+Later evaluation,7,Without momentum,0.075,90,10,2,0,1,3,2,0
+Later evaluation,7,Full EW,0.03,75,25,43,2,31,41,12,11
+Later evaluation,7,Full EW,0.03,90,10,43,1,19,41,3,3
+Later evaluation,7,Full EW,0.05,75,25,11,0,11,13,1,4
+Later evaluation,7,Full EW,0.05,90,10,11,0,9,13,1,1
+Later evaluation,7,Full EW,0.075,75,25,2,0,2,3,0,2
+Later evaluation,7,Full EW,0.075,90,10,2,0,1,3,0,1
+Later evaluation,7,Full CW,0.03,75,25,43,3,34,41,11,8
+Later evaluation,7,Full CW,0.03,90,10,43,0,24,41,3,5
+Later evaluation,7,Full CW,0.05,75,25,11,0,11,13,1,3
+Later evaluation,7,Full CW,0.05,90,10,11,0,10,13,1,2
+Later evaluation,7,Full CW,0.075,75,25,2,0,2,3,0,2
+Later evaluation,7,Full CW,0.075,90,10,2,0,1,3,0,1
+Later evaluation,7,Reduced EW,0.03,75,25,43,4,20,41,24,4
+Later evaluation,7,Reduced EW,0.03,90,10,43,1,10,41,10,1
+Later evaluation,7,Reduced EW,0.05,75,25,11,0,9,13,8,1
+Later evaluation,7,Reduced EW,0.05,90,10,11,0,5,13,4,0
+Later evaluation,7,Reduced EW,0.075,75,25,2,0,1,3,0,0
+Later evaluation,7,Reduced EW,0.075,90,10,2,0,0,3,0,0
+Later evaluation,7,Reduced CW,0.03,75,25,43,3,24,41,21,4
+Later evaluation,7,Reduced CW,0.03,90,10,43,1,9,41,10,0
+Later evaluation,7,Reduced CW,0.05,75,25,11,0,8,13,8,1
+Later evaluation,7,Reduced CW,0.05,90,10,11,0,5,13,4,0
+Later evaluation,7,Reduced CW,0.075,75,25,2,0,1,3,1,0
+Later evaluation,7,Reduced CW,0.075,90,10,2,0,0,3,0,0
+Later evaluation,7,Momentum-volatility,0.03,75,25,43,0,31,41,8,10
+Later evaluation,7,Momentum-volatility,0.03,90,10,43,0,23,41,3,3
+Later evaluation,7,Momentum-volatility,0.05,75,25,11,0,9,13,1,4
+Later evaluation,7,Momentum-volatility,0.05,90,10,11,0,7,13,1,1
+Later evaluation,7,Momentum-volatility,0.075,75,25,2,0,1,3,0,1
+Later evaluation,7,Momentum-volatility,0.075,90,10,2,0,1,3,0,0
+Later evaluation,7,Alternative.me,0.03,75,25,43,4,19,41,3,20
+Later evaluation,7,Alternative.me,0.03,90,10,43,0,2,41,0,6
+Later evaluation,7,Alternative.me,0.05,75,25,11,1,5,13,0,7
+Later evaluation,7,Alternative.me,0.05,90,10,11,0,0,13,0,2
+Later evaluation,7,Alternative.me,0.075,75,25,2,0,1,3,0,2
+Later evaluation,7,Alternative.me,0.075,90,10,2,0,0,3,0,1
+Retrospective A,30,Directional four,0.03,75,25,146,7,90,162,87,13
+Retrospective A,30,Directional four,0.03,90,10,146,0,63,162,53,5
+Retrospective A,30,Directional four,0.05,75,25,50,1,40,59,36,3
+Retrospective A,30,Directional four,0.05,90,10,50,0,31,59,25,2
+Retrospective A,30,Directional four,0.075,75,25,14,1,11,26,14,3
+Retrospective A,30,Directional four,0.075,90,10,14,0,9,26,9,2
+Retrospective A,30,Without momentum,0.03,75,25,146,10,87,162,69,20
+Retrospective A,30,Without momentum,0.03,90,10,146,0,52,162,38,4
+Retrospective A,30,Without momentum,0.05,75,25,50,1,40,59,26,8
+Retrospective A,30,Without momentum,0.05,90,10,50,0,27,59,13,1
+Retrospective A,30,Without momentum,0.075,75,25,14,0,11,26,14,4
+Retrospective A,30,Without momentum,0.075,90,10,14,0,8,26,6,1
+Retrospective A,30,Full EW,0.03,75,25,146,11,82,162,30,59
+Retrospective A,30,Full EW,0.03,90,10,146,2,48,162,12,29
+Retrospective A,30,Full EW,0.05,75,25,50,1,38,59,7,27
+Retrospective A,30,Full EW,0.05,90,10,50,0,28,59,3,15
+Retrospective A,30,Full EW,0.075,75,25,14,0,13,26,2,16
+Retrospective A,30,Full EW,0.075,90,10,14,0,11,26,1,11
+Retrospective A,30,Full CW,0.03,75,25,146,8,82,162,26,61
+Retrospective A,30,Full CW,0.03,90,10,146,2,51,162,10,26
+Retrospective A,30,Full CW,0.05,75,25,50,1,38,59,5,28
+Retrospective A,30,Full CW,0.05,90,10,50,0,29,59,3,12
+Retrospective A,30,Full CW,0.075,75,25,14,0,13,26,2,16
+Retrospective A,30,Full CW,0.075,90,10,14,0,12,26,1,8
+Retrospective A,30,Reduced EW,0.03,75,25,146,22,58,162,59,28
+Retrospective A,30,Reduced EW,0.03,90,10,146,5,29,162,36,9
+Retrospective A,30,Reduced EW,0.05,75,25,50,4,27,59,25,8
+Retrospective A,30,Reduced EW,0.05,90,10,50,1,17,59,16,1
+Retrospective A,30,Reduced EW,0.075,75,25,14,0,10,26,9,6
+Retrospective A,30,Reduced EW,0.075,90,10,14,0,7,26,7,0
+Retrospective A,30,Reduced CW,0.03,75,25,146,25,52,162,71,25
+Retrospective A,30,Reduced CW,0.03,90,10,146,9,27,162,38,12
+Retrospective A,30,Reduced CW,0.05,75,25,50,8,22,59,27,5
+Retrospective A,30,Reduced CW,0.05,90,10,50,5,12,59,17,3
+Retrospective A,30,Reduced CW,0.075,75,25,14,1,6,26,10,2
+Retrospective A,30,Reduced CW,0.075,90,10,14,0,3,26,8,2
+Retrospective A,30,Momentum-volatility,0.03,75,25,146,8,72,162,49,36
+Retrospective A,30,Momentum-volatility,0.03,90,10,146,3,50,162,23,20
+Retrospective A,30,Momentum-volatility,0.05,75,25,50,1,34,59,16,17
+Retrospective A,30,Momentum-volatility,0.05,90,10,50,0,29,59,5,11
+Retrospective A,30,Momentum-volatility,0.075,75,25,14,0,14,26,3,13
+Retrospective A,30,Momentum-volatility,0.075,90,10,14,0,13,26,1,9
+Retrospective A,30,Alternative.me,0.03,75,25,146,16,43,162,18,47
+Retrospective A,30,Alternative.me,0.03,90,10,146,1,5,162,0,10
+Retrospective A,30,Alternative.me,0.05,75,25,50,6,14,59,3,22
+Retrospective A,30,Alternative.me,0.05,90,10,50,1,2,59,0,4
+Retrospective A,30,Alternative.me,0.075,75,25,14,1,4,26,3,11
+Retrospective A,30,Alternative.me,0.075,90,10,14,0,1,26,0,3
+Later evaluation,30,Directional four,0.03,75,25,43,4,27,41,25,3
+Later evaluation,30,Directional four,0.03,90,10,43,0,20,41,13,3
+Later evaluation,30,Directional four,0.05,75,25,11,0,9,13,7,1
+Later evaluation,30,Directional four,0.05,90,10,11,0,7,13,5,1
+Later evaluation,30,Directional four,0.075,75,25,2,0,1,3,1,1
+Later evaluation,30,Directional four,0.075,90,10,2,0,1,3,1,1
+Later evaluation,30,Without momentum,0.03,75,25,43,7,26,41,18,6
+Later evaluation,30,Without momentum,0.03,90,10,43,0,14,41,8,2
+Later evaluation,30,Without momentum,0.05,75,25,11,0,9,13,4,2
+Later evaluation,30,Without momentum,0.05,90,10,11,0,6,13,2,0
+Later evaluation,30,Without momentum,0.075,75,25,2,0,1,3,2,1
+Later evaluation,30,Without momentum,0.075,90,10,2,0,1,3,1,0
+Later evaluation,30,Full EW,0.03,75,25,43,6,24,41,12,14
+Later evaluation,30,Full EW,0.03,90,10,43,0,19,41,6,7
+Later evaluation,30,Full EW,0.05,75,25,11,0,10,13,4,5
+Later evaluation,30,Full EW,0.05,90,10,11,0,10,13,2,2
+Later evaluation,30,Full EW,0.075,75,25,2,0,2,3,0,3
+Later evaluation,30,Full EW,0.075,90,10,2,0,2,3,0,2
+Later evaluation,30,Full CW,0.03,75,25,43,1,26,41,11,13
+Later evaluation,30,Full CW,0.03,90,10,43,0,20,41,4,7
+Later evaluation,30,Full CW,0.05,75,25,11,0,10,13,3,4
+Later evaluation,30,Full CW,0.05,90,10,11,0,9,13,2,3
+Later evaluation,30,Full CW,0.075,75,25,2,0,2,3,0,2
+Later evaluation,30,Full CW,0.075,90,10,2,0,2,3,0,2
+Later evaluation,30,Reduced EW,0.03,75,25,43,7,17,41,22,10
+Later evaluation,30,Reduced EW,0.03,90,10,43,4,9,41,14,2
+Later evaluation,30,Reduced EW,0.05,75,25,11,0,7,13,7,3
+Later evaluation,30,Reduced EW,0.05,90,10,11,0,5,13,5,0
+Later evaluation,30,Reduced EW,0.075,75,25,2,0,1,3,0,2
+Later evaluation,30,Reduced EW,0.075,90,10,2,0,1,3,0,0
+Later evaluation,30,Reduced CW,0.03,75,25,43,9,8,41,22,4
+Later evaluation,30,Reduced CW,0.03,90,10,43,3,4,41,15,1
+Later evaluation,30,Reduced CW,0.05,75,25,11,1,3,13,8,0
+Later evaluation,30,Reduced CW,0.05,90,10,11,0,3,13,7,0
+Later evaluation,30,Reduced CW,0.075,75,25,2,0,0,3,1,0
+Later evaluation,30,Reduced CW,0.075,90,10,2,0,0,3,1,0
+Later evaluation,30,Momentum-volatility,0.03,75,25,43,4,21,41,16,9
+Later evaluation,30,Momentum-volatility,0.03,90,10,43,0,18,41,6,6
+Later evaluation,30,Momentum-volatility,0.05,75,25,11,0,8,13,6,4
+Later evaluation,30,Momentum-volatility,0.05,90,10,11,0,8,13,2,3
+Later evaluation,30,Momentum-volatility,0.075,75,25,2,0,2,3,1,2
+Later evaluation,30,Momentum-volatility,0.075,90,10,2,0,2,3,0,2
+Later evaluation,30,Alternative.me,0.03,75,25,43,4,19,41,3,20
+Later evaluation,30,Alternative.me,0.03,90,10,43,0,2,41,0,6
+Later evaluation,30,Alternative.me,0.05,75,25,11,1,5,13,0,7
+Later evaluation,30,Alternative.me,0.05,90,10,11,0,0,13,0,2
+Later evaluation,30,Alternative.me,0.075,75,25,2,0,1,3,0,2
+Later evaluation,30,Alternative.me,0.075,90,10,2,0,0,3,0,1
+Retrospective A,60,Directional four,0.03,75,25,146,7,93,162,95,17
+Retrospective A,60,Directional four,0.03,90,10,146,0,60,162,49,8
+Retrospective A,60,Directional four,0.05,75,25,50,1,42,59,39,3
+Retrospective A,60,Directional four,0.05,90,10,50,0,32,59,25,3
+Retrospective A,60,Directional four,0.075,75,25,14,0,12,26,16,3
+Retrospective A,60,Directional four,0.075,90,10,14,0,9,26,9,3
+Retrospective A,60,Without momentum,0.03,75,25,146,7,92,162,69,20
+Retrospective A,60,Without momentum,0.03,90,10,146,3,52,162,33,6
+Retrospective A,60,Without momentum,0.05,75,25,50,1,43,59,29,7
+Retrospective A,60,Without momentum,0.05,90,10,50,1,29,59,11,2
+Retrospective A,60,Without momentum,0.075,75,25,14,0,12,26,14,6
+Retrospective A,60,Without momentum,0.075,90,10,14,0,8,26,5,2
+Retrospective A,60,Full EW,0.03,75,25,146,8,82,162,29,61
+Retrospective A,60,Full EW,0.03,90,10,146,2,52,162,13,22
+Retrospective A,60,Full EW,0.05,75,25,50,0,38,59,10,28
+Retrospective A,60,Full EW,0.05,90,10,50,0,30,59,6,13
+Retrospective A,60,Full EW,0.075,75,25,14,0,13,26,4,16
+Retrospective A,60,Full EW,0.075,90,10,14,0,11,26,2,10
+Retrospective A,60,Full CW,0.03,75,25,146,10,86,162,39,52
+Retrospective A,60,Full CW,0.03,90,10,146,2,53,162,15,23
+Retrospective A,60,Full CW,0.05,75,25,50,3,39,59,14,23
+Retrospective A,60,Full CW,0.05,90,10,50,0,31,59,6,12
+Retrospective A,60,Full CW,0.075,75,25,14,0,12,26,6,13
+Retrospective A,60,Full CW,0.075,90,10,14,0,11,26,3,8
+Retrospective A,60,Reduced EW,0.03,75,25,146,17,61,162,60,29
+Retrospective A,60,Reduced EW,0.03,90,10,146,7,28,162,36,8
+Retrospective A,60,Reduced EW,0.05,75,25,50,5,28,59,26,10
+Retrospective A,60,Reduced EW,0.05,90,10,50,3,15,59,17,1
+Retrospective A,60,Reduced EW,0.075,75,25,14,1,9,26,9,7
+Retrospective A,60,Reduced EW,0.075,90,10,14,0,4,26,7,0
+Retrospective A,60,Reduced CW,0.03,75,25,146,29,41,162,76,22
+Retrospective A,60,Reduced CW,0.03,90,10,146,12,23,162,50,8
+Retrospective A,60,Reduced CW,0.05,75,25,50,12,15,59,38,5
+Retrospective A,60,Reduced CW,0.05,90,10,50,8,9,59,27,1
+Retrospective A,60,Reduced CW,0.075,75,25,14,5,2,26,18,2
+Retrospective A,60,Reduced CW,0.075,90,10,14,4,2,26,15,0
+Retrospective A,60,Momentum-volatility,0.03,75,25,146,6,83,162,58,39
+Retrospective A,60,Momentum-volatility,0.03,90,10,146,0,47,162,33,21
+Retrospective A,60,Momentum-volatility,0.05,75,25,50,1,33,59,22,15
+Retrospective A,60,Momentum-volatility,0.05,90,10,50,0,26,59,16,11
+Retrospective A,60,Momentum-volatility,0.075,75,25,14,0,13,26,8,11
+Retrospective A,60,Momentum-volatility,0.075,90,10,14,0,11,26,4,9
+Retrospective A,60,Alternative.me,0.03,75,25,146,16,43,162,18,47
+Retrospective A,60,Alternative.me,0.03,90,10,146,1,5,162,0,10
+Retrospective A,60,Alternative.me,0.05,75,25,50,6,14,59,3,22
+Retrospective A,60,Alternative.me,0.05,90,10,50,1,2,59,0,4
+Retrospective A,60,Alternative.me,0.075,75,25,14,1,4,26,3,11
+Retrospective A,60,Alternative.me,0.075,90,10,14,0,1,26,0,3
+Later evaluation,60,Directional four,0.03,75,25,43,5,28,41,26,5
+Later evaluation,60,Directional four,0.03,90,10,43,0,22,41,10,3
+Later evaluation,60,Directional four,0.05,75,25,11,0,11,13,9,1
+Later evaluation,60,Directional four,0.05,90,10,11,0,8,13,5,1
+Later evaluation,60,Directional four,0.075,75,25,2,0,2,3,2,1
+Later evaluation,60,Directional four,0.075,90,10,2,0,1,3,0,1
+Later evaluation,60,Without momentum,0.03,75,25,43,5,28,41,18,5
+Later evaluation,60,Without momentum,0.03,90,10,43,2,16,41,7,3
+Later evaluation,60,Without momentum,0.05,75,25,11,0,10,13,6,1
+Later evaluation,60,Without momentum,0.05,90,10,11,0,6,13,1,1
+Later evaluation,60,Without momentum,0.075,75,25,2,0,2,3,2,1
+Later evaluation,60,Without momentum,0.075,90,10,2,0,1,3,0,1
+Later evaluation,60,Full EW,0.03,75,25,43,5,22,41,11,11
+Later evaluation,60,Full EW,0.03,90,10,43,1,18,41,6,5
+Later evaluation,60,Full EW,0.05,75,25,11,0,10,13,3,4
+Later evaluation,60,Full EW,0.05,90,10,11,0,9,13,3,2
+Later evaluation,60,Full EW,0.075,75,25,2,0,2,3,0,2
+Later evaluation,60,Full EW,0.075,90,10,2,0,2,3,0,2
+Later evaluation,60,Full CW,0.03,75,25,43,1,27,41,9,13
+Later evaluation,60,Full CW,0.03,90,10,43,1,19,41,8,7
+Later evaluation,60,Full CW,0.05,75,25,11,0,11,13,4,4
+Later evaluation,60,Full CW,0.05,90,10,11,0,9,13,4,3
+Later evaluation,60,Full CW,0.075,75,25,2,0,2,3,0,2
+Later evaluation,60,Full CW,0.075,90,10,2,0,2,3,0,2
+Later evaluation,60,Reduced EW,0.03,75,25,43,9,18,41,18,6
+Later evaluation,60,Reduced EW,0.03,90,10,43,3,7,41,12,3
+Later evaluation,60,Reduced EW,0.05,75,25,11,0,7,13,7,2
+Later evaluation,60,Reduced EW,0.05,90,10,11,0,4,13,5,0
+Later evaluation,60,Reduced EW,0.075,75,25,2,0,1,3,0,1
+Later evaluation,60,Reduced EW,0.075,90,10,2,0,0,3,0,0
+Later evaluation,60,Reduced CW,0.03,75,25,43,9,8,41,22,2
+Later evaluation,60,Reduced CW,0.03,90,10,43,4,3,41,12,1
+Later evaluation,60,Reduced CW,0.05,75,25,11,3,3,13,10,0
+Later evaluation,60,Reduced CW,0.05,90,10,11,2,2,13,7,0
+Later evaluation,60,Reduced CW,0.075,75,25,2,1,0,3,2,0
+Later evaluation,60,Reduced CW,0.075,90,10,2,1,0,3,2,0
+Later evaluation,60,Momentum-volatility,0.03,75,25,43,3,22,41,16,8
+Later evaluation,60,Momentum-volatility,0.03,90,10,43,0,15,41,11,6
+Later evaluation,60,Momentum-volatility,0.05,75,25,11,0,9,13,6,3
+Later evaluation,60,Momentum-volatility,0.05,90,10,11,0,7,13,6,3
+Later evaluation,60,Momentum-volatility,0.075,75,25,2,0,2,3,0,2
+Later evaluation,60,Momentum-volatility,0.075,90,10,2,0,2,3,0,2
+Later evaluation,60,Alternative.me,0.03,75,25,43,4,19,41,3,20
+Later evaluation,60,Alternative.me,0.03,90,10,43,0,2,41,0,6
+Later evaluation,60,Alternative.me,0.05,75,25,11,1,5,13,0,7
+Later evaluation,60,Alternative.me,0.05,90,10,11,0,0,13,0,2
+Later evaluation,60,Alternative.me,0.075,75,25,2,0,1,3,0,2
+Later evaluation,60,Alternative.me,0.075,90,10,2,0,0,3,0,1
+Retrospective A,90,Directional four,0.03,75,25,146,8,91,162,89,16
+Retrospective A,90,Directional four,0.03,90,10,146,0,60,162,53,7
+Retrospective A,90,Directional four,0.05,75,25,50,2,42,59,37,4
+Retrospective A,90,Directional four,0.05,90,10,50,0,31,59,25,3
+Retrospective A,90,Directional four,0.075,75,25,14,1,12,26,14,4
+Retrospective A,90,Directional four,0.075,90,10,14,0,9,26,10,3
+Retrospective A,90,Without momentum,0.03,75,25,146,5,92,162,75,18
+Retrospective A,90,Without momentum,0.03,90,10,146,3,54,162,35,8
+Retrospective A,90,Without momentum,0.05,75,25,50,1,42,59,31,6
+Retrospective A,90,Without momentum,0.05,90,10,50,1,27,59,12,2
+Retrospective A,90,Without momentum,0.075,75,25,14,0,12,26,14,5
+Retrospective A,90,Without momentum,0.075,90,10,14,0,7,26,5,2
+Retrospective A,90,Full EW,0.03,75,25,146,9,78,162,27,59
+Retrospective A,90,Full EW,0.03,90,10,146,1,51,162,9,25
+Retrospective A,90,Full EW,0.05,75,25,50,1,35,59,7,27
+Retrospective A,90,Full EW,0.05,90,10,50,0,29,59,3,17
+Retrospective A,90,Full EW,0.075,75,25,14,0,11,26,2,16
+Retrospective A,90,Full EW,0.075,90,10,14,0,11,26,1,12
+Retrospective A,90,Full CW,0.03,75,25,146,10,88,162,35,55
+Retrospective A,90,Full CW,0.03,90,10,146,2,52,162,11,20
+Retrospective A,90,Full CW,0.05,75,25,50,3,39,59,15,27
+Retrospective A,90,Full CW,0.05,90,10,50,0,29,59,3,13
+Retrospective A,90,Full CW,0.075,75,25,14,0,12,26,6,16
+Retrospective A,90,Full CW,0.075,90,10,14,0,10,26,2,11
+Retrospective A,90,Reduced EW,0.03,75,25,146,13,68,162,55,29
+Retrospective A,90,Reduced EW,0.03,90,10,146,7,30,162,32,12
+Retrospective A,90,Reduced EW,0.05,75,25,50,5,29,59,22,10
+Retrospective A,90,Reduced EW,0.05,90,10,50,4,17,59,16,3
+Retrospective A,90,Reduced EW,0.075,75,25,14,1,9,26,8,7
+Retrospective A,90,Reduced EW,0.075,90,10,14,1,6,26,7,1
+Retrospective A,90,Reduced CW,0.03,75,25,146,32,34,162,81,14
+Retrospective A,90,Reduced CW,0.03,90,10,146,14,21,162,50,6
+Retrospective A,90,Reduced CW,0.05,75,25,50,16,11,59,40,2
+Retrospective A,90,Reduced CW,0.05,90,10,50,9,8,59,23,1
+Retrospective A,90,Reduced CW,0.075,75,25,14,6,1,26,18,1
+Retrospective A,90,Reduced CW,0.075,90,10,14,5,1,26,12,0
+Retrospective A,90,Momentum-volatility,0.03,75,25,146,6,83,162,54,47
+Retrospective A,90,Momentum-volatility,0.03,90,10,146,1,52,162,25,24
+Retrospective A,90,Momentum-volatility,0.05,75,25,50,2,32,59,24,15
+Retrospective A,90,Momentum-volatility,0.05,90,10,50,0,25,59,13,10
+Retrospective A,90,Momentum-volatility,0.075,75,25,14,0,11,26,9,9
+Retrospective A,90,Momentum-volatility,0.075,90,10,14,0,10,26,3,8
+Retrospective A,90,Alternative.me,0.03,75,25,146,16,43,162,18,47
+Retrospective A,90,Alternative.me,0.03,90,10,146,1,5,162,0,10
+Retrospective A,90,Alternative.me,0.05,75,25,50,6,14,59,3,22
+Retrospective A,90,Alternative.me,0.05,90,10,50,1,2,59,0,4
+Retrospective A,90,Alternative.me,0.075,75,25,14,1,4,26,3,11
+Retrospective A,90,Alternative.me,0.075,90,10,14,0,1,26,0,3
+Later evaluation,90,Directional four,0.03,75,25,43,3,27,41,21,4
+Later evaluation,90,Directional four,0.03,90,10,43,0,23,41,12,3
+Later evaluation,90,Directional four,0.05,75,25,11,0,11,13,8,1
+Later evaluation,90,Directional four,0.05,90,10,11,0,8,13,6,1
+Later evaluation,90,Directional four,0.075,75,25,2,0,2,3,1,1
+Later evaluation,90,Directional four,0.075,90,10,2,0,1,3,0,1
+Later evaluation,90,Without momentum,0.03,75,25,43,3,28,41,19,4
+Later evaluation,90,Without momentum,0.03,90,10,43,2,15,41,8,3
+Later evaluation,90,Without momentum,0.05,75,25,11,0,10,13,7,1
+Later evaluation,90,Without momentum,0.05,90,10,11,0,6,13,2,1
+Later evaluation,90,Without momentum,0.075,75,25,2,0,2,3,2,1
+Later evaluation,90,Without momentum,0.075,90,10,2,0,1,3,0,1
+Later evaluation,90,Full EW,0.03,75,25,43,3,22,41,11,11
+Later evaluation,90,Full EW,0.03,90,10,43,1,16,41,4,6
+Later evaluation,90,Full EW,0.05,75,25,11,0,9,13,3,5
+Later evaluation,90,Full EW,0.05,90,10,11,0,9,13,1,4
+Later evaluation,90,Full EW,0.075,75,25,2,0,2,3,0,3
+Later evaluation,90,Full EW,0.075,90,10,2,0,2,3,0,2
+Later evaluation,90,Full CW,0.03,75,25,43,1,31,41,9,16
+Later evaluation,90,Full CW,0.03,90,10,43,1,21,41,3,9
+Later evaluation,90,Full CW,0.05,75,25,11,0,11,13,4,6
+Later evaluation,90,Full CW,0.05,90,10,11,0,10,13,1,5
+Later evaluation,90,Full CW,0.075,75,25,2,0,2,3,0,3
+Later evaluation,90,Full CW,0.075,90,10,2,0,2,3,0,3
+Later evaluation,90,Reduced EW,0.03,75,25,43,7,19,41,19,6
+Later evaluation,90,Reduced EW,0.03,90,10,43,2,6,41,8,4
+Later evaluation,90,Reduced EW,0.05,75,25,11,0,7,13,7,2
+Later evaluation,90,Reduced EW,0.05,90,10,11,0,3,13,5,0
+Later evaluation,90,Reduced EW,0.075,75,25,2,0,1,3,0,1
+Later evaluation,90,Reduced EW,0.075,90,10,2,0,0,3,0,0
+Later evaluation,90,Reduced CW,0.03,75,25,43,8,9,41,23,3
+Later evaluation,90,Reduced CW,0.03,90,10,43,3,3,41,7,1
+Later evaluation,90,Reduced CW,0.05,75,25,11,3,3,13,10,0
+Later evaluation,90,Reduced CW,0.05,90,10,11,1,2,13,5,0
+Later evaluation,90,Reduced CW,0.075,75,25,2,1,0,3,2,0
+Later evaluation,90,Reduced CW,0.075,90,10,2,0,0,3,1,0
+Later evaluation,90,Momentum-volatility,0.03,75,25,43,2,23,41,14,8
+Later evaluation,90,Momentum-volatility,0.03,90,10,43,1,17,41,6,6
+Later evaluation,90,Momentum-volatility,0.05,75,25,11,0,8,13,6,3
+Later evaluation,90,Momentum-volatility,0.05,90,10,11,0,8,13,5,2
+Later evaluation,90,Momentum-volatility,0.075,75,25,2,0,2,3,0,2
+Later evaluation,90,Momentum-volatility,0.075,90,10,2,0,2,3,0,1
+Later evaluation,90,Alternative.me,0.03,75,25,43,4,19,41,3,20
+Later evaluation,90,Alternative.me,0.03,90,10,43,0,2,41,0,6
+Later evaluation,90,Alternative.me,0.05,75,25,11,1,5,13,0,7
+Later evaluation,90,Alternative.me,0.05,90,10,11,0,0,13,0,2
+Later evaluation,90,Alternative.me,0.075,75,25,2,0,1,3,0,2
+Later evaluation,90,Alternative.me,0.075,90,10,2,0,0,3,0,1
+Later evaluation,90,PCA,0.03,75,25,43,2,21,41,1,18
+Later evaluation,90,PCA,0.03,90,10,43,0,14,41,0,9
+Later evaluation,90,PCA,0.05,75,25,11,0,8,13,0,10
+Later evaluation,90,PCA,0.05,90,10,11,0,7,13,0,7
+Later evaluation,90,PCA,0.075,75,25,2,0,2,3,0,3
+Later evaluation,90,PCA,0.075,90,10,2,0,2,3,0,3

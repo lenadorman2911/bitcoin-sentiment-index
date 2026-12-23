@@ -1,0 +1,21 @@
+scope,index_a,index_b,difference,ci_lower,ci_upper,p_two_sided,valid_draws,holm_p_20
+Retrospective,Full CW,Full EW,0.0,0.0,0.0,1.0,4999,1.0
+Retrospective,Reduced CW,Reduced EW,0.08333333333333333,0.01694915254237289,0.17073170731707316,0.046,4999,0.828
+Retrospective,Reduced EW zero volume,Reduced EW,-0.016666666666666663,-0.058823529411764705,0.0,0.5416,4999,1.0
+Retrospective,Reduced CW zero volume,Reduced CW,-0.09999999999999999,-0.19565217391304346,-0.02664912280701747,0.0296,4999,0.5624
+Retrospective,Reduced EW spot share,Reduced EW,-0.03333333333333333,-0.09433962264150944,0.0,0.257,4999,1.0
+Retrospective,Reduced CW spot share,Reduced CW,-0.09999999999999999,-0.17543859649122806,-0.037037037037037035,0.0098,4999,0.196
+Retrospective,Full EW,Alternative.me,-0.08333333333333334,-0.246164994425864,0.022234706616729136,0.2534,4999,1.0
+Retrospective,Full CW,Alternative.me,-0.08333333333333334,-0.246164994425864,0.022234706616729136,0.2534,4999,1.0
+Retrospective,Reduced EW,Alternative.me,-0.03333333333333334,-0.17543859649122806,0.08224885844748879,0.6658,4999,1.0
+Retrospective,Reduced CW,Alternative.me,0.04999999999999999,-0.12244897959183673,0.21311475409836061,0.58,4999,1.0
+Later period,Full CW,Full EW,0.0,0.0,0.0,1.0,4999,1.0
+Later period,Reduced CW,Reduced EW,0.2727272727272727,0.0,0.5333333333333333,0.0764,4999,1.0
+Later period,Reduced EW zero volume,Reduced EW,0.0,0.0,0.0,1.0,4999,1.0
+Later period,Reduced CW zero volume,Reduced CW,-0.2727272727272727,-0.5333333333333333,0.0,0.0764,4999,1.0
+Later period,Reduced EW spot share,Reduced EW,0.0,0.0,0.0,1.0,4999,1.0
+Later period,Reduced CW spot share,Reduced CW,-0.2727272727272727,-0.5333333333333333,0.0,0.0764,4999,1.0
+Later period,Full EW,Alternative.me,-0.09090909090909091,-0.4,0.0,0.5412,4999,1.0
+Later period,Full CW,Alternative.me,-0.09090909090909091,-0.4,0.0,0.5412,4999,1.0
+Later period,Reduced EW,Alternative.me,-0.09090909090909091,-0.4,0.0,0.5412,4999,1.0
+Later period,Reduced CW,Alternative.me,0.1818181818181818,-0.25,0.5,0.3952,4999,1.0

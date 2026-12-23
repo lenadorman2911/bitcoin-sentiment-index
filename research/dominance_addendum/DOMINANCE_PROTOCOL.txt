@@ -1,0 +1,47 @@
+Additional exploratory dominance diagnostic, fixed before index outcomes
+
+The source search located CoinCodex daily Bitcoin USD market-cap observations
+in the public get_historical_data response and daily SUM_ALL_COINS observations
+in get_charts_period. Preserve raw responses and their request manifests.
+Use only USD fields; ignore unrelated conversion fields and current metadata.
+Require unique UTC day keys, positive capitals, BTC capital below total capital,
+and exact agreement (within relative 1e-12) with the market-cap columns in the
+independently requested daily-resolution, full-period legacy chart response on
+all shared dates. Require complete 2021-11-01 through 2026-08-26 daily coverage.
+Do not interpolate chart points, fill missing dates, or infer total cap from
+stablecoin shares. Abort a failed integrity requirement.
+
+Define dominance as 100 * Bitcoin USD capitalization / total crypto USD
+capitalization in CoinCodex's provider universe. It is provider-defined global
+capitalization, not proof of completeness of every token or a vintage archive.
+Downloaded now, it is not claimed to have been available unchanged historically.
+
+Use rolling calendar-day z-scores W=7,30,60,90 with sample SD and W observations.
+Replace only btc_dominance_proxy, retain its negative orientation, and freeze
+all existing Training CW weights and family allocations. Compare full/reduced
+EW and CW. No refitting, no tuning, no changes to the retained baseline input.
+Missing replacement -> missing candidate raw score rather than renormalizing
+other components. Other raw contributions must remain unchanged.
+
+Use the existing complete baseline calibration calendar 2022-01-30 through
+2024-12-31 (705 dates). For each parent/window report both its frozen baseline
+empirical CDF and the candidate's own CDF on that identical calendar. Primary
+arithmetic diagnostic is fixed weights/shared baseline CDF; own CDF is secondary.
+Report LUNA 2022-05-11 and FTX 2022-11-08 as retrospective illustrations, with
+original raw value, replacement raw value, additive difference, and percentiles.
+Training-calibrated results are not directly interchangeable with the older
+full-sample-calibrated W90 crisis exhibit.
+
+Later evaluation is the already-used 2025-01-01 to 2026-08-26 calendar, not a
+new untouched test set. On matched complete dates report baseline/candidate
+correlations with Alternative.me (a reference, not ground truth), severe-loss
+and severe-gain day counts at simple returns <= -5% and >=5%, and contradictory
+score counts >=75 on severe losses and <=25 on severe gains. Descriptive only;
+no new significance claims, forecasts, trading rule optimization or selection
+of a favorable window. Deliver all 4 windows, 4 parents, 2 CDF mappings.
+
+Independent scalar audit: recompute rolling z-scores, frozen coefficients,
+raw-score changes, CDF ranks and summary correlations/counts without importing
+the producer's helper functions. Source paths/hashes remain local. Publication
+summary contains only aggregate results. No assertion of redistribution rights
+for other retained private data follows from this source being publicly readable.

@@ -1,0 +1,57 @@
+window,event,date,method,component,label,z_score,weight,contribution
+7,LUNA,2022-05-11,Directional four,momentum_7d,7-day momentum,-1.5429668168572857,0.25,-0.3857417042143214
+7,LUNA,2022-05-11,Directional four,google_trends_sentiment_ratio,Google directional search balance,-1.5927835273955668,0.25,-0.3981958818488917
+7,LUNA,2022-05-11,Directional four,reddit_sentiment_score,Reddit sentiment,-0.7016506275864388,0.25,-0.1754126568966097
+7,LUNA,2022-05-11,Directional four,spot_buy_share,Spot taker-buy share,0.7796028580245582,0.25,0.19490071450613955
+7,LUNA,2022-05-11,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-1.5927835273955668,0.3333333333333333,-0.530927842465189
+7,LUNA,2022-05-11,Without momentum,reddit_sentiment_score,Reddit sentiment,-0.7016506275864388,0.3333333333333333,-0.23388354252881294
+7,LUNA,2022-05-11,Without momentum,spot_buy_share,Spot taker-buy share,0.7796028580245582,0.3333333333333333,0.2598676193415194
+7,FTX,2022-11-08,Directional four,momentum_7d,7-day momentum,-2.0246309555605193,0.25,-0.5061577388901298
+7,FTX,2022-11-08,Directional four,google_trends_sentiment_ratio,Google directional search balance,-2.1965114142365305,0.25,-0.5491278535591326
+7,FTX,2022-11-08,Directional four,reddit_sentiment_score,Reddit sentiment,0.4621209273944885,0.25,0.11553023184862213
+7,FTX,2022-11-08,Directional four,spot_buy_share,Spot taker-buy share,-1.4716789346162147,0.25,-0.36791973365405367
+7,FTX,2022-11-08,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-2.1965114142365305,0.3333333333333333,-0.7321704714121768
+7,FTX,2022-11-08,Without momentum,reddit_sentiment_score,Reddit sentiment,0.4621209273944885,0.3333333333333333,0.15404030913149616
+7,FTX,2022-11-08,Without momentum,spot_buy_share,Spot taker-buy share,-1.4716789346162147,0.3333333333333333,-0.49055964487207154
+30,LUNA,2022-05-11,Directional four,momentum_7d,7-day momentum,-3.073559690886453,0.25,-0.7683899227216132
+30,LUNA,2022-05-11,Directional four,google_trends_sentiment_ratio,Google directional search balance,-3.201953837562886,0.25,-0.8004884593907216
+30,LUNA,2022-05-11,Directional four,reddit_sentiment_score,Reddit sentiment,-1.5078716413514948,0.25,-0.3769679103378737
+30,LUNA,2022-05-11,Directional four,spot_buy_share,Spot taker-buy share,-0.267084614327783,0.25,-0.06677115358194576
+30,LUNA,2022-05-11,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-3.201953837562886,0.3333333333333333,-1.0673179458542954
+30,LUNA,2022-05-11,Without momentum,reddit_sentiment_score,Reddit sentiment,-1.5078716413514948,0.3333333333333333,-0.5026238804504982
+30,LUNA,2022-05-11,Without momentum,spot_buy_share,Spot taker-buy share,-0.267084614327783,0.3333333333333333,-0.08902820477592767
+30,FTX,2022-11-08,Directional four,momentum_7d,7-day momentum,-2.4156417452387036,0.25,-0.6039104363096759
+30,FTX,2022-11-08,Directional four,google_trends_sentiment_ratio,Google directional search balance,-3.864277167497154,0.25,-0.9660692918742885
+30,FTX,2022-11-08,Directional four,reddit_sentiment_score,Reddit sentiment,-0.0122624384622902,0.25,-0.00306560961557255
+30,FTX,2022-11-08,Directional four,spot_buy_share,Spot taker-buy share,-1.5191780422636334,0.25,-0.37979451056590835
+30,FTX,2022-11-08,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-3.864277167497154,0.3333333333333333,-1.2880923891657179
+30,FTX,2022-11-08,Without momentum,reddit_sentiment_score,Reddit sentiment,-0.0122624384622902,0.3333333333333333,-0.0040874794874300666
+30,FTX,2022-11-08,Without momentum,spot_buy_share,Spot taker-buy share,-1.5191780422636334,0.3333333333333333,-0.5063926807545445
+60,LUNA,2022-05-11,Directional four,momentum_7d,7-day momentum,-3.1083734648711294,0.25,-0.7770933662177824
+60,LUNA,2022-05-11,Directional four,google_trends_sentiment_ratio,Google directional search balance,-4.48331529288913,0.25,-1.1208288232222825
+60,LUNA,2022-05-11,Directional four,reddit_sentiment_score,Reddit sentiment,-1.8083075657747552,0.25,-0.4520768914436888
+60,LUNA,2022-05-11,Directional four,spot_buy_share,Spot taker-buy share,-0.5135978362216084,0.25,-0.1283994590554021
+60,LUNA,2022-05-11,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-4.48331529288913,0.3333333333333333,-1.4944384309630434
+60,LUNA,2022-05-11,Without momentum,reddit_sentiment_score,Reddit sentiment,-1.8083075657747552,0.3333333333333333,-0.602769188591585
+60,LUNA,2022-05-11,Without momentum,spot_buy_share,Spot taker-buy share,-0.5135978362216084,0.3333333333333333,-0.17119927874053611
+60,FTX,2022-11-08,Directional four,momentum_7d,7-day momentum,-1.9027214690381216,0.25,-0.4756803672595304
+60,FTX,2022-11-08,Directional four,google_trends_sentiment_ratio,Google directional search balance,-3.4185883456994666,0.25,-0.8546470864248666
+60,FTX,2022-11-08,Directional four,reddit_sentiment_score,Reddit sentiment,0.0545936924903021,0.25,0.013648423122575524
+60,FTX,2022-11-08,Directional four,spot_buy_share,Spot taker-buy share,-1.661244653128604,0.25,-0.415311163282151
+60,FTX,2022-11-08,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-3.4185883456994666,0.3333333333333333,-1.1395294485664889
+60,FTX,2022-11-08,Without momentum,reddit_sentiment_score,Reddit sentiment,0.0545936924903021,0.3333333333333333,0.018197897496767364
+60,FTX,2022-11-08,Without momentum,spot_buy_share,Spot taker-buy share,-1.661244653128604,0.3333333333333333,-0.5537482177095346
+90,LUNA,2022-05-11,Directional four,momentum_7d,7-day momentum,-3.0601572423501353,0.25,-0.7650393105875338
+90,LUNA,2022-05-11,Directional four,google_trends_sentiment_ratio,Google directional search balance,-4.890155804110046,0.25,-1.2225389510275115
+90,LUNA,2022-05-11,Directional four,reddit_sentiment_score,Reddit sentiment,-1.579291543669519,0.25,-0.39482288591737974
+90,LUNA,2022-05-11,Directional four,spot_buy_share,Spot taker-buy share,-0.487815603886597,0.25,-0.12195390097164925
+90,LUNA,2022-05-11,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-4.890155804110046,0.3333333333333333,-1.6300519347033486
+90,LUNA,2022-05-11,Without momentum,reddit_sentiment_score,Reddit sentiment,-1.579291543669519,0.3333333333333333,-0.5264305145565064
+90,LUNA,2022-05-11,Without momentum,spot_buy_share,Spot taker-buy share,-0.487815603886597,0.3333333333333333,-0.16260520129553233
+90,FTX,2022-11-08,Directional four,momentum_7d,7-day momentum,-1.4821975786358603,0.25,-0.3705493946589651
+90,FTX,2022-11-08,Directional four,google_trends_sentiment_ratio,Google directional search balance,-3.1397333544668613,0.25,-0.7849333386167153
+90,FTX,2022-11-08,Directional four,reddit_sentiment_score,Reddit sentiment,-0.0117646119435527,0.25,-0.002941152985888175
+90,FTX,2022-11-08,Directional four,spot_buy_share,Spot taker-buy share,-1.6632576696696242,0.25,-0.41581441741740605
+90,FTX,2022-11-08,Without momentum,google_trends_sentiment_ratio,Google directional search balance,-3.1397333544668613,0.3333333333333333,-1.046577784822287
+90,FTX,2022-11-08,Without momentum,reddit_sentiment_score,Reddit sentiment,-0.0117646119435527,0.3333333333333333,-0.003921537314517567
+90,FTX,2022-11-08,Without momentum,spot_buy_share,Spot taker-buy share,-1.6632576696696242,0.3333333333333333,-0.554419223223208

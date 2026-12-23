@@ -2,7 +2,7 @@
 
 Code and input data have separate release decisions. MIT applies to the original project code, not to third-party observations.
 
-The public release contains no analysis input, raw Reddit text, provider export or request cache. A SHA-256 identifies the required frozen input. A separate local archive can preserve that input for the owner without asserting a right to publish or transfer it.
+The complete combined analysis input, raw Reddit texts, private provider histories and request caches are not included. Selected public components and author-generated numerical summaries are included, with source conditions documented alongside the public files. A SHA-256 identifies the required frozen input. A separate local archive can preserve that input for the owner without asserting a right to publish or transfer it.
 
 ## Review recorded on 24 October 2026
 
@@ -20,3 +20,8 @@ Sources:
 - Google Trends data documentation: https://support.google.com/trends/answer/4365533?hl=en
 
 The private archive is for local preservation, not a public data release. Private sharing is not automatically authorized merely because a repository is private. Obtain an appropriate basis before transferring data to reviewers or other recipients. A controlled-access statement should describe the actual access process only after it has been arranged; this version does not promise access on request.
+
+
+## Manuscript update boundary
+
+`reference/manuscript/` contains selected numerical summaries and explicit exhibit selections. The update does not add complete daily provider histories, local access manifests, combined input, raw source responses, or manuscript documents. A corresponding-author contact is a route to discuss permitted access, not a guarantee that every file can be transferred.

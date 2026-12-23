@@ -1,0 +1,781 @@
+model_id,sample,window,horizon,method,form,n,parameters,r_squared,first_origin,last_origin,last_target,calendar_hac_lags
+7|1|Alternative.me|Level + controls,Training,7,1,Alternative.me,Level + controls,701,5,0.005796356225177712,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Alternative.me|Level + controls,Later association,7,1,Alternative.me,Level + controls,602,5,0.0003057364032108545,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Full EW|Level + controls,Training,7,1,Full EW,Level + controls,701,5,0.008778549289734094,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Full EW|Level + controls,Later association,7,1,Full EW,Level + controls,602,5,0.0018336980379807244,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Full CW|Level + controls,Training,7,1,Full CW,Level + controls,701,5,0.007922075986319999,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Full CW|Level + controls,Later association,7,1,Full CW,Level + controls,602,5,0.0006190704284273485,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Reduced EW|Level + controls,Training,7,1,Reduced EW,Level + controls,701,5,0.0060382382429501336,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Reduced EW|Level + controls,Later association,7,1,Reduced EW,Level + controls,602,5,0.0027361319469941803,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Reduced CW|Level + controls,Training,7,1,Reduced CW,Level + controls,701,5,0.006053279307620341,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Reduced CW|Level + controls,Later association,7,1,Reduced CW,Level + controls,602,5,0.00037807765487396505,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Momentum-volatility|Level + controls,Training,7,1,Momentum-volatility,Level + controls,701,5,0.005592276943757524,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Momentum-volatility|Level + controls,Later association,7,1,Momentum-volatility,Level + controls,602,5,0.001248218505132126,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Directional four|Level + controls,Training,7,1,Directional four,Level + controls,701,5,0.005647534361032491,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Directional four|Level + controls,Later association,7,1,Directional four,Level + controls,602,5,0.000573711076117811,2025-01-01,2026-08-25,2026-08-26,30
+7|1|Without momentum|Level + controls,Training,7,1,Without momentum,Level + controls,701,5,0.005251731785102409,2022-06-19,2024-12-30,2024-12-31,30
+7|1|Without momentum|Level + controls,Later association,7,1,Without momentum,Level + controls,602,5,0.003881469864649434,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Alternative.me|Level + controls,Training,30,1,Alternative.me,Level + controls,701,5,0.005796356225177712,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Alternative.me|Level + controls,Later association,30,1,Alternative.me,Level + controls,602,5,0.0003057364032108545,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Full EW|Level + controls,Training,30,1,Full EW,Level + controls,701,5,0.012837502721249283,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Full EW|Level + controls,Later association,30,1,Full EW,Level + controls,602,5,0.0005133629809515039,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Full CW|Level + controls,Training,30,1,Full CW,Level + controls,701,5,0.013645745267210518,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Full CW|Level + controls,Later association,30,1,Full CW,Level + controls,602,5,0.0006690726269724667,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Reduced EW|Level + controls,Training,30,1,Reduced EW,Level + controls,701,5,0.007974323856153709,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Reduced EW|Level + controls,Later association,30,1,Reduced EW,Level + controls,602,5,0.0008837719704775093,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Reduced CW|Level + controls,Training,30,1,Reduced CW,Level + controls,701,5,0.006199867704005602,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Reduced CW|Level + controls,Later association,30,1,Reduced CW,Level + controls,602,5,0.00042869805032752506,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Momentum-volatility|Level + controls,Training,30,1,Momentum-volatility,Level + controls,701,5,0.007032136756461527,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Momentum-volatility|Level + controls,Later association,30,1,Momentum-volatility,Level + controls,602,5,0.0067924062940941665,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Directional four|Level + controls,Training,30,1,Directional four,Level + controls,701,5,0.009949809243609664,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Directional four|Level + controls,Later association,30,1,Directional four,Level + controls,602,5,0.00033170064431431445,2025-01-01,2026-08-25,2026-08-26,30
+30|1|Without momentum|Level + controls,Training,30,1,Without momentum,Level + controls,701,5,0.010515202041380567,2022-06-19,2024-12-30,2024-12-31,30
+30|1|Without momentum|Level + controls,Later association,30,1,Without momentum,Level + controls,602,5,0.0003605002580757688,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Alternative.me|Level + controls,Training,60,1,Alternative.me,Level + controls,701,5,0.005796356225177712,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Alternative.me|Level + controls,Later association,60,1,Alternative.me,Level + controls,602,5,0.0003057364032108545,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Full EW|Level + controls,Training,60,1,Full EW,Level + controls,701,5,0.012402927303905908,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Full EW|Level + controls,Later association,60,1,Full EW,Level + controls,602,5,0.00027621128598009914,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Full CW|Level + controls,Training,60,1,Full CW,Level + controls,701,5,0.012260779543084022,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Full CW|Level + controls,Later association,60,1,Full CW,Level + controls,602,5,0.0002766984315206722,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Reduced EW|Level + controls,Training,60,1,Reduced EW,Level + controls,701,5,0.009795077831811105,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Reduced EW|Level + controls,Later association,60,1,Reduced EW,Level + controls,602,5,0.0007777505510465632,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Reduced CW|Level + controls,Training,60,1,Reduced CW,Level + controls,701,5,0.0067103766052913905,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Reduced CW|Level + controls,Later association,60,1,Reduced CW,Level + controls,602,5,0.0002774990735285865,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Momentum-volatility|Level + controls,Training,60,1,Momentum-volatility,Level + controls,701,5,0.005944537986207199,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Momentum-volatility|Level + controls,Later association,60,1,Momentum-volatility,Level + controls,602,5,0.008357943211389718,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Directional four|Level + controls,Training,60,1,Directional four,Level + controls,701,5,0.008921520331268695,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Directional four|Level + controls,Later association,60,1,Directional four,Level + controls,602,5,0.0006106667788043918,2025-01-01,2026-08-25,2026-08-26,30
+60|1|Without momentum|Level + controls,Training,60,1,Without momentum,Level + controls,701,5,0.011245779443987303,2022-06-19,2024-12-30,2024-12-31,30
+60|1|Without momentum|Level + controls,Later association,60,1,Without momentum,Level + controls,602,5,0.000279718707229315,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Alternative.me|Level only,Training,90,1,Alternative.me,Level only,701,2,0.0015717746199831462,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Alternative.me|Level only,Later association,90,1,Alternative.me,Level only,602,2,1.0893952317903022e-05,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Alternative.me|Level + controls,Training,90,1,Alternative.me,Level + controls,701,5,0.005796356225177712,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Alternative.me|Level + controls,Later association,90,1,Alternative.me,Level + controls,602,5,0.0003057364032108545,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Alternative.me|Change + controls,Training,90,1,Alternative.me,Change + controls,701,5,0.00842200354462086,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Alternative.me|Change + controls,Later association,90,1,Alternative.me,Change + controls,602,5,0.0007135079429546609,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Alternative.me|Extremes + controls,Training,90,1,Alternative.me,Extremes + controls,701,6,0.008595118180436234,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Alternative.me|Extremes + controls,Later association,90,1,Alternative.me,Extremes + controls,602,6,0.0016444702780337161,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Alternative.me|Asymmetric + controls,Training,90,1,Alternative.me,Asymmetric + controls,701,6,0.008905660041196972,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Alternative.me|Asymmetric + controls,Later association,90,1,Alternative.me,Asymmetric + controls,602,6,0.00042762697823639506,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full EW|Level only,Training,90,1,Full EW,Level only,701,2,0.005452365087354583,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full EW|Level only,Later association,90,1,Full EW,Level only,602,2,2.170988999716794e-05,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full EW|Level + controls,Training,90,1,Full EW,Level + controls,701,5,0.011523827486122573,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full EW|Level + controls,Later association,90,1,Full EW,Level + controls,602,5,0.0003251621407599492,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full EW|Change + controls,Training,90,1,Full EW,Change + controls,701,5,0.006177651990280197,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full EW|Change + controls,Later association,90,1,Full EW,Change + controls,602,5,0.00028732170133405344,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full EW|Extremes + controls,Training,90,1,Full EW,Extremes + controls,701,6,0.015820797408258258,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full EW|Extremes + controls,Later association,90,1,Full EW,Extremes + controls,602,6,0.0013393965655313922,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full EW|Asymmetric + controls,Training,90,1,Full EW,Asymmetric + controls,701,6,0.01847353251427275,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full EW|Asymmetric + controls,Later association,90,1,Full EW,Asymmetric + controls,602,6,0.0009997889947156446,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full CW|Level only,Training,90,1,Full CW,Level only,701,2,0.005495378177880705,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full CW|Level only,Later association,90,1,Full CW,Level only,602,2,0.00018032126939537818,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full CW|Level + controls,Training,90,1,Full CW,Level + controls,701,5,0.011350760822393502,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full CW|Level + controls,Later association,90,1,Full CW,Level + controls,602,5,0.0005293162639413707,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full CW|Change + controls,Training,90,1,Full CW,Change + controls,701,5,0.009133652082561228,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full CW|Change + controls,Later association,90,1,Full CW,Change + controls,602,5,0.0011662372515675035,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full CW|Extremes + controls,Training,90,1,Full CW,Extremes + controls,701,6,0.00858214941038904,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full CW|Extremes + controls,Later association,90,1,Full CW,Extremes + controls,602,6,0.0015380056405769338,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full CW|Asymmetric + controls,Training,90,1,Full CW,Asymmetric + controls,701,6,0.015047002546138777,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full CW|Asymmetric + controls,Later association,90,1,Full CW,Asymmetric + controls,602,6,0.0006895032741326412,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced EW|Level only,Training,90,1,Reduced EW,Level only,701,2,0.0025984484761897297,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced EW|Level only,Later association,90,1,Reduced EW,Level only,602,2,0.0001230485738842324,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced EW|Level + controls,Training,90,1,Reduced EW,Level + controls,701,5,0.0087132482412009,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced EW|Level + controls,Later association,90,1,Reduced EW,Level + controls,602,5,0.0005393151000787633,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced EW|Change + controls,Training,90,1,Reduced EW,Change + controls,701,5,0.006694298279582456,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced EW|Change + controls,Later association,90,1,Reduced EW,Change + controls,602,5,0.001251463502322303,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced EW|Extremes + controls,Training,90,1,Reduced EW,Extremes + controls,701,6,0.011346161893111217,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced EW|Extremes + controls,Later association,90,1,Reduced EW,Extremes + controls,602,6,0.0012867852713120964,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced EW|Asymmetric + controls,Training,90,1,Reduced EW,Asymmetric + controls,701,6,0.013758239983751586,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced EW|Asymmetric + controls,Later association,90,1,Reduced EW,Asymmetric + controls,602,6,0.002662379127131187,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced CW|Level only,Training,90,1,Reduced CW,Level only,701,2,0.0006597115861050051,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced CW|Level only,Later association,90,1,Reduced CW,Level only,602,2,0.0002415525979899691,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced CW|Level + controls,Training,90,1,Reduced CW,Level + controls,701,5,0.005888788923940957,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced CW|Level + controls,Later association,90,1,Reduced CW,Level + controls,602,5,0.0004785065618583273,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced CW|Change + controls,Training,90,1,Reduced CW,Change + controls,701,5,0.008851132733420086,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced CW|Change + controls,Later association,90,1,Reduced CW,Change + controls,602,5,0.0023102319701100438,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced CW|Extremes + controls,Training,90,1,Reduced CW,Extremes + controls,701,6,0.006909233030406026,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced CW|Extremes + controls,Later association,90,1,Reduced CW,Extremes + controls,602,6,0.005531900216176777,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced CW|Asymmetric + controls,Training,90,1,Reduced CW,Asymmetric + controls,701,6,0.007636379024617779,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced CW|Asymmetric + controls,Later association,90,1,Reduced CW,Asymmetric + controls,602,6,0.0021271505420880077,2025-01-01,2026-08-25,2026-08-26,30
+90|1|PCA|Level only,Training,90,1,PCA,Level only,701,2,0.003028397473986977,2022-06-19,2024-12-30,2024-12-31,30
+90|1|PCA|Level only,Later association,90,1,PCA,Level only,602,2,0.0006747473198792653,2025-01-01,2026-08-25,2026-08-26,30
+90|1|PCA|Level + controls,Training,90,1,PCA,Level + controls,701,5,0.010039759214334532,2022-06-19,2024-12-30,2024-12-31,30
+90|1|PCA|Level + controls,Later association,90,1,PCA,Level + controls,602,5,0.0014442113893230468,2025-01-01,2026-08-25,2026-08-26,30
+90|1|PCA|Change + controls,Training,90,1,PCA,Change + controls,701,5,0.005484326945023654,2022-06-19,2024-12-30,2024-12-31,30
+90|1|PCA|Change + controls,Later association,90,1,PCA,Change + controls,602,5,0.006572780156710922,2025-01-01,2026-08-25,2026-08-26,30
+90|1|PCA|Extremes + controls,Training,90,1,PCA,Extremes + controls,701,6,0.013189746552612736,2022-06-19,2024-12-30,2024-12-31,30
+90|1|PCA|Extremes + controls,Later association,90,1,PCA,Extremes + controls,602,6,0.0033833416954844875,2025-01-01,2026-08-25,2026-08-26,30
+90|1|PCA|Asymmetric + controls,Training,90,1,PCA,Asymmetric + controls,701,6,0.013114830221213403,2022-06-19,2024-12-30,2024-12-31,30
+90|1|PCA|Asymmetric + controls,Later association,90,1,PCA,Asymmetric + controls,602,6,0.002010929992228183,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Momentum-volatility|Level only,Training,90,1,Momentum-volatility,Level only,701,2,9.925422753898072e-05,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Momentum-volatility|Level only,Later association,90,1,Momentum-volatility,Level only,602,2,0.0018533156105994264,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Momentum-volatility|Level + controls,Training,90,1,Momentum-volatility,Level + controls,701,5,0.005367670668763869,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Momentum-volatility|Level + controls,Later association,90,1,Momentum-volatility,Level + controls,602,5,0.006643648354707654,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Momentum-volatility|Change + controls,Training,90,1,Momentum-volatility,Change + controls,701,5,0.0057149120634878425,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Momentum-volatility|Change + controls,Later association,90,1,Momentum-volatility,Change + controls,602,5,0.0055489971391086135,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Momentum-volatility|Extremes + controls,Training,90,1,Momentum-volatility,Extremes + controls,701,6,0.005920457721560024,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Momentum-volatility|Extremes + controls,Later association,90,1,Momentum-volatility,Extremes + controls,602,6,0.003585921508953649,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Momentum-volatility|Asymmetric + controls,Training,90,1,Momentum-volatility,Asymmetric + controls,701,6,0.007527919426176255,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Momentum-volatility|Asymmetric + controls,Later association,90,1,Momentum-volatility,Asymmetric + controls,602,6,0.00702638144476031,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Directional four|Level only,Training,90,1,Directional four,Level only,701,2,0.00035640202925069087,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Directional four|Level only,Later association,90,1,Directional four,Level only,602,2,0.0006110368603792216,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Directional four|Level + controls,Training,90,1,Directional four,Level + controls,701,5,0.007116978960630016,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Directional four|Level + controls,Later association,90,1,Directional four,Level + controls,602,5,0.0008002897505775541,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Directional four|Change + controls,Training,90,1,Directional four,Change + controls,701,5,0.007426561103136775,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Directional four|Change + controls,Later association,90,1,Directional four,Change + controls,602,5,0.0004835334362790489,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Directional four|Extremes + controls,Training,90,1,Directional four,Extremes + controls,701,6,0.006486236755890107,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Directional four|Extremes + controls,Later association,90,1,Directional four,Extremes + controls,602,6,0.0023519500586995923,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Directional four|Asymmetric + controls,Training,90,1,Directional four,Asymmetric + controls,701,6,0.007236902805902945,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Directional four|Asymmetric + controls,Later association,90,1,Directional four,Asymmetric + controls,602,6,0.0014488170285624768,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Without momentum|Level only,Training,90,1,Without momentum,Level only,701,2,0.0009184234776029587,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Without momentum|Level only,Later association,90,1,Without momentum,Level only,602,2,0.00015107452364226948,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Without momentum|Level + controls,Training,90,1,Without momentum,Level + controls,701,5,0.008779201916939372,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Without momentum|Level + controls,Later association,90,1,Without momentum,Level + controls,602,5,0.0003417399000159582,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Without momentum|Change + controls,Training,90,1,Without momentum,Change + controls,701,5,0.006918333954287426,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Without momentum|Change + controls,Later association,90,1,Without momentum,Change + controls,602,5,0.0017185494982785432,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Without momentum|Extremes + controls,Training,90,1,Without momentum,Extremes + controls,701,6,0.00672931551047784,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Without momentum|Extremes + controls,Later association,90,1,Without momentum,Extremes + controls,602,6,0.0006141224891911268,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Without momentum|Asymmetric + controls,Training,90,1,Without momentum,Asymmetric + controls,701,6,0.010052209752899555,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Without momentum|Asymmetric + controls,Later association,90,1,Without momentum,Asymmetric + controls,602,6,0.0007275821543684113,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Alternative.me|Reverse direction,Training,90,1,Alternative.me,Reverse direction,699,6,0.8859082238883802,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Alternative.me|Reverse direction,Later association,90,1,Alternative.me,Reverse direction,602,6,0.8830052548190623,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full EW|Reverse direction,Training,90,1,Full EW,Reverse direction,699,6,0.45689997344247035,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full EW|Reverse direction,Later association,90,1,Full EW,Reverse direction,602,6,0.4858287088945856,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Full CW|Reverse direction,Training,90,1,Full CW,Reverse direction,699,6,0.28357274333032656,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Full CW|Reverse direction,Later association,90,1,Full CW,Reverse direction,602,6,0.3920236578429639,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced EW|Reverse direction,Training,90,1,Reduced EW,Reverse direction,699,6,0.2546162464695402,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced EW|Reverse direction,Later association,90,1,Reduced EW,Reverse direction,602,6,0.3688909717269776,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Reduced CW|Reverse direction,Training,90,1,Reduced CW,Reverse direction,699,6,0.18273970941274542,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Reduced CW|Reverse direction,Later association,90,1,Reduced CW,Reverse direction,602,6,0.16456178862932103,2025-01-01,2026-08-25,2026-08-26,30
+90|1|PCA|Reverse direction,Training,90,1,PCA,Reverse direction,699,6,0.4584985774162229,2022-06-19,2024-12-30,2024-12-31,30
+90|1|PCA|Reverse direction,Later association,90,1,PCA,Reverse direction,602,6,0.4148981932414266,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Momentum-volatility|Reverse direction,Training,90,1,Momentum-volatility,Reverse direction,699,6,0.7604152512102034,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Momentum-volatility|Reverse direction,Later association,90,1,Momentum-volatility,Reverse direction,602,6,0.7692585286013316,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Directional four|Reverse direction,Training,90,1,Directional four,Reverse direction,699,6,0.1274349080956314,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Directional four|Reverse direction,Later association,90,1,Directional four,Reverse direction,602,6,0.23429886158000113,2025-01-01,2026-08-25,2026-08-26,30
+90|1|Without momentum|Reverse direction,Training,90,1,Without momentum,Reverse direction,699,6,0.022127539808856844,2022-06-19,2024-12-30,2024-12-31,30
+90|1|Without momentum|Reverse direction,Later association,90,1,Without momentum,Reverse direction,602,6,0.08493804809345185,2025-01-01,2026-08-25,2026-08-26,30
+7|7|Alternative.me|Level + controls,Training,7,7,Alternative.me,Level + controls,695,5,0.005876708808182696,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Alternative.me|Level + controls,Later association,7,7,Alternative.me,Level + controls,596,5,0.006079809217886867,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Full EW|Level + controls,Training,7,7,Full EW,Level + controls,695,5,0.029064567222666593,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Full EW|Level + controls,Later association,7,7,Full EW,Level + controls,596,5,0.005487734348055162,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Full CW|Level + controls,Training,7,7,Full CW,Level + controls,695,5,0.0231282889990162,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Full CW|Level + controls,Later association,7,7,Full CW,Level + controls,596,5,0.005277840581728088,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Reduced EW|Level + controls,Training,7,7,Reduced EW,Level + controls,695,5,0.0086176974360187,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Reduced EW|Level + controls,Later association,7,7,Reduced EW,Level + controls,596,5,0.00622081266337926,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Reduced CW|Level + controls,Training,7,7,Reduced CW,Level + controls,695,5,0.00790283075252518,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Reduced CW|Level + controls,Later association,7,7,Reduced CW,Level + controls,596,5,0.005673093554331654,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Momentum-volatility|Level + controls,Training,7,7,Momentum-volatility,Level + controls,695,5,0.020207688050513428,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Momentum-volatility|Level + controls,Later association,7,7,Momentum-volatility,Level + controls,596,5,0.009786843466862316,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Directional four|Level + controls,Training,7,7,Directional four,Level + controls,695,5,0.012656795757160055,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Directional four|Level + controls,Later association,7,7,Directional four,Level + controls,596,5,0.007098622930276521,2025-01-01,2026-08-19,2026-08-26,30
+7|7|Without momentum|Level + controls,Training,7,7,Without momentum,Level + controls,695,5,0.008829223196802904,2022-06-19,2024-12-24,2024-12-31,30
+7|7|Without momentum|Level + controls,Later association,7,7,Without momentum,Level + controls,596,5,0.005304586010074885,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Alternative.me|Level + controls,Training,30,7,Alternative.me,Level + controls,695,5,0.005876708808182696,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Alternative.me|Level + controls,Later association,30,7,Alternative.me,Level + controls,596,5,0.006079809217886867,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Full EW|Level + controls,Training,30,7,Full EW,Level + controls,695,5,0.03797473092544934,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Full EW|Level + controls,Later association,30,7,Full EW,Level + controls,596,5,0.006798347716095332,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Full CW|Level + controls,Training,30,7,Full CW,Level + controls,695,5,0.0366146177235136,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Full CW|Level + controls,Later association,30,7,Full CW,Level + controls,596,5,0.0052484656546436526,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Reduced EW|Level + controls,Training,30,7,Reduced EW,Level + controls,695,5,0.01478084205310759,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Reduced EW|Level + controls,Later association,30,7,Reduced EW,Level + controls,596,5,0.007641596805938677,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Reduced CW|Level + controls,Training,30,7,Reduced CW,Level + controls,695,5,0.007277941740492122,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Reduced CW|Level + controls,Later association,30,7,Reduced CW,Level + controls,596,5,0.005348822658871044,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Momentum-volatility|Level + controls,Training,30,7,Momentum-volatility,Level + controls,695,5,0.02718676143817733,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Momentum-volatility|Level + controls,Later association,30,7,Momentum-volatility,Level + controls,596,5,0.035887071405457105,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Directional four|Level + controls,Training,30,7,Directional four,Level + controls,695,5,0.017371387673653205,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Directional four|Level + controls,Later association,30,7,Directional four,Level + controls,596,5,0.00623510972104635,2025-01-01,2026-08-19,2026-08-26,30
+30|7|Without momentum|Level + controls,Training,30,7,Without momentum,Level + controls,695,5,0.019073191551503776,2022-06-19,2024-12-24,2024-12-31,30
+30|7|Without momentum|Level + controls,Later association,30,7,Without momentum,Level + controls,596,5,0.005262543818080223,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Alternative.me|Level + controls,Training,60,7,Alternative.me,Level + controls,695,5,0.005876708808182696,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Alternative.me|Level + controls,Later association,60,7,Alternative.me,Level + controls,596,5,0.006079809217886867,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Full EW|Level + controls,Training,60,7,Full EW,Level + controls,695,5,0.022599491591633103,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Full EW|Level + controls,Later association,60,7,Full EW,Level + controls,596,5,0.005240784670013099,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Full CW|Level + controls,Training,60,7,Full CW,Level + controls,695,5,0.013399245715767782,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Full CW|Level + controls,Later association,60,7,Full CW,Level + controls,596,5,0.0053556935823112495,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Reduced EW|Level + controls,Training,60,7,Reduced EW,Level + controls,695,5,0.011622463418619278,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Reduced EW|Level + controls,Later association,60,7,Reduced EW,Level + controls,596,5,0.005347188170503947,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Reduced CW|Level + controls,Training,60,7,Reduced CW,Level + controls,695,5,0.004093378988894614,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Reduced CW|Level + controls,Later association,60,7,Reduced CW,Level + controls,596,5,0.007441328551959447,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Momentum-volatility|Level + controls,Training,60,7,Momentum-volatility,Level + controls,695,5,0.009888062944311327,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Momentum-volatility|Level + controls,Later association,60,7,Momentum-volatility,Level + controls,596,5,0.03554784206699879,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Directional four|Level + controls,Training,60,7,Directional four,Level + controls,695,5,0.011469438325493297,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Directional four|Level + controls,Later association,60,7,Directional four,Level + controls,596,5,0.006342844142473103,2025-01-01,2026-08-19,2026-08-26,30
+60|7|Without momentum|Level + controls,Training,60,7,Without momentum,Level + controls,695,5,0.018130302903420104,2022-06-19,2024-12-24,2024-12-31,30
+60|7|Without momentum|Level + controls,Later association,60,7,Without momentum,Level + controls,596,5,0.0065712765532836,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Alternative.me|Level only,Training,90,7,Alternative.me,Level only,695,2,0.0030389756984317007,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Alternative.me|Level only,Later association,90,7,Alternative.me,Level only,596,2,8.204702368619365e-07,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Alternative.me|Level + controls,Training,90,7,Alternative.me,Level + controls,695,5,0.005876708808182696,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Alternative.me|Level + controls,Later association,90,7,Alternative.me,Level + controls,596,5,0.006079809217886867,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Alternative.me|Change + controls,Training,90,7,Alternative.me,Change + controls,695,5,0.004198078007539685,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Alternative.me|Change + controls,Later association,90,7,Alternative.me,Change + controls,596,5,0.005419771502199633,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Alternative.me|Extremes + controls,Training,90,7,Alternative.me,Extremes + controls,695,6,0.004527343394388983,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Alternative.me|Extremes + controls,Later association,90,7,Alternative.me,Extremes + controls,596,6,0.01418993678593794,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Alternative.me|Asymmetric + controls,Training,90,7,Alternative.me,Asymmetric + controls,695,6,0.009678031411573196,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Alternative.me|Asymmetric + controls,Later association,90,7,Alternative.me,Asymmetric + controls,596,6,0.0063568897162626925,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full EW|Level only,Training,90,7,Full EW,Level only,695,2,0.01420721921274437,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full EW|Level only,Later association,90,7,Full EW,Level only,596,2,0.0006061933911405415,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full EW|Level + controls,Training,90,7,Full EW,Level + controls,695,5,0.02468848582795169,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full EW|Level + controls,Later association,90,7,Full EW,Level + controls,596,5,0.005235552334596161,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full EW|Change + controls,Training,90,7,Full EW,Change + controls,695,5,0.006304374062594209,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full EW|Change + controls,Later association,90,7,Full EW,Change + controls,596,5,0.005275856256717448,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full EW|Extremes + controls,Training,90,7,Full EW,Extremes + controls,695,6,0.032782388814437624,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full EW|Extremes + controls,Later association,90,7,Full EW,Extremes + controls,596,6,0.006255243885225026,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full EW|Asymmetric + controls,Training,90,7,Full EW,Asymmetric + controls,695,6,0.03632865315460976,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full EW|Asymmetric + controls,Later association,90,7,Full EW,Asymmetric + controls,596,6,0.005698384224367414,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full CW|Level only,Training,90,7,Full CW,Level only,695,2,0.00936723267849171,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full CW|Level only,Later association,90,7,Full CW,Level only,596,2,0.00011108625866218524,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full CW|Level + controls,Training,90,7,Full CW,Level + controls,695,5,0.01667268510621145,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full CW|Level + controls,Later association,90,7,Full CW,Level + controls,596,5,0.005491315503237892,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full CW|Change + controls,Training,90,7,Full CW,Change + controls,695,5,0.004632619137512117,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full CW|Change + controls,Later association,90,7,Full CW,Change + controls,596,5,0.005478665951799022,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full CW|Extremes + controls,Training,90,7,Full CW,Extremes + controls,695,6,0.014341510084012188,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full CW|Extremes + controls,Later association,90,7,Full CW,Extremes + controls,596,6,0.008077622553135377,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full CW|Asymmetric + controls,Training,90,7,Full CW,Asymmetric + controls,695,6,0.021778709254929973,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full CW|Asymmetric + controls,Later association,90,7,Full CW,Asymmetric + controls,596,6,0.005959397888341433,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced EW|Level only,Training,90,7,Reduced EW,Level only,695,2,0.00728320756898182,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced EW|Level only,Later association,90,7,Reduced EW,Level only,596,2,0.00028516203375694715,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced EW|Level + controls,Training,90,7,Reduced EW,Level + controls,695,5,0.012190693716945478,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced EW|Level + controls,Later association,90,7,Reduced EW,Level + controls,596,5,0.005241293187007279,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced EW|Change + controls,Training,90,7,Reduced EW,Change + controls,695,5,0.0047404490554656675,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced EW|Change + controls,Later association,90,7,Reduced EW,Change + controls,596,5,0.005265977915727249,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced EW|Extremes + controls,Training,90,7,Reduced EW,Extremes + controls,695,6,0.022340469388353545,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced EW|Extremes + controls,Later association,90,7,Reduced EW,Extremes + controls,596,6,0.008431592953724865,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced EW|Asymmetric + controls,Training,90,7,Reduced EW,Asymmetric + controls,695,6,0.03434227004944235,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced EW|Asymmetric + controls,Later association,90,7,Reduced EW,Asymmetric + controls,596,6,0.006987605585253687,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced CW|Level only,Training,90,7,Reduced CW,Level only,695,2,2.7934807912077808e-05,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced CW|Level only,Later association,90,7,Reduced CW,Level only,596,2,0.0002970632596100975,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced CW|Level + controls,Training,90,7,Reduced CW,Level + controls,695,5,0.004648722728903043,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced CW|Level + controls,Later association,90,7,Reduced CW,Level + controls,596,5,0.0053601138020547,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced CW|Change + controls,Training,90,7,Reduced CW,Change + controls,695,5,0.004048432619140674,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced CW|Change + controls,Later association,90,7,Reduced CW,Change + controls,596,5,0.005235836106461056,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced CW|Extremes + controls,Training,90,7,Reduced CW,Extremes + controls,695,6,0.006409069034029047,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced CW|Extremes + controls,Later association,90,7,Reduced CW,Extremes + controls,596,6,0.007312247529275506,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced CW|Asymmetric + controls,Training,90,7,Reduced CW,Asymmetric + controls,695,6,0.006769364497585695,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced CW|Asymmetric + controls,Later association,90,7,Reduced CW,Asymmetric + controls,596,6,0.006165945613784252,2025-01-01,2026-08-19,2026-08-26,30
+90|7|PCA|Level only,Training,90,7,PCA,Level only,695,2,0.014487292926502637,2022-06-19,2024-12-24,2024-12-31,30
+90|7|PCA|Level only,Later association,90,7,PCA,Level only,596,2,0.019125633461229086,2025-01-01,2026-08-19,2026-08-26,30
+90|7|PCA|Level + controls,Training,90,7,PCA,Level + controls,695,5,0.03498175415348592,2022-06-19,2024-12-24,2024-12-31,30
+90|7|PCA|Level + controls,Later association,90,7,PCA,Level + controls,596,5,0.044900931698334534,2025-01-01,2026-08-19,2026-08-26,30
+90|7|PCA|Change + controls,Training,90,7,PCA,Change + controls,695,5,0.005615728639106754,2022-06-19,2024-12-24,2024-12-31,30
+90|7|PCA|Change + controls,Later association,90,7,PCA,Change + controls,596,5,0.0056549828461675,2025-01-01,2026-08-19,2026-08-26,30
+90|7|PCA|Extremes + controls,Training,90,7,PCA,Extremes + controls,695,6,0.034369926242786786,2022-06-19,2024-12-24,2024-12-31,30
+90|7|PCA|Extremes + controls,Later association,90,7,PCA,Extremes + controls,596,6,0.04325347616036501,2025-01-01,2026-08-19,2026-08-26,30
+90|7|PCA|Asymmetric + controls,Training,90,7,PCA,Asymmetric + controls,695,6,0.035591558185385064,2022-06-19,2024-12-24,2024-12-31,30
+90|7|PCA|Asymmetric + controls,Later association,90,7,PCA,Asymmetric + controls,596,6,0.0463982935919508,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Momentum-volatility|Level only,Training,90,7,Momentum-volatility,Level only,695,2,0.0008732760032904574,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Momentum-volatility|Level only,Later association,90,7,Momentum-volatility,Level only,596,2,0.001872524224190042,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Momentum-volatility|Level + controls,Training,90,7,Momentum-volatility,Level + controls,695,5,0.007261474121790457,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Momentum-volatility|Level + controls,Later association,90,7,Momentum-volatility,Level + controls,596,5,0.02744034185878541,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Momentum-volatility|Change + controls,Training,90,7,Momentum-volatility,Change + controls,695,5,0.005573065142183142,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Momentum-volatility|Change + controls,Later association,90,7,Momentum-volatility,Change + controls,596,5,0.009725320151729333,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Momentum-volatility|Extremes + controls,Training,90,7,Momentum-volatility,Extremes + controls,695,6,0.013103189664314563,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Momentum-volatility|Extremes + controls,Later association,90,7,Momentum-volatility,Extremes + controls,596,6,0.012941733081044071,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Momentum-volatility|Asymmetric + controls,Training,90,7,Momentum-volatility,Asymmetric + controls,695,6,0.022058092792198947,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Momentum-volatility|Asymmetric + controls,Later association,90,7,Momentum-volatility,Asymmetric + controls,596,6,0.02744366909520246,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Directional four|Level only,Training,90,7,Directional four,Level only,695,2,0.006198422199868658,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Directional four|Level only,Later association,90,7,Directional four,Level only,596,2,0.0019585998487609,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Directional four|Level + controls,Training,90,7,Directional four,Level + controls,695,5,0.010427510576248689,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Directional four|Level + controls,Later association,90,7,Directional four,Level + controls,596,5,0.007938883376339079,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Directional four|Change + controls,Training,90,7,Directional four,Change + controls,695,5,0.00426939002043536,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Directional four|Change + controls,Later association,90,7,Directional four,Change + controls,596,5,0.005296641232303334,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Directional four|Extremes + controls,Training,90,7,Directional four,Extremes + controls,695,6,0.016783699643951766,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Directional four|Extremes + controls,Later association,90,7,Directional four,Extremes + controls,596,6,0.007876948808563378,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Directional four|Asymmetric + controls,Training,90,7,Directional four,Asymmetric + controls,695,6,0.01846075830277849,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Directional four|Asymmetric + controls,Later association,90,7,Directional four,Asymmetric + controls,596,6,0.009397900370555656,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Without momentum|Level only,Training,90,7,Without momentum,Level only,695,2,0.009478386689539375,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Without momentum|Level only,Later association,90,7,Without momentum,Level only,596,2,0.0021840437208950902,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Without momentum|Level + controls,Training,90,7,Without momentum,Level + controls,695,5,0.015816634157789777,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Without momentum|Level + controls,Later association,90,7,Without momentum,Level + controls,596,5,0.007627136792897504,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Without momentum|Change + controls,Training,90,7,Without momentum,Change + controls,695,5,0.004238377297472229,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Without momentum|Change + controls,Later association,90,7,Without momentum,Change + controls,596,5,0.0052439927251983764,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Without momentum|Extremes + controls,Training,90,7,Without momentum,Extremes + controls,695,6,0.01205851473592845,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Without momentum|Extremes + controls,Later association,90,7,Without momentum,Extremes + controls,596,6,0.006233480575537076,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Without momentum|Asymmetric + controls,Training,90,7,Without momentum,Asymmetric + controls,695,6,0.02055000244625993,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Without momentum|Asymmetric + controls,Later association,90,7,Without momentum,Asymmetric + controls,596,6,0.007747967638833675,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Alternative.me|Reverse direction,Training,90,7,Alternative.me,Reverse direction,687,6,0.6094120044972835,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Alternative.me|Reverse direction,Later association,90,7,Alternative.me,Reverse direction,596,6,0.6690334739961326,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full EW|Reverse direction,Training,90,7,Full EW,Reverse direction,687,6,0.24912134799974783,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full EW|Reverse direction,Later association,90,7,Full EW,Reverse direction,596,6,0.1721676374527592,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Full CW|Reverse direction,Training,90,7,Full CW,Reverse direction,687,6,0.15203624411984507,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Full CW|Reverse direction,Later association,90,7,Full CW,Reverse direction,596,6,0.12072015655375246,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced EW|Reverse direction,Training,90,7,Reduced EW,Reverse direction,687,6,0.14916614852137033,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced EW|Reverse direction,Later association,90,7,Reduced EW,Reverse direction,596,6,0.15925513064339114,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Reduced CW|Reverse direction,Training,90,7,Reduced CW,Reverse direction,687,6,0.10423357088544838,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Reduced CW|Reverse direction,Later association,90,7,Reduced CW,Reverse direction,596,6,0.0635146720335914,2025-01-01,2026-08-19,2026-08-26,30
+90|7|PCA|Reverse direction,Training,90,7,PCA,Reverse direction,687,6,0.3298290010114089,2022-06-19,2024-12-24,2024-12-31,30
+90|7|PCA|Reverse direction,Later association,90,7,PCA,Reverse direction,596,6,0.24478877622973938,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Momentum-volatility|Reverse direction,Training,90,7,Momentum-volatility,Reverse direction,687,6,0.4336766600484343,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Momentum-volatility|Reverse direction,Later association,90,7,Momentum-volatility,Reverse direction,596,6,0.3029206922857164,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Directional four|Reverse direction,Training,90,7,Directional four,Reverse direction,687,6,0.029369408370223615,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Directional four|Reverse direction,Later association,90,7,Directional four,Reverse direction,596,6,0.055751038264697295,2025-01-01,2026-08-19,2026-08-26,30
+90|7|Without momentum|Reverse direction,Training,90,7,Without momentum,Reverse direction,687,6,0.018062721591885267,2022-06-19,2024-12-24,2024-12-31,30
+90|7|Without momentum|Reverse direction,Later association,90,7,Without momentum,Reverse direction,596,6,0.02309936132945778,2025-01-01,2026-08-19,2026-08-26,30
+7|14|Alternative.me|Level + controls,Training,7,14,Alternative.me,Level + controls,688,5,0.015462138940814052,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Alternative.me|Level + controls,Later association,7,14,Alternative.me,Level + controls,589,5,0.05040710092833456,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Full EW|Level + controls,Training,7,14,Full EW,Level + controls,688,5,0.01436808722568006,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Full EW|Level + controls,Later association,7,14,Full EW,Level + controls,589,5,0.04971124731987098,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Full CW|Level + controls,Training,7,14,Full CW,Level + controls,688,5,0.016913664597020817,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Full CW|Level + controls,Later association,7,14,Full CW,Level + controls,589,5,0.04764369661778822,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Reduced EW|Level + controls,Training,7,14,Reduced EW,Level + controls,688,5,0.009048286762688207,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Reduced EW|Level + controls,Later association,7,14,Reduced EW,Level + controls,589,5,0.04748489085470231,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Reduced CW|Level + controls,Training,7,14,Reduced CW,Level + controls,688,5,0.011277790864274828,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Reduced CW|Level + controls,Later association,7,14,Reduced CW,Level + controls,589,5,0.046248964962159356,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Momentum-volatility|Level + controls,Training,7,14,Momentum-volatility,Level + controls,688,5,0.024009230580191998,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Momentum-volatility|Level + controls,Later association,7,14,Momentum-volatility,Level + controls,589,5,0.049809699789786666,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Directional four|Level + controls,Training,7,14,Directional four,Level + controls,688,5,0.009677972033669935,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Directional four|Level + controls,Later association,7,14,Directional four,Level + controls,589,5,0.050240073617647485,2025-01-01,2026-08-12,2026-08-26,30
+7|14|Without momentum|Level + controls,Training,7,14,Without momentum,Level + controls,688,5,0.009092921843334878,2022-06-19,2024-12-17,2024-12-31,30
+7|14|Without momentum|Level + controls,Later association,7,14,Without momentum,Level + controls,589,5,0.04689580375222613,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Alternative.me|Level + controls,Training,30,14,Alternative.me,Level + controls,688,5,0.015462138940814052,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Alternative.me|Level + controls,Later association,30,14,Alternative.me,Level + controls,589,5,0.05040710092833456,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Full EW|Level + controls,Training,30,14,Full EW,Level + controls,688,5,0.023868781288740704,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Full EW|Level + controls,Later association,30,14,Full EW,Level + controls,589,5,0.04690065309215197,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Full CW|Level + controls,Training,30,14,Full CW,Level + controls,688,5,0.0317811107325473,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Full CW|Level + controls,Later association,30,14,Full CW,Level + controls,589,5,0.047525285337727596,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Reduced EW|Level + controls,Training,30,14,Reduced EW,Level + controls,688,5,0.013812080442833996,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Reduced EW|Level + controls,Later association,30,14,Reduced EW,Level + controls,589,5,0.047356746188144005,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Reduced CW|Level + controls,Training,30,14,Reduced CW,Level + controls,688,5,0.011924874502716953,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Reduced CW|Level + controls,Later association,30,14,Reduced CW,Level + controls,589,5,0.04696072285510422,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Momentum-volatility|Level + controls,Training,30,14,Momentum-volatility,Level + controls,688,5,0.03897801028037695,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Momentum-volatility|Level + controls,Later association,30,14,Momentum-volatility,Level + controls,589,5,0.09297653166342912,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Directional four|Level + controls,Training,30,14,Directional four,Level + controls,688,5,0.012966499945035959,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Directional four|Level + controls,Later association,30,14,Directional four,Level + controls,589,5,0.04615788988551617,2025-01-01,2026-08-12,2026-08-26,30
+30|14|Without momentum|Level + controls,Training,30,14,Without momentum,Level + controls,688,5,0.013867659663895915,2022-06-19,2024-12-17,2024-12-31,30
+30|14|Without momentum|Level + controls,Later association,30,14,Without momentum,Level + controls,589,5,0.046336886637666996,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Alternative.me|Level + controls,Training,60,14,Alternative.me,Level + controls,688,5,0.015462138940814052,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Alternative.me|Level + controls,Later association,60,14,Alternative.me,Level + controls,589,5,0.05040710092833456,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Full EW|Level + controls,Training,60,14,Full EW,Level + controls,688,5,0.014747511316223538,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Full EW|Level + controls,Later association,60,14,Full EW,Level + controls,589,5,0.04762330865591835,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Full CW|Level + controls,Training,60,14,Full CW,Level + controls,688,5,0.008702882481626983,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Full CW|Level + controls,Later association,60,14,Full CW,Level + controls,589,5,0.047579566891656655,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Reduced EW|Level + controls,Training,60,14,Reduced EW,Level + controls,688,5,0.01573552841850434,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Reduced EW|Level + controls,Later association,60,14,Reduced EW,Level + controls,589,5,0.04688966253185067,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Reduced CW|Level + controls,Training,60,14,Reduced CW,Level + controls,688,5,0.007740899415165425,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Reduced CW|Level + controls,Later association,60,14,Reduced CW,Level + controls,589,5,0.04618431725215133,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Momentum-volatility|Level + controls,Training,60,14,Momentum-volatility,Level + controls,688,5,0.017092833810692265,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Momentum-volatility|Level + controls,Later association,60,14,Momentum-volatility,Level + controls,589,5,0.07265370524504045,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Directional four|Level + controls,Training,60,14,Directional four,Level + controls,688,5,0.009410484736948166,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Directional four|Level + controls,Later association,60,14,Directional four,Level + controls,589,5,0.04886209670715336,2025-01-01,2026-08-12,2026-08-26,30
+60|14|Without momentum|Level + controls,Training,60,14,Without momentum,Level + controls,688,5,0.01321040934118678,2022-06-19,2024-12-17,2024-12-31,30
+60|14|Without momentum|Level + controls,Later association,60,14,Without momentum,Level + controls,589,5,0.048179781598000404,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Alternative.me|Level only,Training,90,14,Alternative.me,Level only,688,2,0.008793550943729467,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Alternative.me|Level only,Later association,90,14,Alternative.me,Level only,589,2,8.141680736628576e-05,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Alternative.me|Level + controls,Training,90,14,Alternative.me,Level + controls,688,5,0.015462138940814052,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Alternative.me|Level + controls,Later association,90,14,Alternative.me,Level + controls,589,5,0.05040710092833456,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Alternative.me|Change + controls,Training,90,14,Alternative.me,Change + controls,688,5,0.007735606057468036,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Alternative.me|Change + controls,Later association,90,14,Alternative.me,Change + controls,589,5,0.04631395941721428,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Alternative.me|Extremes + controls,Training,90,14,Alternative.me,Extremes + controls,688,6,0.013597171566636312,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Alternative.me|Extremes + controls,Later association,90,14,Alternative.me,Extremes + controls,589,6,0.05060753071054791,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Alternative.me|Asymmetric + controls,Training,90,14,Alternative.me,Asymmetric + controls,688,6,0.019813070849776127,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Alternative.me|Asymmetric + controls,Later association,90,14,Alternative.me,Asymmetric + controls,589,6,0.054629351778075375,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full EW|Level only,Training,90,14,Full EW,Level only,688,2,0.0050970760456450215,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full EW|Level only,Later association,90,14,Full EW,Level only,589,2,0.0003647626580797203,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full EW|Level + controls,Training,90,14,Full EW,Level + controls,688,5,0.018999355158534237,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full EW|Level + controls,Later association,90,14,Full EW,Level + controls,589,5,0.04642253528213014,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full EW|Change + controls,Training,90,14,Full EW,Change + controls,688,5,0.008373117540537045,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full EW|Change + controls,Later association,90,14,Full EW,Change + controls,589,5,0.046263461192002864,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full EW|Extremes + controls,Training,90,14,Full EW,Extremes + controls,688,6,0.018454219359501423,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full EW|Extremes + controls,Later association,90,14,Full EW,Extremes + controls,589,6,0.047660488933224054,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full EW|Asymmetric + controls,Training,90,14,Full EW,Asymmetric + controls,688,6,0.01987525707282689,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full EW|Asymmetric + controls,Later association,90,14,Full EW,Asymmetric + controls,589,6,0.04803315630126603,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full CW|Level only,Training,90,14,Full CW,Level only,688,2,0.001354438980426198,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full CW|Level only,Later association,90,14,Full CW,Level only,589,2,0.00023480030389311235,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full CW|Level + controls,Training,90,14,Full CW,Level + controls,688,5,0.011244674914725805,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full CW|Level + controls,Later association,90,14,Full CW,Level + controls,589,5,0.04931947240739243,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full CW|Change + controls,Training,90,14,Full CW,Change + controls,688,5,0.00802646742198132,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full CW|Change + controls,Later association,90,14,Full CW,Change + controls,589,5,0.04618436868056364,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full CW|Extremes + controls,Training,90,14,Full CW,Extremes + controls,688,6,0.01275078476065783,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full CW|Extremes + controls,Later association,90,14,Full CW,Extremes + controls,589,6,0.04962658753748117,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full CW|Asymmetric + controls,Training,90,14,Full CW,Asymmetric + controls,688,6,0.011244674971191082,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full CW|Asymmetric + controls,Later association,90,14,Full CW,Asymmetric + controls,589,6,0.04981323461209308,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced EW|Level only,Training,90,14,Reduced EW,Level only,688,2,0.007727550563503827,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced EW|Level only,Later association,90,14,Reduced EW,Level only,589,2,9.549756520077501e-05,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced EW|Level + controls,Training,90,14,Reduced EW,Level + controls,688,5,0.019887769184337545,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced EW|Level + controls,Later association,90,14,Reduced EW,Level + controls,589,5,0.04660598187171283,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced EW|Change + controls,Training,90,14,Reduced EW,Change + controls,688,5,0.008264935443950017,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced EW|Change + controls,Later association,90,14,Reduced EW,Change + controls,589,5,0.04628432007380967,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced EW|Extremes + controls,Training,90,14,Reduced EW,Extremes + controls,688,6,0.029351351079906496,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced EW|Extremes + controls,Later association,90,14,Reduced EW,Extremes + controls,589,6,0.05019234850594212,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced EW|Asymmetric + controls,Training,90,14,Reduced EW,Asymmetric + controls,688,6,0.04205267159576154,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced EW|Asymmetric + controls,Later association,90,14,Reduced EW,Asymmetric + controls,589,6,0.04673095125771243,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced CW|Level only,Training,90,14,Reduced CW,Level only,688,2,0.0001924843199748727,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced CW|Level only,Later association,90,14,Reduced CW,Level only,589,2,0.0011225382780704063,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced CW|Level + controls,Training,90,14,Reduced CW,Level + controls,688,5,0.008193017870842811,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced CW|Level + controls,Later association,90,14,Reduced CW,Level + controls,589,5,0.04712602770694363,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced CW|Change + controls,Training,90,14,Reduced CW,Change + controls,688,5,0.007845959828187477,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced CW|Change + controls,Later association,90,14,Reduced CW,Change + controls,589,5,0.046184629546748734,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced CW|Extremes + controls,Training,90,14,Reduced CW,Extremes + controls,688,6,0.009844907919137835,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced CW|Extremes + controls,Later association,90,14,Reduced CW,Extremes + controls,589,6,0.05158473666224772,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced CW|Asymmetric + controls,Training,90,14,Reduced CW,Asymmetric + controls,688,6,0.010135782699751905,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced CW|Asymmetric + controls,Later association,90,14,Reduced CW,Asymmetric + controls,589,6,0.05046159662619221,2025-01-01,2026-08-12,2026-08-26,30
+90|14|PCA|Level only,Training,90,14,PCA,Level only,688,2,0.012031881286605595,2022-06-19,2024-12-17,2024-12-31,30
+90|14|PCA|Level only,Later association,90,14,PCA,Level only,589,2,0.0108296039026331,2025-01-01,2026-08-12,2026-08-26,30
+90|14|PCA|Level + controls,Training,90,14,PCA,Level + controls,688,5,0.03748506955912134,2022-06-19,2024-12-17,2024-12-31,30
+90|14|PCA|Level + controls,Later association,90,14,PCA,Level + controls,589,5,0.0880092274795351,2025-01-01,2026-08-12,2026-08-26,30
+90|14|PCA|Change + controls,Training,90,14,PCA,Change + controls,688,5,0.00867592574586662,2022-06-19,2024-12-17,2024-12-31,30
+90|14|PCA|Change + controls,Later association,90,14,PCA,Change + controls,589,5,0.046180359580840546,2025-01-01,2026-08-12,2026-08-26,30
+90|14|PCA|Extremes + controls,Training,90,14,PCA,Extremes + controls,688,6,0.03464690560611583,2022-06-19,2024-12-17,2024-12-31,30
+90|14|PCA|Extremes + controls,Later association,90,14,PCA,Extremes + controls,589,6,0.09278059371046599,2025-01-01,2026-08-12,2026-08-26,30
+90|14|PCA|Asymmetric + controls,Training,90,14,PCA,Asymmetric + controls,688,6,0.04272823025716155,2022-06-19,2024-12-17,2024-12-31,30
+90|14|PCA|Asymmetric + controls,Later association,90,14,PCA,Asymmetric + controls,589,6,0.0893096867753217,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Momentum-volatility|Level only,Training,90,14,Momentum-volatility,Level only,688,2,0.0005014068346973488,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Momentum-volatility|Level only,Later association,90,14,Momentum-volatility,Level only,589,2,1.7678115784347526e-05,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Momentum-volatility|Level + controls,Training,90,14,Momentum-volatility,Level + controls,688,5,0.015630915039483995,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Momentum-volatility|Level + controls,Later association,90,14,Momentum-volatility,Level + controls,589,5,0.05764373110487375,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Momentum-volatility|Change + controls,Training,90,14,Momentum-volatility,Change + controls,688,5,0.007729658492333424,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Momentum-volatility|Change + controls,Later association,90,14,Momentum-volatility,Change + controls,589,5,0.04716722701897946,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Momentum-volatility|Extremes + controls,Training,90,14,Momentum-volatility,Extremes + controls,688,6,0.019875377127475002,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Momentum-volatility|Extremes + controls,Later association,90,14,Momentum-volatility,Extremes + controls,589,6,0.05046381754011586,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Momentum-volatility|Asymmetric + controls,Training,90,14,Momentum-volatility,Asymmetric + controls,688,6,0.024274679064579252,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Momentum-volatility|Asymmetric + controls,Later association,90,14,Momentum-volatility,Asymmetric + controls,589,6,0.05896586874872667,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Directional four|Level only,Training,90,14,Directional four,Level only,688,2,0.0008850846636527798,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Directional four|Level only,Later association,90,14,Directional four,Level only,589,2,0.009199916662664953,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Directional four|Level + controls,Training,90,14,Directional four,Level + controls,688,5,0.009351646658448343,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Directional four|Level + controls,Later association,90,14,Directional four,Level + controls,589,5,0.049363780566670123,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Directional four|Change + controls,Training,90,14,Directional four,Change + controls,688,5,0.008098593106532825,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Directional four|Change + controls,Later association,90,14,Directional four,Change + controls,589,5,0.046170904176154326,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Directional four|Extremes + controls,Training,90,14,Directional four,Extremes + controls,688,6,0.013451706526069973,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Directional four|Extremes + controls,Later association,90,14,Directional four,Extremes + controls,589,6,0.05158780087527415,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Directional four|Asymmetric + controls,Training,90,14,Directional four,Asymmetric + controls,688,6,0.012475759435650602,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Directional four|Asymmetric + controls,Later association,90,14,Directional four,Asymmetric + controls,589,6,0.05330595301657115,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Without momentum|Level only,Training,90,14,Without momentum,Level only,688,2,0.0022238460767318724,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Without momentum|Level only,Later association,90,14,Without momentum,Level only,589,2,0.006980597603594596,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Without momentum|Level + controls,Training,90,14,Without momentum,Level + controls,688,5,0.012870906633280277,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Without momentum|Level + controls,Later association,90,14,Without momentum,Level + controls,589,5,0.04992175560654932,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Without momentum|Change + controls,Training,90,14,Without momentum,Change + controls,688,5,0.008629774556928704,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Without momentum|Change + controls,Later association,90,14,Without momentum,Change + controls,589,5,0.04615565516329101,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Without momentum|Extremes + controls,Training,90,14,Without momentum,Extremes + controls,688,6,0.012099004388274492,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Without momentum|Extremes + controls,Later association,90,14,Without momentum,Extremes + controls,589,6,0.05320129182927558,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Without momentum|Asymmetric + controls,Training,90,14,Without momentum,Asymmetric + controls,688,6,0.014709670099409933,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Without momentum|Asymmetric + controls,Later association,90,14,Without momentum,Asymmetric + controls,589,6,0.055641006587376696,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Alternative.me|Reverse direction,Training,90,14,Alternative.me,Reverse direction,673,6,0.38055582272585053,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Alternative.me|Reverse direction,Later association,90,14,Alternative.me,Reverse direction,589,6,0.551742247996091,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full EW|Reverse direction,Training,90,14,Full EW,Reverse direction,673,6,0.20382159771893493,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full EW|Reverse direction,Later association,90,14,Full EW,Reverse direction,589,6,0.09692380719983862,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Full CW|Reverse direction,Training,90,14,Full CW,Reverse direction,673,6,0.10115122888208505,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Full CW|Reverse direction,Later association,90,14,Full CW,Reverse direction,589,6,0.07888283330016577,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced EW|Reverse direction,Training,90,14,Reduced EW,Reverse direction,673,6,0.09686490727829322,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced EW|Reverse direction,Later association,90,14,Reduced EW,Reverse direction,589,6,0.10027544091250762,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Reduced CW|Reverse direction,Training,90,14,Reduced CW,Reverse direction,673,6,0.0935417193605852,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Reduced CW|Reverse direction,Later association,90,14,Reduced CW,Reverse direction,589,6,0.04204997956366063,2025-01-01,2026-08-12,2026-08-26,30
+90|14|PCA|Reverse direction,Training,90,14,PCA,Reverse direction,673,6,0.24319068092028318,2022-06-19,2024-12-17,2024-12-31,30
+90|14|PCA|Reverse direction,Later association,90,14,PCA,Reverse direction,589,6,0.10129828885980696,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Momentum-volatility|Reverse direction,Training,90,14,Momentum-volatility,Reverse direction,673,6,0.24459553140244228,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Momentum-volatility|Reverse direction,Later association,90,14,Momentum-volatility,Reverse direction,589,6,0.13632429955946535,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Directional four|Reverse direction,Training,90,14,Directional four,Reverse direction,673,6,0.05654762102470834,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Directional four|Reverse direction,Later association,90,14,Directional four,Reverse direction,589,6,0.062017818418477866,2025-01-01,2026-08-12,2026-08-26,30
+90|14|Without momentum|Reverse direction,Training,90,14,Without momentum,Reverse direction,673,6,0.036900304153103414,2022-06-19,2024-12-17,2024-12-31,30
+90|14|Without momentum|Reverse direction,Later association,90,14,Without momentum,Reverse direction,589,6,0.026538131790378228,2025-01-01,2026-08-12,2026-08-26,30
+7|30|Alternative.me|Level + controls,Training,7,30,Alternative.me,Level + controls,672,5,0.04002698854056563,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Alternative.me|Level + controls,Later association,7,30,Alternative.me,Level + controls,573,5,0.13436237365857162,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Full EW|Level + controls,Training,7,30,Full EW,Level + controls,672,5,0.01993595030330053,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Full EW|Level + controls,Later association,7,30,Full EW,Level + controls,573,5,0.13443101874763852,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Full CW|Level + controls,Training,7,30,Full CW,Level + controls,672,5,0.020759275222325013,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Full CW|Level + controls,Later association,7,30,Full CW,Level + controls,573,5,0.13167907743841145,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Reduced EW|Level + controls,Training,7,30,Reduced EW,Level + controls,672,5,0.01973503422847256,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Reduced EW|Level + controls,Later association,7,30,Reduced EW,Level + controls,573,5,0.1316581166519526,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Reduced CW|Level + controls,Training,7,30,Reduced CW,Level + controls,672,5,0.019996639088195933,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Reduced CW|Level + controls,Later association,7,30,Reduced CW,Level + controls,573,5,0.1311389428004427,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Momentum-volatility|Level + controls,Training,7,30,Momentum-volatility,Level + controls,672,5,0.026571002999436932,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Momentum-volatility|Level + controls,Later association,7,30,Momentum-volatility,Level + controls,573,5,0.13302866510833355,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Directional four|Level + controls,Training,7,30,Directional four,Level + controls,672,5,0.020147328892142546,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Directional four|Level + controls,Later association,7,30,Directional four,Level + controls,573,5,0.13447741372457667,2025-01-01,2026-07-27,2026-08-26,30
+7|30|Without momentum|Level + controls,Training,7,30,Without momentum,Level + controls,672,5,0.019736161022313348,2022-06-19,2024-12-01,2024-12-31,30
+7|30|Without momentum|Level + controls,Later association,7,30,Without momentum,Level + controls,573,5,0.13197468740592322,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Alternative.me|Level + controls,Training,30,30,Alternative.me,Level + controls,672,5,0.04002698854056563,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Alternative.me|Level + controls,Later association,30,30,Alternative.me,Level + controls,573,5,0.13436237365857162,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Full EW|Level + controls,Training,30,30,Full EW,Level + controls,672,5,0.025262429281158072,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Full EW|Level + controls,Later association,30,30,Full EW,Level + controls,573,5,0.13101263868214097,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Full CW|Level + controls,Training,30,30,Full CW,Level + controls,672,5,0.024780419439032086,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Full CW|Level + controls,Later association,30,30,Full CW,Level + controls,573,5,0.13360924910251404,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Reduced EW|Level + controls,Training,30,30,Reduced EW,Level + controls,672,5,0.019877315624762693,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Reduced EW|Level + controls,Later association,30,30,Reduced EW,Level + controls,573,5,0.1313023648142062,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Reduced CW|Level + controls,Training,30,30,Reduced CW,Level + controls,672,5,0.019782915140803103,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Reduced CW|Level + controls,Later association,30,30,Reduced CW,Level + controls,573,5,0.134204212127068,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Momentum-volatility|Level + controls,Training,30,30,Momentum-volatility,Level + controls,672,5,0.0214310017250392,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Momentum-volatility|Level + controls,Later association,30,30,Momentum-volatility,Level + controls,573,5,0.1490448207949091,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Directional four|Level + controls,Training,30,30,Directional four,Level + controls,672,5,0.020479526161183315,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Directional four|Level + controls,Later association,30,30,Directional four,Level + controls,573,5,0.1310119252346137,2025-01-01,2026-07-27,2026-08-26,30
+30|30|Without momentum|Level + controls,Training,30,30,Without momentum,Level + controls,672,5,0.02297464087969825,2022-06-19,2024-12-01,2024-12-31,30
+30|30|Without momentum|Level + controls,Later association,30,30,Without momentum,Level + controls,573,5,0.13099607219635,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Alternative.me|Level + controls,Training,60,30,Alternative.me,Level + controls,672,5,0.04002698854056563,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Alternative.me|Level + controls,Later association,60,30,Alternative.me,Level + controls,573,5,0.13436237365857162,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Full EW|Level + controls,Training,60,30,Full EW,Level + controls,672,5,0.028313685171962755,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Full EW|Level + controls,Later association,60,30,Full EW,Level + controls,573,5,0.13437258009844166,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Full CW|Level + controls,Training,60,30,Full CW,Level + controls,672,5,0.02037031441249837,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Full CW|Level + controls,Later association,60,30,Full CW,Level + controls,573,5,0.13381611404828597,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Reduced EW|Level + controls,Training,60,30,Reduced EW,Level + controls,672,5,0.023929658494593053,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Reduced EW|Level + controls,Later association,60,30,Reduced EW,Level + controls,573,5,0.13449067509365897,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Reduced CW|Level + controls,Training,60,30,Reduced CW,Level + controls,672,5,0.021472416835966457,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Reduced CW|Level + controls,Later association,60,30,Reduced CW,Level + controls,573,5,0.13147958922962555,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Momentum-volatility|Level + controls,Training,60,30,Momentum-volatility,Level + controls,672,5,0.028251377845401993,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Momentum-volatility|Level + controls,Later association,60,30,Momentum-volatility,Level + controls,573,5,0.1348438410674957,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Directional four|Level + controls,Training,60,30,Directional four,Level + controls,672,5,0.01979926137321708,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Directional four|Level + controls,Later association,60,30,Directional four,Level + controls,573,5,0.1314379861876389,2025-01-01,2026-07-27,2026-08-26,30
+60|30|Without momentum|Level + controls,Training,60,30,Without momentum,Level + controls,672,5,0.022680186953301762,2022-06-19,2024-12-01,2024-12-31,30
+60|30|Without momentum|Level + controls,Later association,60,30,Without momentum,Level + controls,573,5,0.1311526968394635,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Alternative.me|Level only,Training,90,30,Alternative.me,Level only,672,2,0.01245162663853372,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Alternative.me|Level only,Later association,90,30,Alternative.me,Level only,573,2,0.0048960496701205836,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Alternative.me|Level + controls,Training,90,30,Alternative.me,Level + controls,672,5,0.04002698854056563,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Alternative.me|Level + controls,Later association,90,30,Alternative.me,Level + controls,573,5,0.13436237365857162,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Alternative.me|Change + controls,Training,90,30,Alternative.me,Change + controls,672,5,0.019744826975861995,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Alternative.me|Change + controls,Later association,90,30,Alternative.me,Change + controls,573,5,0.1311595311205812,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Alternative.me|Extremes + controls,Training,90,30,Alternative.me,Extremes + controls,672,6,0.04262180193769183,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Alternative.me|Extremes + controls,Later association,90,30,Alternative.me,Extremes + controls,573,6,0.13738387789336282,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Alternative.me|Asymmetric + controls,Training,90,30,Alternative.me,Asymmetric + controls,672,6,0.04002711846129914,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Alternative.me|Asymmetric + controls,Later association,90,30,Alternative.me,Asymmetric + controls,573,6,0.14340127212194753,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full EW|Level only,Training,90,30,Full EW,Level only,672,2,0.0023487570862534835,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full EW|Level only,Later association,90,30,Full EW,Level only,573,2,0.00406328045326243,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full EW|Level + controls,Training,90,30,Full EW,Level + controls,672,5,0.03562174477799718,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full EW|Level + controls,Later association,90,30,Full EW,Level + controls,573,5,0.13231737506183638,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full EW|Change + controls,Training,90,30,Full EW,Change + controls,672,5,0.019856486180604094,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full EW|Change + controls,Later association,90,30,Full EW,Change + controls,573,5,0.13112047051423115,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full EW|Extremes + controls,Training,90,30,Full EW,Extremes + controls,672,6,0.03407159440978913,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full EW|Extremes + controls,Later association,90,30,Full EW,Extremes + controls,573,6,0.13919052371094365,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full EW|Asymmetric + controls,Training,90,30,Full EW,Asymmetric + controls,672,6,0.03626126704022414,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full EW|Asymmetric + controls,Later association,90,30,Full EW,Asymmetric + controls,573,6,0.14268208329027887,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full CW|Level only,Training,90,30,Full CW,Level only,672,2,0.00019402093968012846,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full CW|Level only,Later association,90,30,Full CW,Level only,573,2,0.0003926987588596109,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full CW|Level + controls,Training,90,30,Full CW,Level + controls,672,5,0.022580504185011008,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full CW|Level + controls,Later association,90,30,Full CW,Level + controls,573,5,0.1375429694242959,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full CW|Change + controls,Training,90,30,Full CW,Change + controls,672,5,0.019738665940549627,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full CW|Change + controls,Later association,90,30,Full CW,Change + controls,573,5,0.1309961950884866,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full CW|Extremes + controls,Training,90,30,Full CW,Extremes + controls,672,6,0.030402113518415597,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full CW|Extremes + controls,Later association,90,30,Full CW,Extremes + controls,573,6,0.1332607696550524,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full CW|Asymmetric + controls,Training,90,30,Full CW,Asymmetric + controls,672,6,0.024423721394779663,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Full CW|Asymmetric + controls,Later association,90,30,Full CW,Asymmetric + controls,573,6,0.1380951368488007,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced EW|Level only,Training,90,30,Reduced EW,Level only,672,2,0.0004981860825286066,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced EW|Level only,Later association,90,30,Reduced EW,Level only,573,2,0.00044210939155697737,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced EW|Level + controls,Training,90,30,Reduced EW,Level + controls,672,5,0.025960050530838386,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced EW|Level + controls,Later association,90,30,Reduced EW,Level + controls,573,5,0.13192561014083737,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced EW|Change + controls,Training,90,30,Reduced EW,Change + controls,672,5,0.019801883162551714,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced EW|Change + controls,Later association,90,30,Reduced EW,Change + controls,573,5,0.13101256156899532,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced EW|Extremes + controls,Training,90,30,Reduced EW,Extremes + controls,672,6,0.03469163671430897,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced EW|Extremes + controls,Later association,90,30,Reduced EW,Extremes + controls,573,6,0.133795123394868,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced EW|Asymmetric + controls,Training,90,30,Reduced EW,Asymmetric + controls,672,6,0.03273037366160758,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced EW|Asymmetric + controls,Later association,90,30,Reduced EW,Asymmetric + controls,573,6,0.1341225274811364,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced CW|Level only,Training,90,30,Reduced CW,Level only,672,2,0.007908648420200115,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced CW|Level only,Later association,90,30,Reduced CW,Level only,573,2,0.0009346904143112678,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced CW|Level + controls,Training,90,30,Reduced CW,Level + controls,672,5,0.02437609541457597,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced CW|Level + controls,Later association,90,30,Reduced CW,Level + controls,573,5,0.13311442206617918,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced CW|Change + controls,Training,90,30,Reduced CW,Change + controls,672,5,0.019745060395108815,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced CW|Change + controls,Later association,90,30,Reduced CW,Change + controls,573,5,0.13101616499020097,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced CW|Extremes + controls,Training,90,30,Reduced CW,Extremes + controls,672,6,0.023520911380028986,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced CW|Extremes + controls,Later association,90,30,Reduced CW,Extremes + controls,573,6,0.13832266101704016,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced CW|Asymmetric + controls,Training,90,30,Reduced CW,Asymmetric + controls,672,6,0.025662419508777568,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Reduced CW|Asymmetric + controls,Later association,90,30,Reduced CW,Asymmetric + controls,573,6,0.14009532647405287,2025-01-01,2026-07-27,2026-08-26,30
+90|30|PCA|Level only,Training,90,30,PCA,Level only,672,2,0.023733976903316134,2022-06-19,2024-12-01,2024-12-31,30
+90|30|PCA|Level only,Later association,90,30,PCA,Level only,573,2,0.0005875842036704437,2025-01-01,2026-07-27,2026-08-26,30
+90|30|PCA|Level + controls,Training,90,30,PCA,Level + controls,672,5,0.07236290865550954,2022-06-19,2024-12-01,2024-12-31,30
+90|30|PCA|Level + controls,Later association,90,30,PCA,Level + controls,573,5,0.16646732557206056,2025-01-01,2026-07-27,2026-08-26,30
+90|30|PCA|Change + controls,Training,90,30,PCA,Change + controls,672,5,0.019854308666796383,2022-06-19,2024-12-01,2024-12-31,30
+90|30|PCA|Change + controls,Later association,90,30,PCA,Change + controls,573,5,0.13105462233495435,2025-01-01,2026-07-27,2026-08-26,30
+90|30|PCA|Extremes + controls,Training,90,30,PCA,Extremes + controls,672,6,0.08037357924266109,2022-06-19,2024-12-01,2024-12-31,30
+90|30|PCA|Extremes + controls,Later association,90,30,PCA,Extremes + controls,573,6,0.1706100436762209,2025-01-01,2026-07-27,2026-08-26,30
+90|30|PCA|Asymmetric + controls,Training,90,30,PCA,Asymmetric + controls,672,6,0.09913706432220615,2022-06-19,2024-12-01,2024-12-31,30
+90|30|PCA|Asymmetric + controls,Later association,90,30,PCA,Asymmetric + controls,573,6,0.1795460149441691,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Momentum-volatility|Level only,Training,90,30,Momentum-volatility,Level only,672,2,0.0009574139802948078,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Momentum-volatility|Level only,Later association,90,30,Momentum-volatility,Level only,573,2,0.01508190681177024,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Momentum-volatility|Level + controls,Training,90,30,Momentum-volatility,Level + controls,672,5,0.03193401617567837,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Momentum-volatility|Level + controls,Later association,90,30,Momentum-volatility,Level + controls,573,5,0.13174644072323927,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Momentum-volatility|Change + controls,Training,90,30,Momentum-volatility,Change + controls,672,5,0.019751823889463727,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Momentum-volatility|Change + controls,Later association,90,30,Momentum-volatility,Change + controls,573,5,0.13112720196816974,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Momentum-volatility|Extremes + controls,Training,90,30,Momentum-volatility,Extremes + controls,672,6,0.039977849177640024,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Momentum-volatility|Extremes + controls,Later association,90,30,Momentum-volatility,Extremes + controls,573,6,0.1543528823742707,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Momentum-volatility|Asymmetric + controls,Training,90,30,Momentum-volatility,Asymmetric + controls,672,6,0.05110329720793483,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Momentum-volatility|Asymmetric + controls,Later association,90,30,Momentum-volatility,Asymmetric + controls,573,6,0.15848744313893115,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Directional four|Level only,Training,90,30,Directional four,Level only,672,2,0.0005689884729582761,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Directional four|Level only,Later association,90,30,Directional four,Level only,573,2,0.004765313637472568,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Directional four|Level + controls,Training,90,30,Directional four,Level + controls,672,5,0.020002534109905046,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Directional four|Level + controls,Later association,90,30,Directional four,Level + controls,573,5,0.13100264354315594,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Directional four|Change + controls,Training,90,30,Directional four,Change + controls,672,5,0.019739076190376292,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Directional four|Change + controls,Later association,90,30,Directional four,Change + controls,573,5,0.13107183084151897,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Directional four|Extremes + controls,Training,90,30,Directional four,Extremes + controls,672,6,0.02646345752498458,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Directional four|Extremes + controls,Later association,90,30,Directional four,Extremes + controls,573,6,0.13144304870949475,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Directional four|Asymmetric + controls,Training,90,30,Directional four,Asymmetric + controls,672,6,0.02359581028340485,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Directional four|Asymmetric + controls,Later association,90,30,Directional four,Asymmetric + controls,573,6,0.1314523124935566,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Without momentum|Level only,Training,90,30,Without momentum,Level only,672,2,0.00040200322743988437,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Without momentum|Level only,Later association,90,30,Without momentum,Level only,573,2,0.003959608472926424,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Without momentum|Level + controls,Training,90,30,Without momentum,Level + controls,672,5,0.02312164942954531,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Without momentum|Level + controls,Later association,90,30,Without momentum,Level + controls,573,5,0.13152826339702484,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Without momentum|Change + controls,Training,90,30,Without momentum,Change + controls,672,5,0.019757818194058085,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Without momentum|Change + controls,Later association,90,30,Without momentum,Change + controls,573,5,0.13112287970804226,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Without momentum|Extremes + controls,Training,90,30,Without momentum,Extremes + controls,672,6,0.021406628895355384,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Without momentum|Extremes + controls,Later association,90,30,Without momentum,Extremes + controls,573,6,0.13116704688992897,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Without momentum|Asymmetric + controls,Training,90,30,Without momentum,Asymmetric + controls,672,6,0.023168112162713417,2022-06-19,2024-12-01,2024-12-31,30
+90|30|Without momentum|Asymmetric + controls,Later association,90,30,Without momentum,Asymmetric + controls,573,6,0.13260201266399985,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Alternative.me|Reverse direction,Training,90,30,Alternative.me,Reverse direction,651,6,0.1948952808839738,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Alternative.me|Reverse direction,Later association,90,30,Alternative.me,Reverse direction,573,6,0.33705661965861833,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full EW|Reverse direction,Training,90,30,Full EW,Reverse direction,651,6,0.13675486558585026,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Full EW|Reverse direction,Later association,90,30,Full EW,Reverse direction,573,6,0.0557557288093653,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Full CW|Reverse direction,Training,90,30,Full CW,Reverse direction,651,6,0.0074326789711119945,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Full CW|Reverse direction,Later association,90,30,Full CW,Reverse direction,573,6,0.03678023398753527,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced EW|Reverse direction,Training,90,30,Reduced EW,Reverse direction,651,6,0.021597842658812705,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Reduced EW|Reverse direction,Later association,90,30,Reduced EW,Reverse direction,573,6,0.038597234457519836,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Reduced CW|Reverse direction,Training,90,30,Reduced CW,Reverse direction,651,6,0.07176368491995377,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Reduced CW|Reverse direction,Later association,90,30,Reduced CW,Reverse direction,573,6,0.00498356556673929,2025-01-01,2026-07-27,2026-08-26,30
+90|30|PCA|Reverse direction,Training,90,30,PCA,Reverse direction,651,6,0.20532701181366342,2023-02-20,2024-12-01,2024-12-31,30
+90|30|PCA|Reverse direction,Later association,90,30,PCA,Reverse direction,573,6,0.034019885549614215,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Momentum-volatility|Reverse direction,Training,90,30,Momentum-volatility,Reverse direction,651,6,0.07028472807381558,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Momentum-volatility|Reverse direction,Later association,90,30,Momentum-volatility,Reverse direction,573,6,0.13444798167579042,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Directional four|Reverse direction,Training,90,30,Directional four,Reverse direction,651,6,0.039627262290528154,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Directional four|Reverse direction,Later association,90,30,Directional four,Reverse direction,573,6,0.04980064890816149,2025-01-01,2026-07-27,2026-08-26,30
+90|30|Without momentum|Reverse direction,Training,90,30,Without momentum,Reverse direction,651,6,0.015675100073227477,2023-02-20,2024-12-01,2024-12-31,30
+90|30|Without momentum|Reverse direction,Later association,90,30,Without momentum,Reverse direction,573,6,0.03336305354502289,2025-01-01,2026-07-27,2026-08-26,30
+7|90|Alternative.me|Level + controls,Training,7,90,Alternative.me,Level + controls,612,5,0.12525295894679378,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Alternative.me|Level + controls,Later association,7,90,Alternative.me,Level + controls,513,5,0.35656722687622444,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Full EW|Level + controls,Training,7,90,Full EW,Level + controls,612,5,0.06717285706491194,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Full EW|Level + controls,Later association,7,90,Full EW,Level + controls,513,5,0.22942101278961413,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Full CW|Level + controls,Training,7,90,Full CW,Level + controls,612,5,0.07063310878333295,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Full CW|Level + controls,Later association,7,90,Full CW,Level + controls,513,5,0.2289140223850381,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Reduced EW|Level + controls,Training,7,90,Reduced EW,Level + controls,612,5,0.06708086716521644,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Reduced EW|Level + controls,Later association,7,90,Reduced EW,Level + controls,513,5,0.2289295910351804,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Reduced CW|Level + controls,Training,7,90,Reduced CW,Level + controls,612,5,0.06886029661805826,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Reduced CW|Level + controls,Later association,7,90,Reduced CW,Level + controls,513,5,0.2289770091201332,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Momentum-volatility|Level + controls,Training,7,90,Momentum-volatility,Level + controls,612,5,0.07509551030564376,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Momentum-volatility|Level + controls,Later association,7,90,Momentum-volatility,Level + controls,513,5,0.22901202619772876,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Directional four|Level + controls,Training,7,90,Directional four,Level + controls,612,5,0.06677907804107763,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Directional four|Level + controls,Later association,7,90,Directional four,Level + controls,513,5,0.2316055650090647,2025-01-01,2026-05-28,2026-08-26,90
+7|90|Without momentum|Level + controls,Training,7,90,Without momentum,Level + controls,612,5,0.06672576309996936,2022-06-19,2024-10-02,2024-12-31,90
+7|90|Without momentum|Level + controls,Later association,7,90,Without momentum,Level + controls,513,5,0.2295342395489679,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Alternative.me|Level + controls,Training,30,90,Alternative.me,Level + controls,612,5,0.12525295894679378,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Alternative.me|Level + controls,Later association,30,90,Alternative.me,Level + controls,513,5,0.35656722687622444,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Full EW|Level + controls,Training,30,90,Full EW,Level + controls,612,5,0.08144899047807519,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Full EW|Level + controls,Later association,30,90,Full EW,Level + controls,513,5,0.23580055269635747,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Full CW|Level + controls,Training,30,90,Full CW,Level + controls,612,5,0.08880966929368084,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Full CW|Level + controls,Later association,30,90,Full CW,Level + controls,513,5,0.24615032969414963,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Reduced EW|Level + controls,Training,30,90,Reduced EW,Level + controls,612,5,0.07188227009981296,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Reduced EW|Level + controls,Later association,30,90,Reduced EW,Level + controls,513,5,0.2304665719803426,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Reduced CW|Level + controls,Training,30,90,Reduced CW,Level + controls,612,5,0.07253126995558101,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Reduced CW|Level + controls,Later association,30,90,Reduced CW,Level + controls,513,5,0.2332602244951525,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Momentum-volatility|Level + controls,Training,30,90,Momentum-volatility,Level + controls,612,5,0.08156336328441571,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Momentum-volatility|Level + controls,Later association,30,90,Momentum-volatility,Level + controls,513,5,0.24602170076926877,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Directional four|Level + controls,Training,30,90,Directional four,Level + controls,612,5,0.06671540291361056,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Directional four|Level + controls,Later association,30,90,Directional four,Level + controls,513,5,0.23824577326829954,2025-01-01,2026-05-28,2026-08-26,90
+30|90|Without momentum|Level + controls,Training,30,90,Without momentum,Level + controls,612,5,0.06793106624520695,2022-06-19,2024-10-02,2024-12-31,90
+30|90|Without momentum|Level + controls,Later association,30,90,Without momentum,Level + controls,513,5,0.2297237361793849,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Alternative.me|Level + controls,Training,60,90,Alternative.me,Level + controls,612,5,0.12525295894679378,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Alternative.me|Level + controls,Later association,60,90,Alternative.me,Level + controls,513,5,0.35656722687622444,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Full EW|Level + controls,Training,60,90,Full EW,Level + controls,612,5,0.1194415295767377,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Full EW|Level + controls,Later association,60,90,Full EW,Level + controls,513,5,0.2863685398282292,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Full CW|Level + controls,Training,60,90,Full CW,Level + controls,612,5,0.09817005615019536,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Full CW|Level + controls,Later association,60,90,Full CW,Level + controls,513,5,0.2687952460405273,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Reduced EW|Level + controls,Training,60,90,Reduced EW,Level + controls,612,5,0.09165514828314714,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Reduced EW|Level + controls,Later association,60,90,Reduced EW,Level + controls,513,5,0.2393024998705594,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Reduced CW|Level + controls,Training,60,90,Reduced CW,Level + controls,612,5,0.06680892034591923,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Reduced CW|Level + controls,Later association,60,90,Reduced CW,Level + controls,513,5,0.22888119244633964,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Momentum-volatility|Level + controls,Training,60,90,Momentum-volatility,Level + controls,612,5,0.1710238464840229,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Momentum-volatility|Level + controls,Later association,60,90,Momentum-volatility,Level + controls,513,5,0.2858764903918398,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Directional four|Level + controls,Training,60,90,Directional four,Level + controls,612,5,0.06691862110930591,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Directional four|Level + controls,Later association,60,90,Directional four,Level + controls,513,5,0.23250533340311297,2025-01-01,2026-05-28,2026-08-26,90
+60|90|Without momentum|Level + controls,Training,60,90,Without momentum,Level + controls,612,5,0.06798983560579686,2022-06-19,2024-10-02,2024-12-31,90
+60|90|Without momentum|Level + controls,Later association,60,90,Without momentum,Level + controls,513,5,0.2289172121876888,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Alternative.me|Level only,Training,90,90,Alternative.me,Level only,612,2,0.047042040654749484,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Alternative.me|Level only,Later association,90,90,Alternative.me,Level only,513,2,0.004696384048582192,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Alternative.me|Level + controls,Training,90,90,Alternative.me,Level + controls,612,5,0.12525295894679378,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Alternative.me|Level + controls,Later association,90,90,Alternative.me,Level + controls,513,5,0.35656722687622444,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Alternative.me|Change + controls,Training,90,90,Alternative.me,Change + controls,612,5,0.06673492255859159,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Alternative.me|Change + controls,Later association,90,90,Alternative.me,Change + controls,513,5,0.22920930351790647,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Alternative.me|Extremes + controls,Training,90,90,Alternative.me,Extremes + controls,612,6,0.10912571413753058,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Alternative.me|Extremes + controls,Later association,90,90,Alternative.me,Extremes + controls,513,6,0.3245650722275597,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Alternative.me|Asymmetric + controls,Training,90,90,Alternative.me,Asymmetric + controls,612,6,0.12525875912770124,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Alternative.me|Asymmetric + controls,Later association,90,90,Alternative.me,Asymmetric + controls,513,6,0.3626409989590308,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full EW|Level only,Training,90,90,Full EW,Level only,612,2,0.030385540036956704,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full EW|Level only,Later association,90,90,Full EW,Level only,513,2,0.0032401589242041506,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full EW|Level + controls,Training,90,90,Full EW,Level + controls,612,5,0.15817001484656978,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full EW|Level + controls,Later association,90,90,Full EW,Level + controls,513,5,0.3296634852521304,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full EW|Change + controls,Training,90,90,Full EW,Change + controls,612,5,0.06671530488565491,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full EW|Change + controls,Later association,90,90,Full EW,Change + controls,513,5,0.22897052799634765,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full EW|Extremes + controls,Training,90,90,Full EW,Extremes + controls,612,6,0.13626355181482952,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full EW|Extremes + controls,Later association,90,90,Full EW,Extremes + controls,513,6,0.3130870751395749,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full EW|Asymmetric + controls,Training,90,90,Full EW,Asymmetric + controls,612,6,0.16073514686546908,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full EW|Asymmetric + controls,Later association,90,90,Full EW,Asymmetric + controls,513,6,0.3297095867783546,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full CW|Level only,Training,90,90,Full CW,Level only,612,2,0.012837759317606223,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full CW|Level only,Later association,90,90,Full CW,Level only,513,2,0.002200318432237225,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full CW|Level + controls,Training,90,90,Full CW,Level + controls,612,5,0.11883520269691128,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full CW|Level + controls,Later association,90,90,Full CW,Level + controls,513,5,0.3037623426331585,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full CW|Change + controls,Training,90,90,Full CW,Change + controls,612,5,0.0667540179948245,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full CW|Change + controls,Later association,90,90,Full CW,Change + controls,513,5,0.22888564103847564,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full CW|Extremes + controls,Training,90,90,Full CW,Extremes + controls,612,6,0.11713561281108109,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full CW|Extremes + controls,Later association,90,90,Full CW,Extremes + controls,513,6,0.28296298720720914,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full CW|Asymmetric + controls,Training,90,90,Full CW,Asymmetric + controls,612,6,0.12346701562389384,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Full CW|Asymmetric + controls,Later association,90,90,Full CW,Asymmetric + controls,513,6,0.30380428154024364,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced EW|Level only,Training,90,90,Reduced EW,Level only,612,2,0.018888383174190726,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced EW|Level only,Later association,90,90,Reduced EW,Level only,513,2,0.0036909976211975115,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced EW|Level + controls,Training,90,90,Reduced EW,Level + controls,612,5,0.10804943225163299,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced EW|Level + controls,Later association,90,90,Reduced EW,Level + controls,513,5,0.23426239667233384,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced EW|Change + controls,Training,90,90,Reduced EW,Change + controls,612,5,0.0667135032255477,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced EW|Change + controls,Later association,90,90,Reduced EW,Change + controls,513,5,0.22888553660465105,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced EW|Extremes + controls,Training,90,90,Reduced EW,Extremes + controls,612,6,0.10369295142083634,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced EW|Extremes + controls,Later association,90,90,Reduced EW,Extremes + controls,513,6,0.23556286517050629,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced EW|Asymmetric + controls,Training,90,90,Reduced EW,Asymmetric + controls,612,6,0.10886589180359507,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced EW|Asymmetric + controls,Later association,90,90,Reduced EW,Asymmetric + controls,513,6,0.2361444343942921,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced CW|Level only,Training,90,90,Reduced CW,Level only,612,2,0.00016627415292891357,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced CW|Level only,Later association,90,90,Reduced CW,Level only,513,2,0.007731769366321806,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced CW|Level + controls,Training,90,90,Reduced CW,Level + controls,612,5,0.06672451319852868,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced CW|Level + controls,Later association,90,90,Reduced CW,Level + controls,513,5,0.23063528489109997,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced CW|Change + controls,Training,90,90,Reduced CW,Change + controls,612,5,0.06671624433362966,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced CW|Change + controls,Later association,90,90,Reduced CW,Change + controls,513,5,0.22899926833047457,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced CW|Extremes + controls,Training,90,90,Reduced CW,Extremes + controls,612,6,0.06728458590871877,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced CW|Extremes + controls,Later association,90,90,Reduced CW,Extremes + controls,513,6,0.23481629607016286,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced CW|Asymmetric + controls,Training,90,90,Reduced CW,Asymmetric + controls,612,6,0.0678683339839331,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Reduced CW|Asymmetric + controls,Later association,90,90,Reduced CW,Asymmetric + controls,513,6,0.23418329013291317,2025-01-01,2026-05-28,2026-08-26,90
+90|90|PCA|Level only,Training,90,90,PCA,Level only,612,2,0.05287357052980679,2022-06-19,2024-10-02,2024-12-31,90
+90|90|PCA|Level only,Later association,90,90,PCA,Level only,513,2,0.000469209168750373,2025-01-01,2026-05-28,2026-08-26,90
+90|90|PCA|Level + controls,Training,90,90,PCA,Level + controls,612,5,0.2244097058583987,2022-06-19,2024-10-02,2024-12-31,90
+90|90|PCA|Level + controls,Later association,90,90,PCA,Level + controls,513,5,0.3030026187307354,2025-01-01,2026-05-28,2026-08-26,90
+90|90|PCA|Change + controls,Training,90,90,PCA,Change + controls,612,5,0.06673107746180873,2022-06-19,2024-10-02,2024-12-31,90
+90|90|PCA|Change + controls,Later association,90,90,PCA,Change + controls,513,5,0.22924137229832264,2025-01-01,2026-05-28,2026-08-26,90
+90|90|PCA|Extremes + controls,Training,90,90,PCA,Extremes + controls,612,6,0.2748855424730715,2022-06-19,2024-10-02,2024-12-31,90
+90|90|PCA|Extremes + controls,Later association,90,90,PCA,Extremes + controls,513,6,0.2877239386355467,2025-01-01,2026-05-28,2026-08-26,90
+90|90|PCA|Asymmetric + controls,Training,90,90,PCA,Asymmetric + controls,612,6,0.3199270617221206,2022-06-19,2024-10-02,2024-12-31,90
+90|90|PCA|Asymmetric + controls,Later association,90,90,PCA,Asymmetric + controls,513,6,0.3057345848675842,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Momentum-volatility|Level only,Training,90,90,Momentum-volatility,Level only,612,2,0.02673273483462324,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Momentum-volatility|Level only,Later association,90,90,Momentum-volatility,Level only,513,2,0.006104195576124294,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Momentum-volatility|Level + controls,Training,90,90,Momentum-volatility,Level + controls,612,5,0.2880183391349166,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Momentum-volatility|Level + controls,Later association,90,90,Momentum-volatility,Level + controls,513,5,0.3312256253673639,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Momentum-volatility|Change + controls,Training,90,90,Momentum-volatility,Change + controls,612,5,0.06681126448384334,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Momentum-volatility|Change + controls,Later association,90,90,Momentum-volatility,Change + controls,513,5,0.22953712559220207,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Momentum-volatility|Extremes + controls,Training,90,90,Momentum-volatility,Extremes + controls,612,6,0.20143124696465176,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Momentum-volatility|Extremes + controls,Later association,90,90,Momentum-volatility,Extremes + controls,513,6,0.2756021838132544,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Momentum-volatility|Asymmetric + controls,Training,90,90,Momentum-volatility,Asymmetric + controls,612,6,0.2993432040224996,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Momentum-volatility|Asymmetric + controls,Later association,90,90,Momentum-volatility,Asymmetric + controls,513,6,0.3322792908244345,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Directional four|Level only,Training,90,90,Directional four,Level only,612,2,3.027416337531008e-05,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Directional four|Level only,Later association,90,90,Directional four,Level only,513,2,0.0008731547737447221,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Directional four|Level + controls,Training,90,90,Directional four,Level + controls,612,5,0.06672230776392973,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Directional four|Level + controls,Later association,90,90,Directional four,Level + controls,513,5,0.2289267091572973,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Directional four|Change + controls,Training,90,90,Directional four,Change + controls,612,5,0.0667630236249136,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Directional four|Change + controls,Later association,90,90,Directional four,Change + controls,513,5,0.22887954206215178,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Directional four|Extremes + controls,Training,90,90,Directional four,Extremes + controls,612,6,0.06761343572290068,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Directional four|Extremes + controls,Later association,90,90,Directional four,Extremes + controls,513,6,0.23762776014410325,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Directional four|Asymmetric + controls,Training,90,90,Directional four,Asymmetric + controls,612,6,0.06760696388391463,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Directional four|Asymmetric + controls,Later association,90,90,Directional four,Asymmetric + controls,513,6,0.23894288862633506,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Without momentum|Level only,Training,90,90,Without momentum,Level only,612,2,2.8207310807659702e-05,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Without momentum|Level only,Later association,90,90,Without momentum,Level only,513,2,0.0026264698626411453,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Without momentum|Level + controls,Training,90,90,Without momentum,Level + controls,612,5,0.06718021542771935,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Without momentum|Level + controls,Later association,90,90,Without momentum,Level + controls,513,5,0.2299400428186994,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Without momentum|Change + controls,Training,90,90,Without momentum,Change + controls,612,5,0.06672760754657892,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Without momentum|Change + controls,Later association,90,90,Without momentum,Change + controls,513,5,0.22888424211652125,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Without momentum|Extremes + controls,Training,90,90,Without momentum,Extremes + controls,612,6,0.06842387041388454,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Without momentum|Extremes + controls,Later association,90,90,Without momentum,Extremes + controls,513,6,0.23871950201111758,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Without momentum|Asymmetric + controls,Training,90,90,Without momentum,Asymmetric + controls,612,6,0.06794095135117273,2022-06-19,2024-10-02,2024-12-31,90
+90|90|Without momentum|Asymmetric + controls,Later association,90,90,Without momentum,Asymmetric + controls,513,6,0.240024627272576,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Alternative.me|Reverse direction,Training,90,90,Alternative.me,Reverse direction,591,6,0.026979462527194853,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Alternative.me|Reverse direction,Later association,90,90,Alternative.me,Reverse direction,513,6,0.27377318262195793,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full EW|Reverse direction,Training,90,90,Full EW,Reverse direction,591,6,0.035366333914863546,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Full EW|Reverse direction,Later association,90,90,Full EW,Reverse direction,513,6,0.012547501969150554,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Full CW|Reverse direction,Training,90,90,Full CW,Reverse direction,591,6,0.024361567432959808,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Full CW|Reverse direction,Later association,90,90,Full CW,Reverse direction,513,6,0.0200942232467608,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced EW|Reverse direction,Training,90,90,Reduced EW,Reverse direction,591,6,0.0618369842890758,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Reduced EW|Reverse direction,Later association,90,90,Reduced EW,Reverse direction,513,6,0.04098245207820206,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Reduced CW|Reverse direction,Training,90,90,Reduced CW,Reverse direction,591,6,0.06819172920978733,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Reduced CW|Reverse direction,Later association,90,90,Reduced CW,Reverse direction,513,6,0.0798968132749629,2025-01-01,2026-05-28,2026-08-26,90
+90|90|PCA|Reverse direction,Training,90,90,PCA,Reverse direction,591,6,0.04567399382963422,2023-02-20,2024-10-02,2024-12-31,90
+90|90|PCA|Reverse direction,Later association,90,90,PCA,Reverse direction,513,6,0.06999544518233569,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Momentum-volatility|Reverse direction,Training,90,90,Momentum-volatility,Reverse direction,591,6,0.030127070312629733,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Momentum-volatility|Reverse direction,Later association,90,90,Momentum-volatility,Reverse direction,513,6,0.06203619543356198,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Directional four|Reverse direction,Training,90,90,Directional four,Reverse direction,591,6,0.0023305892155035535,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Directional four|Reverse direction,Later association,90,90,Directional four,Reverse direction,513,6,0.05286563617460416,2025-01-01,2026-05-28,2026-08-26,90
+90|90|Without momentum|Reverse direction,Training,90,90,Without momentum,Reverse direction,591,6,0.0027984514330092747,2023-02-20,2024-10-02,2024-12-31,90
+90|90|Without momentum|Reverse direction,Later association,90,90,Without momentum,Reverse direction,513,6,0.02904747592570489,2025-01-01,2026-05-28,2026-08-26,90

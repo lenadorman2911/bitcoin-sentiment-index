@@ -1,5 +1,8 @@
 # Reproducibility guide for reviewers
 
+For the current manuscript, begin with [reproduction instructions](MANUSCRIPT_REPRODUCTION.md), the [updated exhibit map](MANUSCRIPT_RESULTS_MAP.md), and the [numerical summaries](../reference/manuscript/README.md). The fixed-weight crisis test, sixty-strategy extension, and extended return results supplement the earlier code. The verification report distinguishes rerun calculations from retained historical workflows.
+
+
 This guide points to existing code, definitions, and archived reference parameters. It adds navigation and readable extracts, not new empirical results. Benchmark alignment, sentiment validity, return associations, and investment performance are distinct assessments.
 
 ## Definitions and parameters
@@ -23,18 +26,18 @@ CW uses absolute Spearman correlations with next-day absolute log returns on str
 
 Wikipedia pageviews and GitHub commits retain positive direction codes as attention/activity assumptions. The readable component labels do not validate those signs. The BTC-to-ETH price ratio is not Bitcoin market-capitalization dominance. The absolute-return-volume proxy is not observed liquidation data.
 
-Formal return tests use unranked indices. Expanding percentile scores rank the current value against available history and are used for display and crisis interpretation. For baseline CW, retrospective sample-specific weights are applied to longer component history before ranking; an expanding rank does not turn those baseline weights into real-time estimates.
+Original 30-day VIX regressions use unranked indices. Extended controlled-level return tests use fixed-reference 0–100 scores, and the new allocation tests use frozen training percentile mappings. Original descriptive scores use expanding ranks. For baseline CW, retrospective sample-specific weights are applied to longer component history before ranking; an expanding rank does not turn those baseline weights into real-time estimates.
 
 ## What this documentation does not establish
 
-The complete merged empirical input is not provided by this documentation. It does not resolve source redistribution permissions, supply actual liquidation or market-cap-dominance data, validate Wikipedia/GitHub signs, repair chart-estimated CoinGlass histories, or add a signed-order-flow crisis replacement test. The historical holdout has already been examined, and source publication vintages and real-time execution feasibility remain separate limitations.
+The complete merged input is not bundled. Source permissions, actual liquidation histories and stablecoin exchange flows remain unresolved. The capitalization-dominance addendum is a separate exploratory check. Spot taker-buy share provides directional trading information, rather than a complete signed-order-flow history or direct validation of beliefs. Wikipedia/GitHub signs remain assumptions, and CoinGlass chart estimates remain approximate. The historical holdout has already been examined, and source publication vintages and real-time execution feasibility remain separate limitations.
 
 ## Checking these extracts
 
-The accompanying `DOCUMENTATION_AUDIT.json` records SHA-256 identities of the existing source files used for the readable extracts, row counts, and the maximum CW group-sum error. It is a documentation check, not independent replication of the article's empirical results.
+The historical `DOCUMENTATION_AUDIT.json` identifies the earlier readable extracts. The current package is identified by `MANUSCRIPT_RELEASE_MANIFEST.json`. Component definitions in the data dictionary have been clarified to match the manuscript without changing its numerical input. It is a documentation check, not independent replication of the article's empirical results.
 
 ## Spot crisis reproduction supplement
 
 [Spot crisis reproduction](SPOT_CRISIS_REPRODUCTION.md)
 
-This separate supplement extends the earlier documentation by reproducing the retrospective LUNA and FTX spot-volume diagnostics. It compares the original volume component with volume exclusion and replacement by spot taker-buy share. Weights are re-estimated for each construction.
+The current fixed-weight diagnostic is documented first. The earlier refitted-weight calculation remains separately identified. The two constructions use different weighting/reference rules and must not be substituted for one another.

@@ -1,0 +1,1297 @@
+scope,scale,return_cutoff,lower_return_cutoff,upper_return_cutoff,group,score_cutoff,method,days,high_days,low_days,high_rate,low_rate
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Alternative.me,162,17,50,0.10493827160493827,0.30864197530864196
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Full EW,162,9,88,0.05555555555555555,0.5432098765432098
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Full CW,162,6,98,0.037037037037037035,0.6049382716049383
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced EW,162,11,64,0.06790123456790123,0.3950617283950617
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced CW,162,18,37,0.1111111111111111,0.22839506172839505
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced EW zero volume,162,10,74,0.06172839506172839,0.4567901234567901
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced CW zero volume,162,6,67,0.037037037037037035,0.41358024691358025
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced EW spot share,162,8,85,0.04938271604938271,0.5246913580246914
+Retrospective,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced CW spot share,162,6,107,0.037037037037037035,0.6604938271604939
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Alternative.me,162,1,5,0.006172839506172839,0.030864197530864196
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Full EW,162,1,55,0.006172839506172839,0.3395061728395062
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Full CW,162,1,57,0.006172839506172839,0.35185185185185186
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced EW,162,5,27,0.030864197530864196,0.16666666666666666
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced CW,162,6,19,0.037037037037037035,0.11728395061728394
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced EW zero volume,162,2,44,0.012345679012345678,0.2716049382716049
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced CW zero volume,162,1,31,0.006172839506172839,0.19135802469135801
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced EW spot share,162,2,54,0.012345679012345678,0.3333333333333333
+Retrospective,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced CW spot share,162,0,71,0.0,0.4382716049382716
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Alternative.me,162,55,99,0.3395061728395062,0.6111111111111112
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Full EW,162,38,124,0.2345679012345679,0.7654320987654321
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Full CW,162,31,131,0.19135802469135801,0.808641975308642
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW,162,57,105,0.35185185185185186,0.6481481481481481
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW,162,66,96,0.4074074074074074,0.5925925925925926
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW zero volume,162,47,115,0.29012345679012347,0.7098765432098766
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW zero volume,162,35,127,0.21604938271604937,0.7839506172839507
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW spot share,162,40,122,0.24691358024691357,0.7530864197530864
+Retrospective,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW spot share,162,21,141,0.12962962962962962,0.8703703703703703
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Alternative.me,172,19,51,0.11046511627906977,0.29651162790697677
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Full EW,172,29,62,0.1686046511627907,0.36046511627906974
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Full CW,172,33,60,0.19186046511627908,0.3488372093023256
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced EW,172,51,25,0.29651162790697677,0.14534883720930233
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced CW,172,66,17,0.38372093023255816,0.09883720930232558
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced EW zero volume,172,41,31,0.23837209302325582,0.18023255813953487
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced CW zero volume,172,28,21,0.16279069767441862,0.12209302325581395
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced EW spot share,172,59,22,0.3430232558139535,0.12790697674418605
+Retrospective,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced CW spot share,172,84,11,0.4883720930232558,0.06395348837209303
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Alternative.me,172,0,10,0.0,0.05813953488372093
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Full EW,172,5,28,0.029069767441860465,0.16279069767441862
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Full CW,172,5,22,0.029069767441860465,0.12790697674418605
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced EW,172,15,9,0.0872093023255814,0.05232558139534884
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced CW,172,27,5,0.1569767441860465,0.029069767441860465
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced EW zero volume,172,8,14,0.046511627906976744,0.08139534883720931
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced CW zero volume,172,5,9,0.029069767441860465,0.05232558139534884
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced EW spot share,172,13,10,0.0755813953488372,0.05813953488372093
+Retrospective,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced CW spot share,172,17,6,0.09883720930232558,0.03488372093023256
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Alternative.me,172,71,98,0.4127906976744186,0.5697674418604651
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Full EW,172,67,105,0.38953488372093026,0.6104651162790697
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Full CW,172,74,98,0.43023255813953487,0.5697674418604651
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW,172,104,68,0.6046511627906976,0.3953488372093023
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW,172,115,57,0.6686046511627907,0.3313953488372093
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW zero volume,172,90,82,0.5232558139534884,0.47674418604651164
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW zero volume,172,104,68,0.6046511627906976,0.3953488372093023
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW spot share,172,108,64,0.627906976744186,0.37209302325581395
+Retrospective,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW spot share,172,145,27,0.8430232558139535,0.1569767441860465
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Alternative.me,1426,89,332,0.06241234221598878,0.23281907433380084
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Full EW,1426,355,284,0.24894810659186536,0.19915848527349228
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Full CW,1426,307,262,0.2152875175315568,0.18373071528751753
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Reduced EW,1426,254,305,0.17812061711079943,0.2138849929873773
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Reduced CW,1426,180,357,0.12622720897615708,0.2503506311360449
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Reduced EW zero volume,1426,269,285,0.18863955119214587,0.19985974754558206
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Reduced CW zero volume,1426,148,217,0.10378681626928471,0.15217391304347827
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Reduced EW spot share,1426,298,306,0.20897615708274894,0.21458625525946703
+Retrospective,Common reference,3%,-0.03,0.03,Other,75/25,Reduced CW spot share,1426,262,319,0.18373071528751753,0.22370266479663395
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Alternative.me,1426,4,36,0.002805049088359046,0.025245441795231416
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Full EW,1426,106,94,0.07433380084151472,0.06591865357643759
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Full CW,1426,64,72,0.04488078541374474,0.05049088359046283
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Reduced EW,1426,46,99,0.03225806451612903,0.0694249649368864
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Reduced CW,1426,38,102,0.02664796633941094,0.07152875175315568
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Reduced EW zero volume,1426,36,89,0.025245441795231416,0.06241234221598878
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Reduced CW zero volume,1426,6,53,0.004207573632538569,0.03716690042075736
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Reduced EW spot share,1426,42,106,0.029453015427769985,0.07433380084151472
+Retrospective,Common reference,3%,-0.03,0.03,Other,90/10,Reduced CW spot share,1426,27,132,0.018934081346423562,0.09256661991584852
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Alternative.me,1426,603,775,0.4228611500701262,0.5434782608695652
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Full EW,1426,809,617,0.5673211781206171,0.4326788218793829
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Full CW,1426,763,662,0.5350631136044881,0.4642356241234222
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced EW,1426,697,729,0.4887798036465638,0.5112201963534362
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced CW,1426,624,802,0.4375876577840112,0.5624123422159888
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced EW zero volume,1426,744,682,0.5217391304347826,0.4782608695652174
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced CW zero volume,1426,772,654,0.541374474053296,0.4586255259467041
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced EW spot share,1426,740,686,0.5189340813464236,0.48106591865357645
+Retrospective,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced CW spot share,1426,739,687,0.5182328190743338,0.48176718092566617
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Alternative.me,60,6,17,0.1,0.2833333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Full EW,60,1,42,0.016666666666666666,0.7
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Full CW,60,1,46,0.016666666666666666,0.7666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced EW,60,4,28,0.06666666666666667,0.4666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced CW,60,9,13,0.15,0.21666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced EW zero volume,60,3,34,0.05,0.5666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced CW zero volume,60,3,31,0.05,0.5166666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced EW spot share,60,2,40,0.03333333333333333,0.6666666666666666
+Retrospective,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced CW spot share,60,3,49,0.05,0.8166666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Alternative.me,60,1,2,0.016666666666666666,0.03333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Full EW,60,0,31,0.0,0.5166666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Full CW,60,0,33,0.0,0.55
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced EW,60,2,15,0.03333333333333333,0.25
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced CW,60,4,9,0.06666666666666667,0.15
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced EW zero volume,60,0,26,0.0,0.43333333333333335
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced CW zero volume,60,0,18,0.0,0.3
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced EW spot share,60,0,29,0.0,0.48333333333333334
+Retrospective,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced CW spot share,60,0,36,0.0,0.6
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Alternative.me,60,17,42,0.2833333333333333,0.7
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Full EW,60,7,53,0.11666666666666667,0.8833333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Full CW,60,8,52,0.13333333333333333,0.8666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW,60,18,42,0.3,0.7
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW,60,30,30,0.5,0.5
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW zero volume,60,14,46,0.23333333333333334,0.7666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW zero volume,60,9,51,0.15,0.85
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW spot share,60,12,48,0.2,0.8
+Retrospective,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW spot share,60,6,54,0.1,0.9
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Alternative.me,60,4,22,0.06666666666666667,0.36666666666666664
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Full EW,60,8,25,0.13333333333333333,0.4166666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Full CW,60,12,27,0.2,0.45
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced EW,60,20,8,0.3333333333333333,0.13333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced CW,60,33,2,0.55,0.03333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced EW zero volume,60,16,13,0.26666666666666666,0.21666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced CW zero volume,60,11,5,0.18333333333333332,0.08333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced EW spot share,60,19,8,0.31666666666666665,0.13333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced CW spot share,60,35,3,0.5833333333333334,0.05
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Alternative.me,60,0,4,0.0,0.06666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Full EW,60,2,17,0.03333333333333333,0.2833333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Full CW,60,2,13,0.03333333333333333,0.21666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced EW,60,10,1,0.16666666666666666,0.016666666666666666
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced CW,60,16,0,0.26666666666666666,0.0
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced EW zero volume,60,6,4,0.1,0.06666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced CW zero volume,60,4,2,0.06666666666666667,0.03333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced EW spot share,60,8,1,0.13333333333333333,0.016666666666666666
+Retrospective,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced CW spot share,60,10,2,0.16666666666666666,0.03333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Alternative.me,60,22,38,0.36666666666666664,0.6333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Full EW,60,21,39,0.35,0.65
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Full CW,60,26,34,0.43333333333333335,0.5666666666666667
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW,60,42,18,0.7,0.3
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW,60,48,12,0.8,0.2
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW zero volume,60,33,27,0.55,0.45
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW zero volume,60,40,20,0.6666666666666666,0.3333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW spot share,60,42,18,0.7,0.3
+Retrospective,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW spot share,60,55,5,0.9166666666666666,0.08333333333333333
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Alternative.me,1640,115,394,0.0701219512195122,0.24024390243902438
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Full EW,1640,384,367,0.23414634146341465,0.22378048780487805
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Full CW,1640,333,347,0.2030487804878049,0.21158536585365853
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Reduced EW,1640,292,358,0.17804878048780487,0.21829268292682927
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Reduced CW,1640,222,396,0.1353658536585366,0.24146341463414633
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Reduced EW zero volume,1640,301,343,0.18353658536585366,0.20914634146341463
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Reduced CW zero volume,1640,168,269,0.1024390243902439,0.16402439024390245
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Reduced EW spot share,1640,344,365,0.2097560975609756,0.2225609756097561
+Retrospective,Common reference,5%,-0.05,0.05,Other,75/25,Reduced CW spot share,1640,314,385,0.19146341463414634,0.2347560975609756
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Alternative.me,1640,4,45,0.0024390243902439024,0.027439024390243903
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Full EW,1640,110,129,0.06707317073170732,0.07865853658536585
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Full CW,1640,68,105,0.041463414634146344,0.06402439024390244
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Reduced EW,1640,54,119,0.032926829268292684,0.07256097560975609
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Reduced CW,1640,51,117,0.031097560975609756,0.07134146341463414
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Reduced EW zero volume,1640,40,117,0.024390243902439025,0.07134146341463414
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Reduced CW zero volume,1640,8,73,0.004878048780487805,0.04451219512195122
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Reduced EW spot share,1640,49,140,0.029878048780487804,0.08536585365853659
+Retrospective,Common reference,5%,-0.05,0.05,Other,90/10,Reduced CW spot share,1640,34,171,0.020731707317073172,0.10426829268292682
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Alternative.me,1640,690,892,0.42073170731707316,0.5439024390243903
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Full EW,1640,886,754,0.5402439024390244,0.45975609756097563
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Full CW,1640,834,805,0.5085365853658537,0.49085365853658536
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced EW,1640,798,842,0.4865853658536585,0.5134146341463415
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced CW,1640,727,913,0.4432926829268293,0.5567073170731708
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced EW zero volume,1640,834,806,0.5085365853658537,0.49146341463414633
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced CW zero volume,1640,862,778,0.525609756097561,0.474390243902439
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced EW spot share,1640,834,806,0.5085365853658537,0.49146341463414633
+Retrospective,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced CW spot share,1640,844,796,0.5146341463414634,0.4853658536585366
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Alternative.me,17,1,6,0.058823529411764705,0.35294117647058826
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Full EW,17,0,14,0.0,0.8235294117647058
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Full CW,17,0,15,0.0,0.8823529411764706
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced EW,17,1,9,0.058823529411764705,0.5294117647058824
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced CW,17,5,2,0.29411764705882354,0.11764705882352941
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced EW zero volume,17,0,12,0.0,0.7058823529411765
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced CW zero volume,17,1,9,0.058823529411764705,0.5294117647058824
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced EW spot share,17,0,13,0.0,0.7647058823529411
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced CW spot share,17,2,14,0.11764705882352941,0.8235294117647058
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Alternative.me,17,0,1,0.0,0.058823529411764705
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Full EW,17,0,12,0.0,0.7058823529411765
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Full CW,17,0,12,0.0,0.7058823529411765
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced EW,17,0,5,0.0,0.29411764705882354
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced CW,17,3,2,0.17647058823529413,0.11764705882352941
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced EW zero volume,17,0,9,0.0,0.5294117647058824
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced CW zero volume,17,0,6,0.0,0.35294117647058826
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced EW spot share,17,0,9,0.0,0.5294117647058824
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced CW spot share,17,0,10,0.0,0.5882352941176471
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Alternative.me,17,3,14,0.17647058823529413,0.8235294117647058
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Full EW,17,1,16,0.058823529411764705,0.9411764705882353
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Full CW,17,1,16,0.058823529411764705,0.9411764705882353
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW,17,5,12,0.29411764705882354,0.7058823529411765
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW,17,10,7,0.5882352941176471,0.4117647058823529
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW zero volume,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW zero volume,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW spot share,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW spot share,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Alternative.me,26,3,11,0.11538461538461539,0.4230769230769231
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Full EW,26,1,14,0.038461538461538464,0.5384615384615384
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Full CW,26,4,16,0.15384615384615385,0.6153846153846154
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced EW,26,8,5,0.3076923076923077,0.19230769230769232
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced CW,26,14,1,0.5384615384615384,0.038461538461538464
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced EW zero volume,26,6,10,0.23076923076923078,0.38461538461538464
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced CW zero volume,26,4,3,0.15384615384615385,0.11538461538461539
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced EW spot share,26,7,6,0.2692307692307692,0.23076923076923078
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced CW spot share,26,15,2,0.5769230769230769,0.07692307692307693
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Alternative.me,26,0,3,0.0,0.11538461538461539
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Full EW,26,1,12,0.038461538461538464,0.46153846153846156
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Full CW,26,1,11,0.038461538461538464,0.4230769230769231
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced EW,26,4,0,0.15384615384615385,0.0
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced CW,26,10,0,0.38461538461538464,0.0
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced EW zero volume,26,4,2,0.15384615384615385,0.07692307692307693
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced CW zero volume,26,2,2,0.07692307692307693,0.07692307692307693
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced EW spot share,26,4,0,0.15384615384615385,0.0
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced CW spot share,26,4,2,0.15384615384615385,0.07692307692307693
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Alternative.me,26,11,15,0.4230769230769231,0.5769230769230769
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Full EW,26,7,19,0.2692307692307692,0.7307692307692307
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Full CW,26,8,18,0.3076923076923077,0.6923076923076923
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW,26,16,10,0.6153846153846154,0.38461538461538464
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW,26,20,6,0.7692307692307693,0.23076923076923078
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW zero volume,26,10,16,0.38461538461538464,0.6153846153846154
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW zero volume,26,14,12,0.5384615384615384,0.46153846153846156
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW spot share,26,13,13,0.5,0.5
+Retrospective,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW spot share,26,23,3,0.8846153846153846,0.11538461538461539
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Alternative.me,1717,121,416,0.07047175305765871,0.24228305183459523
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Full EW,1717,392,406,0.22830518345952241,0.23645894001164822
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Full CW,1717,342,389,0.19918462434478743,0.22655794991263833
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced EW,1717,307,380,0.17880023296447292,0.221316249271986
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced CW,1717,245,408,0.14269073966220153,0.2376237623762376
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced EW zero volume,1717,314,368,0.18287711124053582,0.21432731508444963
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced CW zero volume,1717,177,293,0.10308677926616192,0.17064647641234712
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced EW spot share,1717,358,394,0.20850320326150262,0.2294700058241118
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced CW spot share,1717,335,421,0.19510774606872452,0.24519510774606873
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Alternative.me,1717,5,47,0.0029120559114735,0.027373325567850902
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Full EW,1717,111,153,0.0646476412347117,0.0891089108910891
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Full CW,1717,69,128,0.0401863715783343,0.07454863133372161
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced EW,1717,62,130,0.0361094933022714,0.075713453698311
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced CW,1717,58,124,0.0337798485730926,0.0722189866045428
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced EW zero volume,1717,42,136,0.0244612696563774,0.07920792079207921
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced CW zero volume,1717,10,85,0.005824111822947,0.04950495049504951
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced EW spot share,1717,53,161,0.030867792661619105,0.0937682003494467
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced CW spot share,1717,40,197,0.023296447291788,0.1147350029120559
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Alternative.me,1717,715,943,0.41642399534071056,0.5492137449039022
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Full EW,1717,906,811,0.5276645311589983,0.47233546884100175
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Full CW,1717,859,857,0.5002912055911474,0.49912638322655795
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW,1717,837,880,0.48747815958066393,0.512521840419336
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW,1717,775,942,0.45136866627839256,0.5486313337216074
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW zero volume,1717,869,848,0.5061153174140943,0.4938846825859057
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW zero volume,1717,895,822,0.5212580081537566,0.47874199184624344
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW spot share,1717,873,844,0.5084449621432732,0.49155503785672683
+Retrospective,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW spot share,1717,880,837,0.512521840419336,0.48747815958066393
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Alternative.me,88,9,25,0.10227272727272728,0.2840909090909091
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Full EW,88,2,59,0.022727272727272728,0.6704545454545454
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Full CW,88,1,63,0.011363636363636364,0.7159090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced EW,88,5,41,0.056818181818181816,0.4659090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced CW,88,12,21,0.13636363636363635,0.23863636363636365
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced EW zero volume,88,4,49,0.045454545454545456,0.5568181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced CW zero volume,88,3,42,0.03409090909090909,0.4772727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced EW spot share,88,3,58,0.03409090909090909,0.6590909090909091
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced CW spot share,88,3,69,0.03409090909090909,0.7840909090909091
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Alternative.me,88,1,3,0.011363636363636364,0.03409090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Full EW,88,0,43,0.0,0.48863636363636365
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Full CW,88,0,43,0.0,0.48863636363636365
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced EW,88,3,22,0.03409090909090909,0.25
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced CW,88,4,13,0.045454545454545456,0.14772727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced EW zero volume,88,0,34,0.0,0.38636363636363635
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced CW zero volume,88,0,24,0.0,0.2727272727272727
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced EW spot share,88,0,41,0.0,0.4659090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced CW spot share,88,0,49,0.0,0.5568181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Alternative.me,88,28,57,0.3181818181818182,0.6477272727272727
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Full EW,88,13,75,0.14772727272727273,0.8522727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Full CW,88,10,78,0.11363636363636363,0.8863636363636364
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced EW,88,25,63,0.2840909090909091,0.7159090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced CW,88,39,49,0.4431818181818182,0.5568181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced EW zero volume,88,20,68,0.22727272727272727,0.7727272727272727
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced CW zero volume,88,13,75,0.14772727272727273,0.8522727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced EW spot share,88,17,71,0.19318181818181818,0.8068181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced CW spot share,88,8,80,0.09090909090909091,0.9090909090909091
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Alternative.me,88,9,31,0.10227272727272728,0.3522727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Full EW,88,11,33,0.125,0.375
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Full CW,88,15,35,0.17045454545454544,0.3977272727272727
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced EW,88,26,9,0.29545454545454547,0.10227272727272728
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced CW,88,44,3,0.5,0.03409090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced EW zero volume,88,23,15,0.26136363636363635,0.17045454545454544
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced CW zero volume,88,14,6,0.1590909090909091,0.06818181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced EW spot share,88,27,9,0.3068181818181818,0.10227272727272728
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced CW spot share,88,46,3,0.5227272727272727,0.03409090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Alternative.me,88,0,6,0.0,0.06818181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Full EW,88,4,18,0.045454545454545456,0.20454545454545456
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Full CW,88,4,13,0.045454545454545456,0.14772727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced EW,88,12,1,0.13636363636363635,0.011363636363636364
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced CW,88,20,0,0.22727272727272727,0.0
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced EW zero volume,88,7,5,0.07954545454545454,0.056818181818181816
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced CW zero volume,88,5,2,0.056818181818181816,0.022727272727272728
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced EW spot share,88,10,1,0.11363636363636363,0.011363636363636364
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced CW spot share,88,13,2,0.14772727272727273,0.022727272727272728
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Alternative.me,88,32,55,0.36363636363636365,0.625
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Full EW,88,31,57,0.3522727272727273,0.6477272727272727
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Full CW,88,38,50,0.4318181818181818,0.5681818181818182
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced EW,88,57,31,0.6477272727272727,0.3522727272727273
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced CW,88,64,24,0.7272727272727273,0.2727272727272727
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced EW zero volume,88,45,43,0.5113636363636364,0.48863636363636365
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced CW zero volume,88,58,30,0.6590909090909091,0.3409090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced EW spot share,88,58,30,0.6590909090909091,0.3409090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced CW spot share,88,81,7,0.9204545454545454,0.07954545454545454
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Alternative.me,1584,107,377,0.06755050505050506,0.2380050505050505
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Full EW,1584,380,342,0.2398989898989899,0.2159090909090909
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Full CW,1584,330,322,0.20833333333333334,0.2032828282828283
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced EW,1584,285,344,0.17992424242424243,0.21717171717171718
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced CW,1584,208,387,0.13131313131313133,0.24431818181818182
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced EW zero volume,1584,293,326,0.1849747474747475,0.2058080808080808
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced CW zero volume,1584,165,257,0.10416666666666667,0.16224747474747475
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced EW spot share,1584,335,346,0.21148989898989898,0.21843434343434343
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced CW spot share,1584,303,365,0.19128787878787878,0.23042929292929293
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Alternative.me,1584,4,42,0.0025252525252525255,0.026515151515151516
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Full EW,1584,108,116,0.06818181818181818,0.07323232323232323
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Full CW,1584,66,95,0.041666666666666664,0.05997474747474747
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced EW,1584,51,112,0.032196969696969696,0.0707070707070707
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced CW,1584,47,113,0.029671717171717172,0.07133838383838384
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced EW zero volume,1584,39,108,0.02462121212121212,0.06818181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced CW zero volume,1584,7,67,0.004419191919191919,0.0422979797979798
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced EW spot share,1584,47,128,0.029671717171717172,0.08080808080808081
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced CW spot share,1584,31,158,0.019570707070707072,0.09974747474747475
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Alternative.me,1584,669,860,0.42234848484848486,0.5429292929292929
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Full EW,1584,870,714,0.5492424242424242,0.45075757575757575
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Full CW,1584,820,763,0.5176767676767676,0.48169191919191917
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced EW,1584,776,808,0.4898989898989899,0.51010101010101
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced CW,1584,702,882,0.4431818181818182,0.5568181818181818
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced EW zero volume,1584,816,768,0.5151515151515151,0.48484848484848486
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced CW zero volume,1584,840,744,0.5303030303030303,0.4696969696969697
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced EW spot share,1584,813,771,0.5132575757575758,0.48674242424242425
+Retrospective,Common reference,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced CW spot share,1584,816,768,0.5151515151515151,0.48484848484848486
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Alternative.me,162,17,50,0.10493827160493827,0.30864197530864196
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Full EW,162,9,88,0.05555555555555555,0.5432098765432098
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Full CW,162,6,98,0.037037037037037035,0.6049382716049383
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced EW,162,11,64,0.06790123456790123,0.3950617283950617
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced CW,162,18,37,0.1111111111111111,0.22839506172839505
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced EW zero volume,162,10,73,0.06172839506172839,0.4506172839506173
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced CW zero volume,162,10,88,0.06172839506172839,0.5432098765432098
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced EW spot share,162,7,84,0.043209876543209874,0.5185185185185185
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced CW spot share,162,6,109,0.037037037037037035,0.6728395061728395
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Alternative.me,162,1,5,0.006172839506172839,0.030864197530864196
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Full EW,162,1,55,0.006172839506172839,0.3395061728395062
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Full CW,162,1,57,0.006172839506172839,0.35185185185185186
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced EW,162,5,27,0.030864197530864196,0.16666666666666666
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced CW,162,6,19,0.037037037037037035,0.11728395061728394
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced EW zero volume,162,3,44,0.018518518518518517,0.2716049382716049
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced CW zero volume,162,5,48,0.030864197530864196,0.2962962962962963
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced EW spot share,162,2,53,0.012345679012345678,0.3271604938271605
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced CW spot share,162,2,63,0.012345679012345678,0.3888888888888889
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Alternative.me,162,55,99,0.3395061728395062,0.6111111111111112
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Full EW,162,38,124,0.2345679012345679,0.7654320987654321
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Full CW,162,31,131,0.19135802469135801,0.808641975308642
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW,162,57,105,0.35185185185185186,0.6481481481481481
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW,162,66,96,0.4074074074074074,0.5925925925925926
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW zero volume,162,49,113,0.30246913580246915,0.6975308641975309
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW zero volume,162,34,128,0.20987654320987653,0.7901234567901234
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW spot share,162,40,122,0.24691358024691357,0.7530864197530864
+Retrospective,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW spot share,162,19,143,0.11728395061728394,0.8827160493827161
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Alternative.me,172,19,51,0.11046511627906977,0.29651162790697677
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Full EW,172,29,62,0.1686046511627907,0.36046511627906974
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Full CW,172,33,60,0.19186046511627908,0.3488372093023256
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced EW,172,51,25,0.29651162790697677,0.14534883720930233
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced CW,172,66,17,0.38372093023255816,0.09883720930232558
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced EW zero volume,172,42,31,0.2441860465116279,0.18023255813953487
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced CW zero volume,172,49,36,0.28488372093023256,0.20930232558139536
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced EW spot share,172,59,21,0.3430232558139535,0.12209302325581395
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced CW spot share,172,88,11,0.5116279069767442,0.06395348837209303
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Alternative.me,172,0,10,0.0,0.05813953488372093
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Full EW,172,5,28,0.029069767441860465,0.16279069767441862
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Full CW,172,5,22,0.029069767441860465,0.12790697674418605
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced EW,172,15,9,0.0872093023255814,0.05232558139534884
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced CW,172,27,5,0.1569767441860465,0.029069767441860465
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced EW zero volume,172,12,14,0.06976744186046512,0.08139534883720931
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced CW zero volume,172,15,14,0.0872093023255814,0.08139534883720931
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced EW spot share,172,16,7,0.09302325581395349,0.040697674418604654
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced CW spot share,172,38,6,0.22093023255813954,0.03488372093023256
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Alternative.me,172,71,98,0.4127906976744186,0.5697674418604651
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Full EW,172,67,105,0.38953488372093026,0.6104651162790697
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Full CW,172,74,98,0.43023255813953487,0.5697674418604651
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW,172,104,68,0.6046511627906976,0.3953488372093023
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW,172,115,57,0.6686046511627907,0.3313953488372093
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW zero volume,172,90,82,0.5232558139534884,0.47674418604651164
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW zero volume,172,100,72,0.5813953488372093,0.4186046511627907
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW spot share,172,110,61,0.6395348837209303,0.3546511627906977
+Retrospective,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW spot share,172,139,32,0.8081395348837209,0.18604651162790697
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Alternative.me,1426,89,332,0.06241234221598878,0.23281907433380084
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Full EW,1426,355,284,0.24894810659186536,0.19915848527349228
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Full CW,1426,307,262,0.2152875175315568,0.18373071528751753
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced EW,1426,254,305,0.17812061711079943,0.2138849929873773
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced CW,1426,180,357,0.12622720897615708,0.2503506311360449
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced EW zero volume,1426,283,281,0.19845722300140253,0.197054698457223
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced CW zero volume,1426,313,325,0.21949509116409538,0.22791023842917252
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced EW spot share,1426,301,293,0.21107994389901824,0.20546984572230015
+Retrospective,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced CW spot share,1426,274,321,0.19214586255259467,0.22510518934081347
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Alternative.me,1426,4,36,0.002805049088359046,0.025245441795231416
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Full EW,1426,106,94,0.07433380084151472,0.06591865357643759
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Full CW,1426,64,72,0.04488078541374474,0.05049088359046283
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced EW,1426,46,99,0.03225806451612903,0.0694249649368864
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced CW,1426,38,102,0.02664796633941094,0.07152875175315568
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced EW zero volume,1426,54,90,0.037868162692847124,0.06311360448807854
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced CW zero volume,1426,76,104,0.05329593267882188,0.0729312762973352
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced EW spot share,1426,55,95,0.038569424964936885,0.06661991584852735
+Retrospective,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced CW spot share,1426,69,115,0.04838709677419355,0.08064516129032258
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Alternative.me,1426,603,775,0.4228611500701262,0.5434782608695652
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Full EW,1426,809,617,0.5673211781206171,0.4326788218793829
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Full CW,1426,763,662,0.5350631136044881,0.4642356241234222
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced EW,1426,697,729,0.4887798036465638,0.5112201963534362
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced CW,1426,624,802,0.4375876577840112,0.5624123422159888
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced EW zero volume,1426,762,664,0.5343618513323983,0.46563814866760167
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced CW zero volume,1426,735,691,0.5154277699859747,0.4845722300140252
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced EW spot share,1426,744,682,0.5217391304347826,0.4782608695652174
+Retrospective,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced CW spot share,1426,695,731,0.48737727910238426,0.5126227208976157
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Alternative.me,60,6,17,0.1,0.2833333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Full EW,60,1,42,0.016666666666666666,0.7
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Full CW,60,1,46,0.016666666666666666,0.7666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced EW,60,4,28,0.06666666666666667,0.4666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced CW,60,9,13,0.15,0.21666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced EW zero volume,60,3,34,0.05,0.5666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced CW zero volume,60,4,40,0.06666666666666667,0.6666666666666666
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced EW spot share,60,2,39,0.03333333333333333,0.65
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced CW spot share,60,3,49,0.05,0.8166666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Alternative.me,60,1,2,0.016666666666666666,0.03333333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Full EW,60,0,31,0.0,0.5166666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Full CW,60,0,33,0.0,0.55
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced EW,60,2,15,0.03333333333333333,0.25
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced CW,60,4,9,0.06666666666666667,0.15
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced EW zero volume,60,0,26,0.0,0.43333333333333335
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced CW zero volume,60,2,27,0.03333333333333333,0.45
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced EW spot share,60,0,29,0.0,0.48333333333333334
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced CW spot share,60,0,35,0.0,0.5833333333333334
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Alternative.me,60,17,42,0.2833333333333333,0.7
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Full EW,60,7,53,0.11666666666666667,0.8833333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Full CW,60,8,52,0.13333333333333333,0.8666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW,60,18,42,0.3,0.7
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW,60,30,30,0.5,0.5
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW zero volume,60,14,46,0.23333333333333334,0.7666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW zero volume,60,9,51,0.15,0.85
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW spot share,60,12,48,0.2,0.8
+Retrospective,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW spot share,60,6,54,0.1,0.9
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Alternative.me,60,4,22,0.06666666666666667,0.36666666666666664
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Full EW,60,8,25,0.13333333333333333,0.4166666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Full CW,60,12,27,0.2,0.45
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced EW,60,20,8,0.3333333333333333,0.13333333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced CW,60,33,2,0.55,0.03333333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced EW zero volume,60,16,13,0.26666666666666666,0.21666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced CW zero volume,60,21,11,0.35,0.18333333333333332
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced EW spot share,60,19,8,0.31666666666666665,0.13333333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced CW spot share,60,37,3,0.6166666666666667,0.05
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Alternative.me,60,0,4,0.0,0.06666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Full EW,60,2,17,0.03333333333333333,0.2833333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Full CW,60,2,13,0.03333333333333333,0.21666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced EW,60,10,1,0.16666666666666666,0.016666666666666666
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced CW,60,16,0,0.26666666666666666,0.0
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced EW zero volume,60,7,4,0.11666666666666667,0.06666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced CW zero volume,60,9,4,0.15,0.06666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced EW spot share,60,9,0,0.15,0.0
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced CW spot share,60,19,2,0.31666666666666665,0.03333333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Alternative.me,60,22,38,0.36666666666666664,0.6333333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Full EW,60,21,39,0.35,0.65
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Full CW,60,26,34,0.43333333333333335,0.5666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW,60,42,18,0.7,0.3
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW,60,48,12,0.8,0.2
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW zero volume,60,33,27,0.55,0.45
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW zero volume,60,38,22,0.6333333333333333,0.36666666666666664
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW spot share,60,43,17,0.7166666666666667,0.2833333333333333
+Retrospective,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW spot share,60,52,7,0.8666666666666667,0.11666666666666667
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Alternative.me,1640,115,394,0.0701219512195122,0.24024390243902438
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Full EW,1640,384,367,0.23414634146341465,0.22378048780487805
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Full CW,1640,333,347,0.2030487804878049,0.21158536585365853
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced EW,1640,292,358,0.17804878048780487,0.21829268292682927
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced CW,1640,222,396,0.1353658536585366,0.24146341463414633
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced EW zero volume,1640,316,338,0.1926829268292683,0.20609756097560974
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced CW zero volume,1640,347,398,0.21158536585365853,0.2426829268292683
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced EW spot share,1640,346,351,0.21097560975609755,0.21402439024390243
+Retrospective,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced CW spot share,1640,328,389,0.2,0.2371951219512195
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Alternative.me,1640,4,45,0.0024390243902439024,0.027439024390243903
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Full EW,1640,110,129,0.06707317073170732,0.07865853658536585
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Full CW,1640,68,105,0.041463414634146344,0.06402439024390244
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced EW,1640,54,119,0.032926829268292684,0.07256097560975609
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced CW,1640,51,117,0.031097560975609756,0.07134146341463414
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced EW zero volume,1640,62,118,0.03780487804878049,0.07195121951219512
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced CW zero volume,1640,85,135,0.051829268292682924,0.08231707317073171
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced EW spot share,1640,64,126,0.03902439024390244,0.07682926829268293
+Retrospective,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced CW spot share,1640,90,147,0.054878048780487805,0.08963414634146341
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Alternative.me,1640,690,892,0.42073170731707316,0.5439024390243903
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Full EW,1640,886,754,0.5402439024390244,0.45975609756097563
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Full CW,1640,834,805,0.5085365853658537,0.49085365853658536
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced EW,1640,798,842,0.4865853658536585,0.5134146341463415
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced CW,1640,727,913,0.4432926829268293,0.5567073170731708
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced EW zero volume,1640,854,786,0.5207317073170732,0.4792682926829268
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced CW zero volume,1640,822,818,0.501219512195122,0.49878048780487805
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced EW spot share,1640,839,800,0.5115853658536585,0.4878048780487805
+Retrospective,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced CW spot share,1640,795,845,0.4847560975609756,0.5152439024390244
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Alternative.me,17,1,6,0.058823529411764705,0.35294117647058826
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Full EW,17,0,14,0.0,0.8235294117647058
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Full CW,17,0,15,0.0,0.8823529411764706
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced EW,17,1,9,0.058823529411764705,0.5294117647058824
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced CW,17,5,2,0.29411764705882354,0.11764705882352941
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced EW zero volume,17,0,12,0.0,0.7058823529411765
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced CW zero volume,17,2,13,0.11764705882352941,0.7647058823529411
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced EW spot share,17,0,13,0.0,0.7647058823529411
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced CW spot share,17,2,14,0.11764705882352941,0.8235294117647058
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Alternative.me,17,0,1,0.0,0.058823529411764705
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Full EW,17,0,12,0.0,0.7058823529411765
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Full CW,17,0,12,0.0,0.7058823529411765
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced EW,17,0,5,0.0,0.29411764705882354
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced CW,17,3,2,0.17647058823529413,0.11764705882352941
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced EW zero volume,17,0,9,0.0,0.5294117647058824
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced CW zero volume,17,1,8,0.058823529411764705,0.47058823529411764
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced EW spot share,17,0,9,0.0,0.5294117647058824
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced CW spot share,17,0,10,0.0,0.5882352941176471
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Alternative.me,17,3,14,0.17647058823529413,0.8235294117647058
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Full EW,17,1,16,0.058823529411764705,0.9411764705882353
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Full CW,17,1,16,0.058823529411764705,0.9411764705882353
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW,17,5,12,0.29411764705882354,0.7058823529411765
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW,17,10,7,0.5882352941176471,0.4117647058823529
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW zero volume,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW zero volume,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW spot share,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW spot share,17,2,15,0.11764705882352941,0.8823529411764706
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Alternative.me,26,3,11,0.11538461538461539,0.4230769230769231
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Full EW,26,1,14,0.038461538461538464,0.5384615384615384
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Full CW,26,4,16,0.15384615384615385,0.6153846153846154
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced EW,26,8,5,0.3076923076923077,0.19230769230769232
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced CW,26,14,1,0.5384615384615384,0.038461538461538464
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced EW zero volume,26,6,10,0.23076923076923078,0.38461538461538464
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced CW zero volume,26,8,8,0.3076923076923077,0.3076923076923077
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced EW spot share,26,7,6,0.2692307692307692,0.23076923076923078
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced CW spot share,26,16,2,0.6153846153846154,0.07692307692307693
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Alternative.me,26,0,3,0.0,0.11538461538461539
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Full EW,26,1,12,0.038461538461538464,0.46153846153846156
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Full CW,26,1,11,0.038461538461538464,0.4230769230769231
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced EW,26,4,0,0.15384615384615385,0.0
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced CW,26,10,0,0.38461538461538464,0.0
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced EW zero volume,26,4,2,0.15384615384615385,0.07692307692307693
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced CW zero volume,26,4,2,0.15384615384615385,0.07692307692307693
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced EW spot share,26,4,0,0.15384615384615385,0.0
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced CW spot share,26,8,2,0.3076923076923077,0.07692307692307693
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Alternative.me,26,11,15,0.4230769230769231,0.5769230769230769
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Full EW,26,7,19,0.2692307692307692,0.7307692307692307
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Full CW,26,8,18,0.3076923076923077,0.6923076923076923
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW,26,16,10,0.6153846153846154,0.38461538461538464
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW,26,20,6,0.7692307692307693,0.23076923076923078
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW zero volume,26,10,16,0.38461538461538464,0.6153846153846154
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW zero volume,26,13,13,0.5,0.5
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW spot share,26,14,12,0.5384615384615384,0.46153846153846156
+Retrospective,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW spot share,26,20,5,0.7692307692307693,0.19230769230769232
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Alternative.me,1717,121,416,0.07047175305765871,0.24228305183459523
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Full EW,1717,392,406,0.22830518345952241,0.23645894001164822
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Full CW,1717,342,389,0.19918462434478743,0.22655794991263833
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced EW,1717,307,380,0.17880023296447292,0.221316249271986
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced CW,1717,245,408,0.14269073966220153,0.2376237623762376
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced EW zero volume,1717,329,363,0.1916132789749563,0.21141525917297613
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced CW zero volume,1717,362,428,0.21083284799068142,0.24927198602213163
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced EW spot share,1717,360,379,0.20966802562609202,0.22073383808969133
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced CW spot share,1717,350,425,0.203843913803145,0.24752475247524752
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Alternative.me,1717,5,47,0.0029120559114735,0.027373325567850902
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Full EW,1717,111,153,0.0646476412347117,0.0891089108910891
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Full CW,1717,69,128,0.0401863715783343,0.07454863133372161
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced EW,1717,62,130,0.0361094933022714,0.075713453698311
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced CW,1717,58,124,0.0337798485730926,0.0722189866045428
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced EW zero volume,1717,65,137,0.0378567268491555,0.07979033197437391
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced CW zero volume,1717,91,156,0.0529994175888177,0.09085614443797321
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced EW spot share,1717,69,146,0.0401863715783343,0.0850320326150262
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced CW spot share,1717,101,172,0.058823529411764705,0.10017472335468841
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Alternative.me,1717,715,943,0.41642399534071056,0.5492137449039022
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Full EW,1717,906,811,0.5276645311589983,0.47233546884100175
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Full CW,1717,859,857,0.5002912055911474,0.49912638322655795
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW,1717,837,880,0.48747815958066393,0.512521840419336
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW,1717,775,942,0.45136866627839256,0.5486313337216074
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW zero volume,1717,889,828,0.5177635410599883,0.48223645894001166
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW zero volume,1717,854,863,0.49737914967967384,0.5026208503203261
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW spot share,1717,878,838,0.5113570180547466,0.48806057076295867
+Retrospective,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW spot share,1717,831,886,0.48398369248689577,0.5160163075131042
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Alternative.me,88,9,25,0.10227272727272728,0.2840909090909091
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Full EW,88,2,59,0.022727272727272728,0.6704545454545454
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Full CW,88,1,63,0.011363636363636364,0.7159090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced EW,88,5,41,0.056818181818181816,0.4659090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced CW,88,12,21,0.13636363636363635,0.23863636363636365
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced EW zero volume,88,4,49,0.045454545454545456,0.5568181818181818
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced CW zero volume,88,5,56,0.056818181818181816,0.6363636363636364
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced EW spot share,88,3,57,0.03409090909090909,0.6477272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,75/25,Reduced CW spot share,88,3,69,0.03409090909090909,0.7840909090909091
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Alternative.me,88,1,3,0.011363636363636364,0.03409090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Full EW,88,0,43,0.0,0.48863636363636365
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Full CW,88,0,43,0.0,0.48863636363636365
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced EW,88,3,22,0.03409090909090909,0.25
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced CW,88,4,13,0.045454545454545456,0.14772727272727273
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced EW zero volume,88,1,34,0.011363636363636364,0.38636363636363635
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced CW zero volume,88,2,36,0.022727272727272728,0.4090909090909091
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced EW spot share,88,0,41,0.0,0.4659090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,90/10,Reduced CW spot share,88,0,46,0.0,0.5227272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Alternative.me,88,28,57,0.3181818181818182,0.6477272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Full EW,88,13,75,0.14772727272727273,0.8522727272727273
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Full CW,88,10,78,0.11363636363636363,0.8863636363636364
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced EW,88,25,63,0.2840909090909091,0.7159090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced CW,88,39,49,0.4431818181818182,0.5568181818181818
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced EW zero volume,88,20,68,0.22727272727272727,0.7727272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced CW zero volume,88,13,75,0.14772727272727273,0.8522727272727273
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced EW spot share,88,17,71,0.19318181818181818,0.8068181818181818
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Loss,50 midpoint,Reduced CW spot share,88,8,80,0.09090909090909091,0.9090909090909091
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Alternative.me,88,9,31,0.10227272727272728,0.3522727272727273
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Full EW,88,11,33,0.125,0.375
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Full CW,88,15,35,0.17045454545454544,0.3977272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced EW,88,26,9,0.29545454545454547,0.10227272727272728
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced CW,88,44,3,0.5,0.03409090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced EW zero volume,88,23,15,0.26136363636363635,0.17045454545454544
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced CW zero volume,88,27,15,0.3068181818181818,0.17045454545454544
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced EW spot share,88,27,9,0.3068181818181818,0.10227272727272728
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,75/25,Reduced CW spot share,88,49,3,0.5568181818181818,0.03409090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Alternative.me,88,0,6,0.0,0.06818181818181818
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Full EW,88,4,18,0.045454545454545456,0.20454545454545456
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Full CW,88,4,13,0.045454545454545456,0.14772727272727273
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced EW,88,12,1,0.13636363636363635,0.011363636363636364
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced CW,88,20,0,0.22727272727272727,0.0
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced EW zero volume,88,9,5,0.10227272727272728,0.056818181818181816
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced CW zero volume,88,11,4,0.125,0.045454545454545456
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced EW spot share,88,11,0,0.125,0.0
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,90/10,Reduced CW spot share,88,26,2,0.29545454545454547,0.022727272727272728
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Alternative.me,88,32,55,0.36363636363636365,0.625
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Full EW,88,31,57,0.3522727272727273,0.6477272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Full CW,88,38,50,0.4318181818181818,0.5681818181818182
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced EW,88,57,31,0.6477272727272727,0.3522727272727273
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced CW,88,64,24,0.7272727272727273,0.2727272727272727
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced EW zero volume,88,45,43,0.5113636363636364,0.48863636363636365
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced CW zero volume,88,55,33,0.625,0.375
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced EW spot share,88,59,28,0.6704545454545454,0.3181818181818182
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Gain,50 midpoint,Reduced CW spot share,88,76,11,0.8636363636363636,0.125
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Alternative.me,1584,107,377,0.06755050505050506,0.2380050505050505
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Full EW,1584,380,342,0.2398989898989899,0.2159090909090909
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Full CW,1584,330,322,0.20833333333333334,0.2032828282828283
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced EW,1584,285,344,0.17992424242424243,0.21717171717171718
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced CW,1584,208,387,0.13131313131313133,0.24431818181818182
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced EW zero volume,1584,308,321,0.19444444444444445,0.20265151515151514
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced CW zero volume,1584,340,378,0.21464646464646464,0.23863636363636365
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced EW spot share,1584,337,332,0.21275252525252525,0.20959595959595959
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,75/25,Reduced CW spot share,1584,316,369,0.1994949494949495,0.23295454545454544
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Alternative.me,1584,4,42,0.0025252525252525255,0.026515151515151516
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Full EW,1584,108,116,0.06818181818181818,0.07323232323232323
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Full CW,1584,66,95,0.041666666666666664,0.05997474747474747
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced EW,1584,51,112,0.032196969696969696,0.0707070707070707
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced CW,1584,47,113,0.029671717171717172,0.07133838383838384
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced EW zero volume,1584,59,109,0.037247474747474744,0.06881313131313131
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced CW zero volume,1584,83,126,0.052398989898989896,0.07954545454545454
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced EW spot share,1584,62,114,0.039141414141414144,0.07196969696969698
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,90/10,Reduced CW spot share,1584,83,136,0.052398989898989896,0.08585858585858586
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Alternative.me,1584,669,860,0.42234848484848486,0.5429292929292929
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Full EW,1584,870,714,0.5492424242424242,0.45075757575757575
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Full CW,1584,820,763,0.5176767676767676,0.48169191919191917
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced EW,1584,776,808,0.4898989898989899,0.51010101010101
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced CW,1584,702,882,0.4431818181818182,0.5568181818181818
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced EW zero volume,1584,836,748,0.5277777777777778,0.4722222222222222
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced CW zero volume,1584,801,783,0.5056818181818182,0.4943181818181818
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced EW spot share,1584,818,766,0.5164141414141414,0.48358585858585856
+Retrospective,Own CDF,Return tail 5%,-0.03982309189322775,0.043893342557342556,Other,50 midpoint,Reduced CW spot share,1584,769,815,0.48547979797979796,0.514520202020202
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Alternative.me,43,4,19,0.09302325581395349,0.4418604651162791
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Full EW,43,2,25,0.046511627906976744,0.5813953488372093
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Full CW,43,1,31,0.023255813953488372,0.7209302325581395
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced EW,43,4,19,0.09302325581395349,0.4418604651162791
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced CW,43,5,9,0.11627906976744186,0.20930232558139536
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced EW zero volume,43,4,20,0.09302325581395349,0.46511627906976744
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced CW zero volume,43,1,23,0.023255813953488372,0.5348837209302325
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced EW spot share,43,4,23,0.09302325581395349,0.5348837209302325
+Later period,Common reference,3%,-0.03,0.03,Loss,75/25,Reduced CW spot share,43,1,30,0.023255813953488372,0.6976744186046512
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Alternative.me,43,0,2,0.0,0.046511627906976744
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Full EW,43,1,17,0.023255813953488372,0.3953488372093023
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Full CW,43,0,22,0.0,0.5116279069767442
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced EW,43,2,6,0.046511627906976744,0.13953488372093023
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced CW,43,1,3,0.023255813953488372,0.06976744186046512
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced EW zero volume,43,1,13,0.023255813953488372,0.3023255813953488
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced CW zero volume,43,0,14,0.0,0.32558139534883723
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced EW spot share,43,1,16,0.023255813953488372,0.37209302325581395
+Later period,Common reference,3%,-0.03,0.03,Loss,90/10,Reduced CW spot share,43,0,25,0.0,0.5813953488372093
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Alternative.me,43,7,35,0.16279069767441862,0.813953488372093
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Full EW,43,12,31,0.27906976744186046,0.7209302325581395
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Full CW,43,4,39,0.09302325581395349,0.9069767441860465
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW,43,14,29,0.32558139534883723,0.6744186046511628
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW,43,19,24,0.4418604651162791,0.5581395348837209
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW zero volume,43,12,31,0.27906976744186046,0.7209302325581395
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW zero volume,43,11,32,0.2558139534883721,0.7441860465116279
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW spot share,43,11,32,0.2558139534883721,0.7441860465116279
+Later period,Common reference,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW spot share,43,8,35,0.18604651162790697,0.813953488372093
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Alternative.me,41,3,20,0.07317073170731707,0.4878048780487805
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Full EW,41,8,13,0.1951219512195122,0.3170731707317073
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Full CW,41,8,17,0.1951219512195122,0.4146341463414634
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced EW,41,15,7,0.36585365853658536,0.17073170731707318
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced CW,41,17,3,0.4146341463414634,0.07317073170731707
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced EW zero volume,41,11,7,0.2682926829268293,0.17073170731707318
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced CW zero volume,41,5,7,0.12195121951219512,0.17073170731707318
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced EW spot share,41,16,6,0.3902439024390244,0.14634146341463414
+Later period,Common reference,3%,-0.03,0.03,Gain,75/25,Reduced CW spot share,41,21,3,0.5121951219512195,0.07317073170731707
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Alternative.me,41,0,6,0.0,0.14634146341463414
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Full EW,41,0,6,0.0,0.14634146341463414
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Full CW,41,0,9,0.0,0.21951219512195122
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced EW,41,3,3,0.07317073170731707,0.07317073170731707
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced CW,41,4,1,0.0975609756097561,0.024390243902439025
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced EW zero volume,41,2,5,0.04878048780487805,0.12195121951219512
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced CW zero volume,41,1,3,0.024390243902439025,0.07317073170731707
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced EW spot share,41,3,4,0.07317073170731707,0.0975609756097561
+Later period,Common reference,3%,-0.03,0.03,Gain,90/10,Reduced CW spot share,41,5,2,0.12195121951219512,0.04878048780487805
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Alternative.me,41,10,30,0.24390243902439024,0.7317073170731707
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Full EW,41,17,24,0.4146341463414634,0.5853658536585366
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Full CW,41,11,30,0.2682926829268293,0.7317073170731707
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW,41,25,16,0.6097560975609756,0.3902439024390244
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW,41,31,10,0.7560975609756098,0.24390243902439024
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW zero volume,41,23,18,0.5609756097560976,0.43902439024390244
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW zero volume,41,20,21,0.4878048780487805,0.5121951219512195
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW spot share,41,27,14,0.6585365853658537,0.34146341463414637
+Later period,Common reference,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW spot share,41,35,6,0.8536585365853658,0.14634146341463414
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Alternative.me,519,10,164,0.019267822736030827,0.3159922928709056
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Full EW,519,147,90,0.2832369942196532,0.17341040462427745
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Full CW,519,112,108,0.21579961464354527,0.20809248554913296
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Reduced EW,519,106,106,0.20423892100192678,0.20423892100192678
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Reduced CW,519,57,156,0.10982658959537572,0.30057803468208094
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Reduced EW zero volume,519,117,94,0.2254335260115607,0.1811175337186898
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Reduced CW zero volume,519,71,73,0.13680154142581888,0.14065510597302505
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Reduced EW spot share,519,136,106,0.26204238921001927,0.20423892100192678
+Later period,Common reference,3%,-0.03,0.03,Other,75/25,Reduced CW spot share,519,139,129,0.2678227360308285,0.24855491329479767
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Alternative.me,519,0,24,0.0,0.046242774566473986
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Full EW,519,46,36,0.08863198458574181,0.06936416184971098
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Full CW,519,29,39,0.055876685934489405,0.07514450867052024
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Reduced EW,519,24,39,0.046242774566473986,0.07514450867052024
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Reduced CW,519,10,55,0.019267822736030827,0.10597302504816955
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Reduced EW zero volume,519,22,33,0.04238921001926782,0.06358381502890173
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Reduced CW zero volume,519,0,28,0.0,0.05394990366088632
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Reduced EW spot share,519,25,39,0.04816955684007707,0.07514450867052024
+Later period,Common reference,3%,-0.03,0.03,Other,90/10,Reduced CW spot share,519,26,78,0.05009633911368015,0.15028901734104047
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Alternative.me,519,168,340,0.3236994219653179,0.6551059730250481
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Full EW,519,314,205,0.605009633911368,0.394990366088632
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Full CW,519,276,243,0.5317919075144508,0.4682080924855491
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced EW,519,266,253,0.51252408477842,0.48747591522157996
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced CW,519,211,308,0.40655105973025046,0.5934489402697495
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced EW zero volume,519,290,229,0.558766859344894,0.441233140655106
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced CW zero volume,519,297,222,0.5722543352601156,0.4277456647398844
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced EW spot share,519,286,233,0.5510597302504817,0.4489402697495183
+Later period,Common reference,3%,-0.03,0.03,Other,50 midpoint,Reduced CW spot share,519,282,237,0.5433526011560693,0.45664739884393063
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Alternative.me,11,1,5,0.09090909090909091,0.45454545454545453
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Full EW,11,0,10,0.0,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Full CW,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced EW,11,0,7,0.0,0.6363636363636364
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced CW,11,3,3,0.2727272727272727,0.2727272727272727
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced EW zero volume,11,0,8,0.0,0.7272727272727273
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced CW zero volume,11,0,10,0.0,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced EW spot share,11,0,10,0.0,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,75/25,Reduced CW spot share,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Alternative.me,11,0,0,0.0,0.0
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Full EW,11,0,9,0.0,0.8181818181818182
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Full CW,11,0,10,0.0,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced EW,11,0,3,0.0,0.2727272727272727
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced CW,11,1,2,0.09090909090909091,0.18181818181818182
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced EW zero volume,11,0,7,0.0,0.6363636363636364
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced CW zero volume,11,0,6,0.0,0.5454545454545454
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced EW spot share,11,0,7,0.0,0.6363636363636364
+Later period,Common reference,5%,-0.05,0.05,Loss,90/10,Reduced CW spot share,11,0,10,0.0,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Alternative.me,11,2,9,0.18181818181818182,0.8181818181818182
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Full EW,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Full CW,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW,11,1,10,0.09090909090909091,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW,11,5,6,0.45454545454545453,0.5454545454545454
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW zero volume,11,1,10,0.09090909090909091,0.9090909090909091
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW zero volume,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW spot share,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW spot share,11,0,11,0.0,1.0
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Alternative.me,13,0,7,0.0,0.5384615384615384
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Full EW,13,3,5,0.23076923076923078,0.38461538461538464
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Full CW,13,4,6,0.3076923076923077,0.46153846153846156
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced EW,13,5,2,0.38461538461538464,0.15384615384615385
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced CW,13,10,0,0.7692307692307693,0.0
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced EW zero volume,13,5,3,0.38461538461538464,0.23076923076923078
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced CW zero volume,13,4,3,0.3076923076923077,0.23076923076923078
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced EW spot share,13,6,2,0.46153846153846156,0.15384615384615385
+Later period,Common reference,5%,-0.05,0.05,Gain,75/25,Reduced CW spot share,13,9,1,0.6923076923076923,0.07692307692307693
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Alternative.me,13,0,2,0.0,0.15384615384615385
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Full EW,13,0,4,0.0,0.3076923076923077
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Full CW,13,0,5,0.0,0.38461538461538464
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced EW,13,3,0,0.23076923076923078,0.0
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced CW,13,3,0,0.23076923076923078,0.0
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced EW zero volume,13,2,2,0.15384615384615385,0.15384615384615385
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced CW zero volume,13,1,1,0.07692307692307693,0.07692307692307693
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced EW spot share,13,2,1,0.15384615384615385,0.07692307692307693
+Later period,Common reference,5%,-0.05,0.05,Gain,90/10,Reduced CW spot share,13,2,0,0.15384615384615385,0.0
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Alternative.me,13,3,10,0.23076923076923078,0.7692307692307693
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Full EW,13,4,9,0.3076923076923077,0.6923076923076923
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Full CW,13,4,9,0.3076923076923077,0.6923076923076923
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW,13,9,4,0.6923076923076923,0.3076923076923077
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW,13,12,1,0.9230769230769231,0.07692307692307693
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW zero volume,13,7,6,0.5384615384615384,0.46153846153846156
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW zero volume,13,7,6,0.5384615384615384,0.46153846153846156
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW spot share,13,8,5,0.6153846153846154,0.38461538461538464
+Later period,Common reference,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW spot share,13,10,3,0.7692307692307693,0.23076923076923078
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Alternative.me,579,16,191,0.027633851468048358,0.3298791018998273
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Full EW,579,154,113,0.2659758203799655,0.19516407599309155
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Full CW,579,117,139,0.20207253886010362,0.24006908462867013
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Reduced EW,579,120,123,0.20725388601036268,0.21243523316062177
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Reduced CW,579,66,165,0.11398963730569948,0.2849740932642487
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Reduced EW zero volume,579,127,110,0.21934369602763384,0.18998272884283246
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Reduced CW zero volume,579,73,90,0.12607944732297063,0.15544041450777202
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Reduced EW spot share,579,150,123,0.25906735751295334,0.21243523316062177
+Later period,Common reference,5%,-0.05,0.05,Other,75/25,Reduced CW spot share,579,152,150,0.26252158894645944,0.25906735751295334
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Alternative.me,579,0,30,0.0,0.05181347150259067
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Full EW,579,47,46,0.08117443868739206,0.07944732297063903
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Full CW,579,29,55,0.05008635578583765,0.09499136442141623
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Reduced EW,579,26,45,0.044905008635578586,0.07772020725388601
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Reduced CW,579,11,57,0.018998272884283247,0.09844559585492228
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Reduced EW zero volume,579,23,42,0.039723661485319514,0.07253886010362694
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Reduced CW zero volume,579,0,38,0.0,0.06563039723661486
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Reduced EW spot share,579,27,51,0.046632124352331605,0.08808290155440414
+Later period,Common reference,5%,-0.05,0.05,Other,90/10,Reduced CW spot share,579,29,95,0.05008635578583765,0.16407599309153714
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Alternative.me,579,180,386,0.31088082901554404,0.6666666666666666
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Full EW,579,339,240,0.5854922279792746,0.41450777202072536
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Full CW,579,287,292,0.49568221070811747,0.5043177892918825
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced EW,579,295,284,0.5094991364421416,0.4905008635578584
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced CW,579,244,335,0.4214162348877375,0.5785837651122625
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced EW zero volume,579,317,262,0.5474956822107081,0.4525043177892919
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced CW zero volume,579,321,258,0.5544041450777202,0.44559585492227977
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced EW spot share,579,316,263,0.5457685664939551,0.4542314335060449
+Later period,Common reference,5%,-0.05,0.05,Other,50 midpoint,Reduced CW spot share,579,315,264,0.5440414507772021,0.45595854922279794
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Alternative.me,2,0,1,0.0,0.5
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Full EW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Full CW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced EW,2,0,1,0.0,0.5
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced CW,2,1,0,0.5,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced EW zero volume,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced CW zero volume,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced EW spot share,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,75/25,Reduced CW spot share,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Alternative.me,2,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Full EW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Full CW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced EW,2,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced CW,2,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced EW zero volume,2,0,1,0.0,0.5
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced CW zero volume,2,0,1,0.0,0.5
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced EW spot share,2,0,1,0.0,0.5
+Later period,Common reference,7.5%,-0.075,0.075,Loss,90/10,Reduced CW spot share,2,0,1,0.0,0.5
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Alternative.me,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Full EW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Full CW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW,2,2,0,1.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW zero volume,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW zero volume,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW spot share,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW spot share,2,0,2,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Alternative.me,3,0,2,0.0,0.6666666666666666
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Full EW,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Full CW,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced EW,3,0,1,0.0,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced CW,3,2,0,0.6666666666666666,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced EW zero volume,3,0,2,0.0,0.6666666666666666
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced CW zero volume,3,0,2,0.0,0.6666666666666666
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced EW spot share,3,0,1,0.0,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Gain,75/25,Reduced CW spot share,3,2,1,0.6666666666666666,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Alternative.me,3,0,1,0.0,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Full EW,3,0,2,0.0,0.6666666666666666
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Full CW,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced EW,3,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced CW,3,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced EW zero volume,3,0,1,0.0,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced CW zero volume,3,0,1,0.0,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced EW spot share,3,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,90/10,Reduced CW spot share,3,0,0,0.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Alternative.me,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Full EW,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Full CW,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW,3,1,2,0.3333333333333333,0.6666666666666666
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW,3,3,0,1.0,0.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW zero volume,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW zero volume,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW spot share,3,0,3,0.0,1.0
+Later period,Common reference,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW spot share,3,2,1,0.6666666666666666,0.3333333333333333
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Alternative.me,598,17,200,0.028428093645484948,0.33444816053511706
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Full EW,598,157,123,0.2625418060200669,0.205685618729097
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Full CW,598,121,151,0.20234113712374582,0.2525083612040134
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced EW,598,125,130,0.20903010033444816,0.21739130434782608
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced CW,598,76,168,0.12709030100334448,0.2809364548494983
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced EW zero volume,598,132,117,0.22073578595317725,0.1956521739130435
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced CW zero volume,598,77,99,0.12876254180602006,0.16555183946488294
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced EW spot share,598,156,132,0.2608695652173913,0.22073578595317725
+Later period,Common reference,7.5%,-0.075,0.075,Other,75/25,Reduced CW spot share,598,159,159,0.26588628762541805,0.26588628762541805
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Alternative.me,598,0,31,0.0,0.051839464882943144
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Full EW,598,47,55,0.07859531772575251,0.09197324414715718
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Full CW,598,29,65,0.048494983277591976,0.10869565217391304
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced EW,598,29,48,0.048494983277591976,0.0802675585284281
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced CW,598,15,59,0.02508361204013378,0.09866220735785954
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced EW zero volume,598,25,49,0.04180602006688963,0.08193979933110368
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced CW zero volume,598,1,43,0.0016722408026755853,0.07190635451505016
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced EW spot share,598,29,58,0.048494983277591976,0.09698996655518395
+Later period,Common reference,7.5%,-0.075,0.075,Other,90/10,Reduced CW spot share,598,31,104,0.051839464882943144,0.17391304347826086
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Alternative.me,598,185,400,0.3093645484949833,0.6688963210702341
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Full EW,598,343,255,0.5735785953177257,0.42642140468227424
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Full CW,598,291,307,0.4866220735785953,0.5133779264214047
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW,598,304,294,0.5083612040133779,0.4916387959866221
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW,598,256,342,0.4280936454849498,0.5719063545150501
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW zero volume,598,325,273,0.5434782608695652,0.45652173913043476
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW zero volume,598,328,270,0.5484949832775919,0.451505016722408
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW spot share,598,324,274,0.5418060200668896,0.45819397993311034
+Later period,Common reference,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW spot share,598,323,275,0.540133779264214,0.459866220735786
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Alternative.me,31,3,15,0.0967741935483871,0.4838709677419355
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Full EW,31,2,22,0.06451612903225806,0.7096774193548387
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Full CW,31,1,25,0.03225806451612903,0.8064516129032258
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced EW,31,3,15,0.0967741935483871,0.4838709677419355
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced CW,31,5,7,0.16129032258064516,0.22580645161290322
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced EW zero volume,31,3,16,0.0967741935483871,0.5161290322580645
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced CW zero volume,31,1,20,0.03225806451612903,0.6451612903225806
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced EW spot share,31,3,19,0.0967741935483871,0.6129032258064516
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced CW spot share,31,0,24,0.0,0.7741935483870968
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Alternative.me,31,0,2,0.0,0.06451612903225806
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Full EW,31,1,16,0.03225806451612903,0.5161290322580645
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Full CW,31,0,20,0.0,0.6451612903225806
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced EW,31,2,6,0.06451612903225806,0.1935483870967742
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced CW,31,1,3,0.03225806451612903,0.0967741935483871
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced EW zero volume,31,1,11,0.03225806451612903,0.3548387096774194
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced CW zero volume,31,0,11,0.0,0.3548387096774194
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced EW spot share,31,1,13,0.03225806451612903,0.41935483870967744
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced CW spot share,31,0,21,0.0,0.6774193548387096
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Alternative.me,31,5,25,0.16129032258064516,0.8064516129032258
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Full EW,31,7,24,0.22580645161290322,0.7741935483870968
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Full CW,31,1,30,0.03225806451612903,0.967741935483871
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced EW,31,10,21,0.3225806451612903,0.6774193548387096
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced CW,31,15,16,0.4838709677419355,0.5161290322580645
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced EW zero volume,31,8,23,0.25806451612903225,0.7419354838709677
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced CW zero volume,31,5,26,0.16129032258064516,0.8387096774193549
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced EW spot share,31,7,24,0.22580645161290322,0.7741935483870968
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced CW spot share,31,5,26,0.16129032258064516,0.8387096774193549
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Alternative.me,31,2,15,0.06451612903225806,0.4838709677419355
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Full EW,31,7,9,0.22580645161290322,0.2903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Full CW,31,7,13,0.22580645161290322,0.41935483870967744
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced EW,31,13,4,0.41935483870967744,0.12903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced CW,31,17,1,0.5483870967741935,0.03225806451612903
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced EW zero volume,31,11,5,0.3548387096774194,0.16129032258064516
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced CW zero volume,31,5,5,0.16129032258064516,0.16129032258064516
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced EW spot share,31,14,4,0.45161290322580644,0.12903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced CW spot share,31,19,2,0.6129032258064516,0.06451612903225806
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Alternative.me,31,0,5,0.0,0.16129032258064516
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Full EW,31,0,6,0.0,0.1935483870967742
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Full CW,31,0,7,0.0,0.22580645161290322
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced EW,31,3,2,0.0967741935483871,0.06451612903225806
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced CW,31,4,1,0.12903225806451613,0.03225806451612903
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced EW zero volume,31,2,4,0.06451612903225806,0.12903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced CW zero volume,31,1,2,0.03225806451612903,0.06451612903225806
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced EW spot share,31,3,3,0.0967741935483871,0.0967741935483871
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced CW spot share,31,4,1,0.12903225806451613,0.03225806451612903
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Alternative.me,31,8,22,0.25806451612903225,0.7096774193548387
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Full EW,31,13,18,0.41935483870967744,0.5806451612903226
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Full CW,31,10,21,0.3225806451612903,0.6774193548387096
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced EW,31,22,9,0.7096774193548387,0.2903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced CW,31,27,4,0.8709677419354839,0.12903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced EW zero volume,31,19,12,0.6129032258064516,0.3870967741935484
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced CW zero volume,31,18,13,0.5806451612903226,0.41935483870967744
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced EW spot share,31,22,9,0.7096774193548387,0.2903225806451613
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced CW spot share,31,26,5,0.8387096774193549,0.16129032258064516
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Alternative.me,541,12,173,0.022181146025878003,0.3197781885397412
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Full EW,541,148,97,0.2735674676524954,0.17929759704251386
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Full CW,541,113,118,0.2088724584103512,0.21811460258780038
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced EW,541,109,113,0.20147874306839186,0.2088724584103512
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced CW,541,57,160,0.10536044362292052,0.2957486136783734
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced EW zero volume,541,118,100,0.21811460258780038,0.18484288354898337
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced CW zero volume,541,71,78,0.13123844731977818,0.14417744916820702
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced EW spot share,541,139,112,0.25693160813308685,0.20702402957486138
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced CW spot share,541,142,136,0.26247689463955637,0.2513863216266174
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Alternative.me,541,0,25,0.0,0.04621072088724584
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Full EW,541,46,37,0.08502772643253234,0.06839186691312385
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Full CW,541,29,43,0.053604436229205174,0.07948243992606285
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced EW,541,24,40,0.04436229205175601,0.07393715341959335
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced CW,541,10,55,0.018484288354898338,0.10166358595194085
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced EW zero volume,541,22,36,0.04066543438077634,0.066543438077634
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced CW zero volume,541,0,32,0.0,0.059149722735674676
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced EW spot share,541,25,43,0.04621072088724584,0.07948243992606285
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced CW spot share,541,27,83,0.04990757855822551,0.1534195933456562
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Alternative.me,541,172,358,0.3179297597042514,0.6617375231053605
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Full EW,541,323,218,0.5970425138632163,0.4029574861367837
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Full CW,541,280,261,0.5175600739371534,0.4824399260628466
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced EW,541,273,268,0.5046210720887245,0.4953789279112754
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced CW,541,219,322,0.4048059149722736,0.5951940850277264
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced EW zero volume,541,298,243,0.5508317929759704,0.4491682070240296
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced CW zero volume,541,305,236,0.5637707948243993,0.43622920517560076
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced EW spot share,541,295,246,0.5452865064695009,0.45471349353049906
+Later period,Common reference,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced CW spot share,541,294,247,0.5434380776340111,0.4565619223659889
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Alternative.me,43,4,19,0.09302325581395349,0.4418604651162791
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Full EW,43,2,25,0.046511627906976744,0.5813953488372093
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Full CW,43,1,31,0.023255813953488372,0.7209302325581395
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced EW,43,4,19,0.09302325581395349,0.4418604651162791
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced CW,43,5,9,0.11627906976744186,0.20930232558139536
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced EW zero volume,43,4,20,0.09302325581395349,0.46511627906976744
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced CW zero volume,43,2,30,0.046511627906976744,0.6976744186046512
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced EW spot share,43,3,23,0.06976744186046512,0.5348837209302325
+Later period,Own CDF,3%,-0.03,0.03,Loss,75/25,Reduced CW spot share,43,1,30,0.023255813953488372,0.6976744186046512
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Alternative.me,43,0,2,0.0,0.046511627906976744
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Full EW,43,1,17,0.023255813953488372,0.3953488372093023
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Full CW,43,0,22,0.0,0.5116279069767442
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced EW,43,2,6,0.046511627906976744,0.13953488372093023
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced CW,43,1,3,0.023255813953488372,0.06976744186046512
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced EW zero volume,43,2,13,0.046511627906976744,0.3023255813953488
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced CW zero volume,43,1,22,0.023255813953488372,0.5116279069767442
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced EW spot share,43,1,14,0.023255813953488372,0.32558139534883723
+Later period,Own CDF,3%,-0.03,0.03,Loss,90/10,Reduced CW spot share,43,0,21,0.0,0.4883720930232558
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Alternative.me,43,7,35,0.16279069767441862,0.813953488372093
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Full EW,43,12,31,0.27906976744186046,0.7209302325581395
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Full CW,43,4,39,0.09302325581395349,0.9069767441860465
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW,43,14,29,0.32558139534883723,0.6744186046511628
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW,43,19,24,0.4418604651162791,0.5581395348837209
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW zero volume,43,13,30,0.3023255813953488,0.6976744186046512
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW zero volume,43,7,36,0.16279069767441862,0.8372093023255814
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced EW spot share,43,11,32,0.2558139534883721,0.7441860465116279
+Later period,Own CDF,3%,-0.03,0.03,Loss,50 midpoint,Reduced CW spot share,43,6,37,0.13953488372093023,0.8604651162790697
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Alternative.me,41,3,20,0.07317073170731707,0.4878048780487805
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Full EW,41,8,13,0.1951219512195122,0.3170731707317073
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Full CW,41,8,17,0.1951219512195122,0.4146341463414634
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced EW,41,15,7,0.36585365853658536,0.17073170731707318
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced CW,41,17,3,0.4146341463414634,0.07317073170731707
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced EW zero volume,41,12,7,0.2926829268292683,0.17073170731707318
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced CW zero volume,41,14,11,0.34146341463414637,0.2682926829268293
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced EW spot share,41,16,6,0.3902439024390244,0.14634146341463414
+Later period,Own CDF,3%,-0.03,0.03,Gain,75/25,Reduced CW spot share,41,20,2,0.4878048780487805,0.04878048780487805
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Alternative.me,41,0,6,0.0,0.14634146341463414
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Full EW,41,0,6,0.0,0.14634146341463414
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Full CW,41,0,9,0.0,0.21951219512195122
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced EW,41,3,3,0.07317073170731707,0.07317073170731707
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced CW,41,4,1,0.0975609756097561,0.024390243902439025
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced EW zero volume,41,4,5,0.0975609756097561,0.12195121951219512
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced CW zero volume,41,5,6,0.12195121951219512,0.14634146341463414
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced EW spot share,41,4,3,0.0975609756097561,0.07317073170731707
+Later period,Own CDF,3%,-0.03,0.03,Gain,90/10,Reduced CW spot share,41,8,2,0.1951219512195122,0.04878048780487805
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Alternative.me,41,10,30,0.24390243902439024,0.7317073170731707
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Full EW,41,17,24,0.4146341463414634,0.5853658536585366
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Full CW,41,11,30,0.2682926829268293,0.7317073170731707
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW,41,25,16,0.6097560975609756,0.3902439024390244
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW,41,31,10,0.7560975609756098,0.24390243902439024
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW zero volume,41,23,18,0.5609756097560976,0.43902439024390244
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW zero volume,41,20,21,0.4878048780487805,0.5121951219512195
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced EW spot share,41,27,14,0.6585365853658537,0.34146341463414637
+Later period,Own CDF,3%,-0.03,0.03,Gain,50 midpoint,Reduced CW spot share,41,34,7,0.8292682926829268,0.17073170731707318
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Alternative.me,519,10,164,0.019267822736030827,0.3159922928709056
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Full EW,519,147,90,0.2832369942196532,0.17341040462427745
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Full CW,519,112,108,0.21579961464354527,0.20809248554913296
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced EW,519,106,106,0.20423892100192678,0.20423892100192678
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced CW,519,57,156,0.10982658959537572,0.30057803468208094
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced EW zero volume,519,125,93,0.24084778420038536,0.1791907514450867
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced CW zero volume,519,154,139,0.29672447013487474,0.2678227360308285
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced EW spot share,519,133,103,0.25626204238921,0.19845857418111754
+Later period,Own CDF,3%,-0.03,0.03,Other,75/25,Reduced CW spot share,519,132,124,0.2543352601156069,0.23892100192678228
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Alternative.me,519,0,24,0.0,0.046242774566473986
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Full EW,519,46,36,0.08863198458574181,0.06936416184971098
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Full CW,519,29,39,0.055876685934489405,0.07514450867052024
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced EW,519,24,39,0.046242774566473986,0.07514450867052024
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced CW,519,10,55,0.019267822736030827,0.10597302504816955
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced EW zero volume,519,31,31,0.05973025048169557,0.05973025048169557
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced CW zero volume,519,77,67,0.14836223506743737,0.12909441233140656
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced EW spot share,519,32,31,0.06165703275529865,0.05973025048169557
+Later period,Own CDF,3%,-0.03,0.03,Other,90/10,Reduced CW spot share,519,44,49,0.08477842003853564,0.09441233140655106
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Alternative.me,519,168,340,0.3236994219653179,0.6551059730250481
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Full EW,519,314,205,0.605009633911368,0.394990366088632
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Full CW,519,276,243,0.5317919075144508,0.4682080924855491
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced EW,519,266,253,0.51252408477842,0.48747591522157996
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced CW,519,211,308,0.40655105973025046,0.5934489402697495
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced EW zero volume,519,291,228,0.5606936416184971,0.4393063583815029
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced CW zero volume,519,259,260,0.49903660886319845,0.5009633911368016
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced EW spot share,519,286,233,0.5510597302504817,0.4489402697495183
+Later period,Own CDF,3%,-0.03,0.03,Other,50 midpoint,Reduced CW spot share,519,262,257,0.5048169556840078,0.4951830443159923
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Alternative.me,11,1,5,0.09090909090909091,0.45454545454545453
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Full EW,11,0,10,0.0,0.9090909090909091
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Full CW,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced EW,11,0,7,0.0,0.6363636363636364
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced CW,11,3,3,0.2727272727272727,0.2727272727272727
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced EW zero volume,11,0,8,0.0,0.7272727272727273
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced CW zero volume,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced EW spot share,11,0,10,0.0,0.9090909090909091
+Later period,Own CDF,5%,-0.05,0.05,Loss,75/25,Reduced CW spot share,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Alternative.me,11,0,0,0.0,0.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Full EW,11,0,9,0.0,0.8181818181818182
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Full CW,11,0,10,0.0,0.9090909090909091
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced EW,11,0,3,0.0,0.2727272727272727
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced CW,11,1,2,0.09090909090909091,0.18181818181818182
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced EW zero volume,11,0,7,0.0,0.6363636363636364
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced CW zero volume,11,0,10,0.0,0.9090909090909091
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced EW spot share,11,0,7,0.0,0.6363636363636364
+Later period,Own CDF,5%,-0.05,0.05,Loss,90/10,Reduced CW spot share,11,0,8,0.0,0.7272727272727273
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Alternative.me,11,2,9,0.18181818181818182,0.8181818181818182
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Full EW,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Full CW,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW,11,1,10,0.09090909090909091,0.9090909090909091
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW,11,5,6,0.45454545454545453,0.5454545454545454
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW zero volume,11,1,10,0.09090909090909091,0.9090909090909091
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW zero volume,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced EW spot share,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Loss,50 midpoint,Reduced CW spot share,11,0,11,0.0,1.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Alternative.me,13,0,7,0.0,0.5384615384615384
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Full EW,13,3,5,0.23076923076923078,0.38461538461538464
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Full CW,13,4,6,0.3076923076923077,0.46153846153846156
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced EW,13,5,2,0.38461538461538464,0.15384615384615385
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced CW,13,10,0,0.7692307692307693,0.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced EW zero volume,13,5,3,0.38461538461538464,0.23076923076923078
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced CW zero volume,13,5,5,0.38461538461538464,0.38461538461538464
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced EW spot share,13,6,2,0.46153846153846156,0.15384615384615385
+Later period,Own CDF,5%,-0.05,0.05,Gain,75/25,Reduced CW spot share,13,9,0,0.6923076923076923,0.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Alternative.me,13,0,2,0.0,0.15384615384615385
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Full EW,13,0,4,0.0,0.3076923076923077
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Full CW,13,0,5,0.0,0.38461538461538464
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced EW,13,3,0,0.23076923076923078,0.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced CW,13,3,0,0.23076923076923078,0.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced EW zero volume,13,3,2,0.23076923076923078,0.15384615384615385
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced CW zero volume,13,4,2,0.3076923076923077,0.15384615384615385
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced EW spot share,13,3,0,0.23076923076923078,0.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,90/10,Reduced CW spot share,13,4,0,0.3076923076923077,0.0
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Alternative.me,13,3,10,0.23076923076923078,0.7692307692307693
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Full EW,13,4,9,0.3076923076923077,0.6923076923076923
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Full CW,13,4,9,0.3076923076923077,0.6923076923076923
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW,13,9,4,0.6923076923076923,0.3076923076923077
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW,13,12,1,0.9230769230769231,0.07692307692307693
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW zero volume,13,7,6,0.5384615384615384,0.46153846153846156
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW zero volume,13,7,6,0.5384615384615384,0.46153846153846156
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced EW spot share,13,8,5,0.6153846153846154,0.38461538461538464
+Later period,Own CDF,5%,-0.05,0.05,Gain,50 midpoint,Reduced CW spot share,13,10,3,0.7692307692307693,0.23076923076923078
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Alternative.me,579,16,191,0.027633851468048358,0.3298791018998273
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Full EW,579,154,113,0.2659758203799655,0.19516407599309155
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Full CW,579,117,139,0.20207253886010362,0.24006908462867013
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced EW,579,120,123,0.20725388601036268,0.21243523316062177
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced CW,579,66,165,0.11398963730569948,0.2849740932642487
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced EW zero volume,579,136,109,0.23488773747841105,0.18825561312607944
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced CW zero volume,579,165,164,0.2849740932642487,0.28324697754749567
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced EW spot share,579,146,120,0.25215889464594127,0.20725388601036268
+Later period,Own CDF,5%,-0.05,0.05,Other,75/25,Reduced CW spot share,579,144,145,0.24870466321243523,0.2504317789291883
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Alternative.me,579,0,30,0.0,0.05181347150259067
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Full EW,579,47,46,0.08117443868739206,0.07944732297063903
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Full CW,579,29,55,0.05008635578583765,0.09499136442141623
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced EW,579,26,45,0.044905008635578586,0.07772020725388601
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced CW,579,11,57,0.018998272884283247,0.09844559585492228
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced EW zero volume,579,34,40,0.05872193436960276,0.0690846286701209
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced CW zero volume,579,79,83,0.13644214162348878,0.14335060449050085
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced EW spot share,579,34,41,0.05872193436960276,0.07081174438687392
+Later period,Own CDF,5%,-0.05,0.05,Other,90/10,Reduced CW spot share,579,48,64,0.08290155440414508,0.11053540587219343
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Alternative.me,579,180,386,0.31088082901554404,0.6666666666666666
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Full EW,579,339,240,0.5854922279792746,0.41450777202072536
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Full CW,579,287,292,0.49568221070811747,0.5043177892918825
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced EW,579,295,284,0.5094991364421416,0.4905008635578584
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced CW,579,244,335,0.4214162348877375,0.5785837651122625
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced EW zero volume,579,319,260,0.5509499136442142,0.44905008635578586
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced CW zero volume,579,279,300,0.48186528497409326,0.5181347150259067
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced EW spot share,579,316,263,0.5457685664939551,0.4542314335060449
+Later period,Own CDF,5%,-0.05,0.05,Other,50 midpoint,Reduced CW spot share,579,292,287,0.5043177892918825,0.49568221070811747
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Alternative.me,2,0,1,0.0,0.5
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Full EW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Full CW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced EW,2,0,1,0.0,0.5
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced CW,2,1,0,0.5,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced EW zero volume,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced CW zero volume,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced EW spot share,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,75/25,Reduced CW spot share,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Alternative.me,2,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Full EW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Full CW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced EW,2,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced CW,2,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced EW zero volume,2,0,1,0.0,0.5
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced CW zero volume,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced EW spot share,2,0,1,0.0,0.5
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,90/10,Reduced CW spot share,2,0,1,0.0,0.5
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Alternative.me,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Full EW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Full CW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW,2,2,0,1.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW zero volume,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW zero volume,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced EW spot share,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Loss,50 midpoint,Reduced CW spot share,2,0,2,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Alternative.me,3,0,2,0.0,0.6666666666666666
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Full EW,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Full CW,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced EW,3,0,1,0.0,0.3333333333333333
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced CW,3,2,0,0.6666666666666666,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced EW zero volume,3,0,2,0.0,0.6666666666666666
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced CW zero volume,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced EW spot share,3,0,1,0.0,0.3333333333333333
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,75/25,Reduced CW spot share,3,2,0,0.6666666666666666,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Alternative.me,3,0,1,0.0,0.3333333333333333
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Full EW,3,0,2,0.0,0.6666666666666666
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Full CW,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced EW,3,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced CW,3,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced EW zero volume,3,0,1,0.0,0.3333333333333333
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced CW zero volume,3,0,1,0.0,0.3333333333333333
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced EW spot share,3,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,90/10,Reduced CW spot share,3,0,0,0.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Alternative.me,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Full EW,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Full CW,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW,3,1,2,0.3333333333333333,0.6666666666666666
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW,3,3,0,1.0,0.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW zero volume,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW zero volume,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced EW spot share,3,0,3,0.0,1.0
+Later period,Own CDF,7.5%,-0.075,0.075,Gain,50 midpoint,Reduced CW spot share,3,2,1,0.6666666666666666,0.3333333333333333
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Alternative.me,598,17,200,0.028428093645484948,0.33444816053511706
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Full EW,598,157,123,0.2625418060200669,0.205685618729097
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Full CW,598,121,151,0.20234113712374582,0.2525083612040134
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced EW,598,125,130,0.20903010033444816,0.21739130434782608
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced CW,598,76,168,0.12709030100334448,0.2809364548494983
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced EW zero volume,598,141,116,0.23578595317725753,0.1939799331103679
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced CW zero volume,598,170,175,0.2842809364548495,0.29264214046822745
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced EW spot share,598,152,129,0.25418060200668896,0.2157190635451505
+Later period,Own CDF,7.5%,-0.075,0.075,Other,75/25,Reduced CW spot share,598,151,154,0.2525083612040134,0.25752508361204013
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Alternative.me,598,0,31,0.0,0.051839464882943144
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Full EW,598,47,55,0.07859531772575251,0.09197324414715718
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Full CW,598,29,65,0.048494983277591976,0.10869565217391304
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced EW,598,29,48,0.048494983277591976,0.0802675585284281
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced CW,598,15,59,0.02508361204013378,0.09866220735785954
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced EW zero volume,598,37,47,0.061872909698996656,0.07859531772575251
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced CW zero volume,598,83,92,0.13879598662207357,0.15384615384615385
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced EW spot share,598,37,47,0.061872909698996656,0.07859531772575251
+Later period,Own CDF,7.5%,-0.075,0.075,Other,90/10,Reduced CW spot share,598,52,71,0.08695652173913043,0.11872909698996656
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Alternative.me,598,185,400,0.3093645484949833,0.6688963210702341
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Full EW,598,343,255,0.5735785953177257,0.42642140468227424
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Full CW,598,291,307,0.4866220735785953,0.5133779264214047
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW,598,304,294,0.5083612040133779,0.4916387959866221
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW,598,256,342,0.4280936454849498,0.5719063545150501
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW zero volume,598,327,271,0.5468227424749164,0.4531772575250836
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW zero volume,598,286,312,0.4782608695652174,0.5217391304347826
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced EW spot share,598,324,274,0.5418060200668896,0.45819397993311034
+Later period,Own CDF,7.5%,-0.075,0.075,Other,50 midpoint,Reduced CW spot share,598,300,298,0.5016722408026756,0.4983277591973244
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Alternative.me,31,3,15,0.0967741935483871,0.4838709677419355
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Full EW,31,2,22,0.06451612903225806,0.7096774193548387
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Full CW,31,1,25,0.03225806451612903,0.8064516129032258
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced EW,31,3,15,0.0967741935483871,0.4838709677419355
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced CW,31,5,7,0.16129032258064516,0.22580645161290322
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced EW zero volume,31,3,16,0.0967741935483871,0.5161290322580645
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced CW zero volume,31,1,24,0.03225806451612903,0.7741935483870968
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced EW spot share,31,2,19,0.06451612903225806,0.6129032258064516
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,75/25,Reduced CW spot share,31,0,24,0.0,0.7741935483870968
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Alternative.me,31,0,2,0.0,0.06451612903225806
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Full EW,31,1,16,0.03225806451612903,0.5161290322580645
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Full CW,31,0,20,0.0,0.6451612903225806
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced EW,31,2,6,0.06451612903225806,0.1935483870967742
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced CW,31,1,3,0.03225806451612903,0.0967741935483871
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced EW zero volume,31,2,11,0.06451612903225806,0.3548387096774194
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced CW zero volume,31,1,19,0.03225806451612903,0.6129032258064516
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced EW spot share,31,1,12,0.03225806451612903,0.3870967741935484
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,90/10,Reduced CW spot share,31,0,17,0.0,0.5483870967741935
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Alternative.me,31,5,25,0.16129032258064516,0.8064516129032258
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Full EW,31,7,24,0.22580645161290322,0.7741935483870968
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Full CW,31,1,30,0.03225806451612903,0.967741935483871
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced EW,31,10,21,0.3225806451612903,0.6774193548387096
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced CW,31,15,16,0.4838709677419355,0.5161290322580645
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced EW zero volume,31,8,23,0.25806451612903225,0.7419354838709677
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced CW zero volume,31,5,26,0.16129032258064516,0.8387096774193549
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced EW spot share,31,7,24,0.22580645161290322,0.7741935483870968
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Loss,50 midpoint,Reduced CW spot share,31,5,26,0.16129032258064516,0.8387096774193549
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Alternative.me,31,2,15,0.06451612903225806,0.4838709677419355
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Full EW,31,7,9,0.22580645161290322,0.2903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Full CW,31,7,13,0.22580645161290322,0.41935483870967744
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced EW,31,13,4,0.41935483870967744,0.12903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced CW,31,17,1,0.5483870967741935,0.03225806451612903
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced EW zero volume,31,12,5,0.3870967741935484,0.16129032258064516
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced CW zero volume,31,13,9,0.41935483870967744,0.2903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced EW spot share,31,14,4,0.45161290322580644,0.12903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,75/25,Reduced CW spot share,31,18,1,0.5806451612903226,0.03225806451612903
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Alternative.me,31,0,5,0.0,0.16129032258064516
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Full EW,31,0,6,0.0,0.1935483870967742
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Full CW,31,0,7,0.0,0.22580645161290322
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced EW,31,3,2,0.0967741935483871,0.06451612903225806
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced CW,31,4,1,0.12903225806451613,0.03225806451612903
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced EW zero volume,31,4,4,0.12903225806451613,0.12903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced CW zero volume,31,5,4,0.16129032258064516,0.12903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced EW spot share,31,4,2,0.12903225806451613,0.06451612903225806
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,90/10,Reduced CW spot share,31,7,1,0.22580645161290322,0.03225806451612903
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Alternative.me,31,8,22,0.25806451612903225,0.7096774193548387
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Full EW,31,13,18,0.41935483870967744,0.5806451612903226
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Full CW,31,10,21,0.3225806451612903,0.6774193548387096
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced EW,31,22,9,0.7096774193548387,0.2903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced CW,31,27,4,0.8709677419354839,0.12903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced EW zero volume,31,19,12,0.6129032258064516,0.3870967741935484
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced CW zero volume,31,18,13,0.5806451612903226,0.41935483870967744
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced EW spot share,31,22,9,0.7096774193548387,0.2903225806451613
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Gain,50 midpoint,Reduced CW spot share,31,25,6,0.8064516129032258,0.1935483870967742
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Alternative.me,541,12,173,0.022181146025878003,0.3197781885397412
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Full EW,541,148,97,0.2735674676524954,0.17929759704251386
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Full CW,541,113,118,0.2088724584103512,0.21811460258780038
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced EW,541,109,113,0.20147874306839186,0.2088724584103512
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced CW,541,57,160,0.10536044362292052,0.2957486136783734
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced EW zero volume,541,126,99,0.23290203327171904,0.18299445471349354
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced CW zero volume,541,156,147,0.28835489833641403,0.27171903881700554
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced EW spot share,541,136,109,0.2513863216266174,0.20147874306839186
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,75/25,Reduced CW spot share,541,135,131,0.24953789279112754,0.24214417744916822
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Alternative.me,541,0,25,0.0,0.04621072088724584
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Full EW,541,46,37,0.08502772643253234,0.06839186691312385
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Full CW,541,29,43,0.053604436229205174,0.07948243992606285
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced EW,541,24,40,0.04436229205175601,0.07393715341959335
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced CW,541,10,55,0.018484288354898338,0.10166358595194085
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced EW zero volume,541,31,34,0.05730129390018484,0.06284658040665435
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced CW zero volume,541,77,72,0.1423290203327172,0.133086876155268
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced EW spot share,541,32,34,0.059149722735674676,0.06284658040665435
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,90/10,Reduced CW spot share,541,45,54,0.08317929759704251,0.09981515711645102
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Alternative.me,541,172,358,0.3179297597042514,0.6617375231053605
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Full EW,541,323,218,0.5970425138632163,0.4029574861367837
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Full CW,541,280,261,0.5175600739371534,0.4824399260628466
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced EW,541,273,268,0.5046210720887245,0.4953789279112754
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced CW,541,219,322,0.4048059149722736,0.5951940850277264
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced EW zero volume,541,300,241,0.5545286506469501,0.4454713493530499
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced CW zero volume,541,263,278,0.48613678373382624,0.5138632162661737
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced EW spot share,541,295,246,0.5452865064695009,0.45471349353049906
+Later period,Own CDF,Return tail 5%,-0.03517407296512526,0.038870021111918354,Other,50 midpoint,Reduced CW spot share,541,272,269,0.5027726432532348,0.49722735674676527

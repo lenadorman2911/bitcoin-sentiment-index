@@ -1,0 +1,50 @@
+[
+  {
+    "id": "coincodex_total_daily",
+    "url": "https://coincodex.com/api/v1/assets/get_charts_period?symbol=SUM_ALL_COINS&period=daily&from=2021-11-01&to=2026-08-26",
+    "requested_utc": "2026-12-06T19:52:36.733121+00:00",
+    "authenticated": false,
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "response_url": "https://coincodex.com/api/v1/assets/get_charts_period?symbol=SUM_ALL_COINS&period=daily&from=2021-11-01&to=2026-08-26",
+    "bytes": 60786,
+    "sha256": "670ce5cad4918a60ff83d4875d8e2af032a0ae1f6399b750c49e14c44e0567c3",
+    "file": "coincodex_total_daily.response"
+  },
+  {
+    "id": "coincodex_btc_cap_history",
+    "url": "https://coincodex.com/api/v1/coins/get_coin_history/BTC/2021-11-01/2026-08-26/2000",
+    "requested_utc": "2026-12-06T19:53:21.973479+00:00",
+    "authenticated": false,
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "response_url": "https://coincodex.com/api/v1/coins/get_coin_history/BTC/2021-11-01/2026-08-26/2000",
+    "bytes": 40690,
+    "sha256": "7414c59be69887acf2a3970ed52c39f90a5b443b0c3c799bdd8f3d4580ca3cbd",
+    "file": "coincodex_btc_cap_history.response"
+  },
+  {
+    "id": "coincodex_total_cap_history",
+    "url": "https://coincodex.com/api/v1/coins/get_coin_history/SUM_ALL_COINS/2021-11-01/2026-08-26/2000",
+    "requested_utc": "2026-12-06T19:53:21.974151+00:00",
+    "authenticated": false,
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "response_url": "https://coincodex.com/api/v1/coins/get_coin_history/SUM_ALL_COINS/2021-11-01/2026-08-26/2000",
+    "bytes": 41088,
+    "sha256": "3346ed3f45dbeb2d55dbe9efc888d62e9059f11dda4dfe0024ef8276462a8e07",
+    "file": "coincodex_total_cap_history.response"
+  },
+  {
+    "id": "coincodex_btc_historical_daily",
+    "url": "https://coincodex.com/api/v1/coins/get_historical_data?slug=bitcoin&startDate=2021-11-01&endDate=2026-08-26&frequency=daily",
+    "requested_utc": "2026-12-06T19:56:08.124030+00:00",
+    "authenticated": false,
+    "http_status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "response_url": "https://coincodex.com/api/v1/coins/get_historical_data?slug=bitcoin&startDate=2021-11-01&endDate=2026-08-26&frequency=daily",
+    "bytes": 1148912,
+    "sha256": "da48a6a4aa25729f2302551fb637beaa495bba459ce4d933c36a01366b0264c3",
+    "file": "coincodex_btc_historical_daily.response"
+  }
+]

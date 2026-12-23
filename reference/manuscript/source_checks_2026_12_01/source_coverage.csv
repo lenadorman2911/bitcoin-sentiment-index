@@ -1,0 +1,5 @@
+series,returned_rows,returned_first,returned_last,retained_source_rows,first_retained,last_retained,within_study_n,nonpositive,gaps
+Total nominal USD-pegged supply,3290,2017-11-29,2026-12-01,3193,2017-11-29,2026-08-26,3193,0,0
+Total USD-pegged market value,3290,2017-11-29,2026-12-01,3193,2017-11-29,2026-08-26,3193,0,0
+USDT nominal supply,3290,2017-11-29,2026-12-01,3193,2017-11-29,2026-08-26,3193,0,0
+USDC nominal supply,3004,2018-09-11,2026-12-01,2907,2018-09-11,2026-08-26,2907,0,0

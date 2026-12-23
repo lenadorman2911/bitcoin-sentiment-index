@@ -1,0 +1,209 @@
+panel,window,scope,family,nominal_components,minimum_available,maximum_available,days_incomplete,days_absent,dates
+A full,7,Sample span,Market,5,5,5,0,0,1760
+A full,7,Sample span,Derivatives,3,2,3,6,0,1760
+A full,7,Sample span,Behavioral,4,3,4,111,0,1760
+A full,7,Formal span,Market,5,5,5,0,0,1670
+A full,7,Formal span,Derivatives,3,3,3,0,0,1670
+A full,7,Formal span,Behavioral,4,3,4,97,0,1670
+A full,7,Training,Market,5,5,5,0,0,1157
+A full,7,Training,Derivatives,3,2,3,6,0,1157
+A full,7,Training,Behavioral,4,3,4,111,0,1157
+A full,7,Later evaluation,Market,5,5,5,0,0,603
+A full,7,Later evaluation,Derivatives,3,3,3,0,0,603
+A full,7,Later evaluation,Behavioral,4,4,4,0,0,603
+A full,30,Sample span,Market,5,5,5,0,0,1760
+A full,30,Sample span,Derivatives,3,2,3,29,0,1760
+A full,30,Sample span,Behavioral,4,3,4,283,0,1760
+A full,30,Formal span,Market,5,5,5,0,0,1670
+A full,30,Formal span,Derivatives,3,3,3,0,0,1670
+A full,30,Formal span,Behavioral,4,3,4,236,0,1670
+A full,30,Training,Market,5,5,5,0,0,1157
+A full,30,Training,Derivatives,3,2,3,29,0,1157
+A full,30,Training,Behavioral,4,3,4,283,0,1157
+A full,30,Later evaluation,Market,5,5,5,0,0,603
+A full,30,Later evaluation,Derivatives,3,3,3,0,0,603
+A full,30,Later evaluation,Behavioral,4,4,4,0,0,603
+A full,60,Sample span,Market,5,5,5,0,0,1760
+A full,60,Sample span,Derivatives,3,2,3,59,0,1760
+A full,60,Sample span,Behavioral,4,3,4,392,0,1760
+A full,60,Formal span,Market,5,5,5,0,0,1670
+A full,60,Formal span,Derivatives,3,3,3,0,0,1670
+A full,60,Formal span,Behavioral,4,3,4,302,0,1670
+A full,60,Training,Market,5,5,5,0,0,1157
+A full,60,Training,Derivatives,3,2,3,59,0,1157
+A full,60,Training,Behavioral,4,3,4,392,0,1157
+A full,60,Later evaluation,Market,5,5,5,0,0,603
+A full,60,Later evaluation,Derivatives,3,3,3,0,0,603
+A full,60,Later evaluation,Behavioral,4,4,4,0,0,603
+A full,90,Sample span,Market,5,5,5,0,0,1760
+A full,90,Sample span,Derivatives,3,2,3,89,0,1760
+A full,90,Sample span,Behavioral,4,3,4,452,0,1760
+A full,90,Formal span,Market,5,5,5,0,0,1670
+A full,90,Formal span,Derivatives,3,3,3,0,0,1670
+A full,90,Formal span,Behavioral,4,3,4,362,0,1670
+A full,90,Training,Market,5,5,5,0,0,1157
+A full,90,Training,Derivatives,3,2,3,89,0,1157
+A full,90,Training,Behavioral,4,3,4,452,0,1157
+A full,90,Later evaluation,Market,5,5,5,0,0,603
+A full,90,Later evaluation,Derivatives,3,3,3,0,0,603
+A full,90,Later evaluation,Behavioral,4,4,4,0,0,603
+A reduced,7,Sample span,Market,5,5,5,0,0,1760
+A reduced,7,Sample span,Behavioral,4,3,4,111,0,1760
+A reduced,7,Formal span,Market,5,5,5,0,0,1670
+A reduced,7,Formal span,Behavioral,4,3,4,97,0,1670
+A reduced,7,Training,Market,5,5,5,0,0,1157
+A reduced,7,Training,Behavioral,4,3,4,111,0,1157
+A reduced,7,Later evaluation,Market,5,5,5,0,0,603
+A reduced,7,Later evaluation,Behavioral,4,4,4,0,0,603
+A reduced,30,Sample span,Market,5,5,5,0,0,1760
+A reduced,30,Sample span,Behavioral,4,3,4,283,0,1760
+A reduced,30,Formal span,Market,5,5,5,0,0,1670
+A reduced,30,Formal span,Behavioral,4,3,4,236,0,1670
+A reduced,30,Training,Market,5,5,5,0,0,1157
+A reduced,30,Training,Behavioral,4,3,4,283,0,1157
+A reduced,30,Later evaluation,Market,5,5,5,0,0,603
+A reduced,30,Later evaluation,Behavioral,4,4,4,0,0,603
+A reduced,60,Sample span,Market,5,5,5,0,0,1760
+A reduced,60,Sample span,Behavioral,4,3,4,392,0,1760
+A reduced,60,Formal span,Market,5,5,5,0,0,1670
+A reduced,60,Formal span,Behavioral,4,3,4,302,0,1670
+A reduced,60,Training,Market,5,5,5,0,0,1157
+A reduced,60,Training,Behavioral,4,3,4,392,0,1157
+A reduced,60,Later evaluation,Market,5,5,5,0,0,603
+A reduced,60,Later evaluation,Behavioral,4,4,4,0,0,603
+A reduced,90,Sample span,Market,5,5,5,0,0,1760
+A reduced,90,Sample span,Behavioral,4,3,4,452,0,1760
+A reduced,90,Formal span,Market,5,5,5,0,0,1670
+A reduced,90,Formal span,Behavioral,4,3,4,362,0,1670
+A reduced,90,Training,Market,5,5,5,0,0,1157
+A reduced,90,Training,Behavioral,4,3,4,452,0,1157
+A reduced,90,Later evaluation,Market,5,5,5,0,0,603
+A reduced,90,Later evaluation,Behavioral,4,4,4,0,0,603
+B full,7,Sample span,Market,5,5,5,0,0,1144
+B full,7,Sample span,Derivatives,3,3,3,0,0,1144
+B full,7,Sample span,Behavioral,4,4,4,0,0,1144
+B full,7,Formal span,Market,5,5,5,0,0,1054
+B full,7,Formal span,Derivatives,3,3,3,0,0,1054
+B full,7,Formal span,Behavioral,4,4,4,0,0,1054
+B full,7,Training,Market,5,5,5,0,0,541
+B full,7,Training,Derivatives,3,3,3,0,0,541
+B full,7,Training,Behavioral,4,4,4,0,0,541
+B full,7,Later evaluation,Market,5,5,5,0,0,603
+B full,7,Later evaluation,Derivatives,3,3,3,0,0,603
+B full,7,Later evaluation,Behavioral,4,4,4,0,0,603
+B full,30,Sample span,Market,5,5,5,0,0,1144
+B full,30,Sample span,Derivatives,3,3,3,0,0,1144
+B full,30,Sample span,Behavioral,4,4,4,0,0,1144
+B full,30,Formal span,Market,5,5,5,0,0,1054
+B full,30,Formal span,Derivatives,3,3,3,0,0,1054
+B full,30,Formal span,Behavioral,4,4,4,0,0,1054
+B full,30,Training,Market,5,5,5,0,0,541
+B full,30,Training,Derivatives,3,3,3,0,0,541
+B full,30,Training,Behavioral,4,4,4,0,0,541
+B full,30,Later evaluation,Market,5,5,5,0,0,603
+B full,30,Later evaluation,Derivatives,3,3,3,0,0,603
+B full,30,Later evaluation,Behavioral,4,4,4,0,0,603
+B full,60,Sample span,Market,5,5,5,0,0,1144
+B full,60,Sample span,Derivatives,3,3,3,0,0,1144
+B full,60,Sample span,Behavioral,4,4,4,0,0,1144
+B full,60,Formal span,Market,5,5,5,0,0,1054
+B full,60,Formal span,Derivatives,3,3,3,0,0,1054
+B full,60,Formal span,Behavioral,4,4,4,0,0,1054
+B full,60,Training,Market,5,5,5,0,0,541
+B full,60,Training,Derivatives,3,3,3,0,0,541
+B full,60,Training,Behavioral,4,4,4,0,0,541
+B full,60,Later evaluation,Market,5,5,5,0,0,603
+B full,60,Later evaluation,Derivatives,3,3,3,0,0,603
+B full,60,Later evaluation,Behavioral,4,4,4,0,0,603
+B full,90,Sample span,Market,5,5,5,0,0,1144
+B full,90,Sample span,Derivatives,3,3,3,0,0,1144
+B full,90,Sample span,Behavioral,4,4,4,0,0,1144
+B full,90,Formal span,Market,5,5,5,0,0,1054
+B full,90,Formal span,Derivatives,3,3,3,0,0,1054
+B full,90,Formal span,Behavioral,4,4,4,0,0,1054
+B full,90,Training,Market,5,5,5,0,0,541
+B full,90,Training,Derivatives,3,3,3,0,0,541
+B full,90,Training,Behavioral,4,4,4,0,0,541
+B full,90,Later evaluation,Market,5,5,5,0,0,603
+B full,90,Later evaluation,Derivatives,3,3,3,0,0,603
+B full,90,Later evaluation,Behavioral,4,4,4,0,0,603
+B reduced,7,Sample span,Market,5,5,5,0,0,1144
+B reduced,7,Sample span,Behavioral,4,4,4,0,0,1144
+B reduced,7,Formal span,Market,5,5,5,0,0,1054
+B reduced,7,Formal span,Behavioral,4,4,4,0,0,1054
+B reduced,7,Training,Market,5,5,5,0,0,541
+B reduced,7,Training,Behavioral,4,4,4,0,0,541
+B reduced,7,Later evaluation,Market,5,5,5,0,0,603
+B reduced,7,Later evaluation,Behavioral,4,4,4,0,0,603
+B reduced,30,Sample span,Market,5,5,5,0,0,1144
+B reduced,30,Sample span,Behavioral,4,4,4,0,0,1144
+B reduced,30,Formal span,Market,5,5,5,0,0,1054
+B reduced,30,Formal span,Behavioral,4,4,4,0,0,1054
+B reduced,30,Training,Market,5,5,5,0,0,541
+B reduced,30,Training,Behavioral,4,4,4,0,0,541
+B reduced,30,Later evaluation,Market,5,5,5,0,0,603
+B reduced,30,Later evaluation,Behavioral,4,4,4,0,0,603
+B reduced,60,Sample span,Market,5,5,5,0,0,1144
+B reduced,60,Sample span,Behavioral,4,4,4,0,0,1144
+B reduced,60,Formal span,Market,5,5,5,0,0,1054
+B reduced,60,Formal span,Behavioral,4,4,4,0,0,1054
+B reduced,60,Training,Market,5,5,5,0,0,541
+B reduced,60,Training,Behavioral,4,4,4,0,0,541
+B reduced,60,Later evaluation,Market,5,5,5,0,0,603
+B reduced,60,Later evaluation,Behavioral,4,4,4,0,0,603
+B reduced,90,Sample span,Market,5,5,5,0,0,1144
+B reduced,90,Sample span,Behavioral,4,4,4,0,0,1144
+B reduced,90,Formal span,Market,5,5,5,0,0,1054
+B reduced,90,Formal span,Behavioral,4,4,4,0,0,1054
+B reduced,90,Training,Market,5,5,5,0,0,541
+B reduced,90,Training,Behavioral,4,4,4,0,0,541
+B reduced,90,Later evaluation,Market,5,5,5,0,0,603
+B reduced,90,Later evaluation,Behavioral,4,4,4,0,0,603
+B with futures,7,Sample span,Market,5,5,5,0,0,1144
+B with futures,7,Sample span,Derivatives,4,3,4,6,0,1144
+B with futures,7,Sample span,Behavioral,4,4,4,0,0,1144
+B with futures,7,Formal span,Market,5,5,5,0,0,1054
+B with futures,7,Formal span,Derivatives,4,4,4,0,0,1054
+B with futures,7,Formal span,Behavioral,4,4,4,0,0,1054
+B with futures,7,Training,Market,5,5,5,0,0,541
+B with futures,7,Training,Derivatives,4,3,4,6,0,541
+B with futures,7,Training,Behavioral,4,4,4,0,0,541
+B with futures,7,Later evaluation,Market,5,5,5,0,0,603
+B with futures,7,Later evaluation,Derivatives,4,4,4,0,0,603
+B with futures,7,Later evaluation,Behavioral,4,4,4,0,0,603
+B with futures,30,Sample span,Market,5,5,5,0,0,1144
+B with futures,30,Sample span,Derivatives,4,3,4,29,0,1144
+B with futures,30,Sample span,Behavioral,4,4,4,0,0,1144
+B with futures,30,Formal span,Market,5,5,5,0,0,1054
+B with futures,30,Formal span,Derivatives,4,4,4,0,0,1054
+B with futures,30,Formal span,Behavioral,4,4,4,0,0,1054
+B with futures,30,Training,Market,5,5,5,0,0,541
+B with futures,30,Training,Derivatives,4,3,4,29,0,541
+B with futures,30,Training,Behavioral,4,4,4,0,0,541
+B with futures,30,Later evaluation,Market,5,5,5,0,0,603
+B with futures,30,Later evaluation,Derivatives,4,4,4,0,0,603
+B with futures,30,Later evaluation,Behavioral,4,4,4,0,0,603
+B with futures,60,Sample span,Market,5,5,5,0,0,1144
+B with futures,60,Sample span,Derivatives,4,3,4,59,0,1144
+B with futures,60,Sample span,Behavioral,4,4,4,0,0,1144
+B with futures,60,Formal span,Market,5,5,5,0,0,1054
+B with futures,60,Formal span,Derivatives,4,4,4,0,0,1054
+B with futures,60,Formal span,Behavioral,4,4,4,0,0,1054
+B with futures,60,Training,Market,5,5,5,0,0,541
+B with futures,60,Training,Derivatives,4,3,4,59,0,541
+B with futures,60,Training,Behavioral,4,4,4,0,0,541
+B with futures,60,Later evaluation,Market,5,5,5,0,0,603
+B with futures,60,Later evaluation,Derivatives,4,4,4,0,0,603
+B with futures,60,Later evaluation,Behavioral,4,4,4,0,0,603
+B with futures,90,Sample span,Market,5,5,5,0,0,1144
+B with futures,90,Sample span,Derivatives,4,3,4,89,0,1144
+B with futures,90,Sample span,Behavioral,4,4,4,0,0,1144
+B with futures,90,Formal span,Market,5,5,5,0,0,1054
+B with futures,90,Formal span,Derivatives,4,4,4,0,0,1054
+B with futures,90,Formal span,Behavioral,4,4,4,0,0,1054
+B with futures,90,Training,Market,5,5,5,0,0,541
+B with futures,90,Training,Derivatives,4,3,4,89,0,541
+B with futures,90,Training,Behavioral,4,4,4,0,0,541
+B with futures,90,Later evaluation,Market,5,5,5,0,0,603
+B with futures,90,Later evaluation,Derivatives,4,4,4,0,0,603
+B with futures,90,Later evaluation,Behavioral,4,4,4,0,0,603

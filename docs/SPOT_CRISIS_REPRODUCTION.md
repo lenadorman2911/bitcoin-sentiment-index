@@ -1,6 +1,22 @@
-# Spot volume crisis reproduction
+# Current fixed-weight crisis reproduction
 
-This extension reproduces the six primary component-weighted crisis readings reported in the revised article. It compares the reduced market and behavioral index with its volume-excluded and spot taker-buy replacement variants. All three use Sample A calibration, from 1 November 2021 to 26 August 2026, and a 90-observation normalization window.
+Run `python reproduce_manuscript_crises.py --input data/private/analysis_input.csv --out results/manuscript-crises` from the repository root. The prepared input must match the documented frozen hash. The public spot CSV is already supplied.
+
+The main output is `results/manuscript-crises/outputs/fixed_weight_crisis_2026_11_30/event_results.csv`. Baseline weights, the available-weight denominator and the baseline expanding reference remain fixed. Raw composite values and component contributions are also exported.
+
+| Fixed-weight construction | LUNA | FTX |
+| --- | ---: | ---: |
+| Baseline | 65.55 | 87.92 |
+| Volume contribution set to zero | 2.44 | 28.72 |
+| Replace volume with spot taker-buy share | 0.85 | 6.15 |
+
+These are retrospective diagnostics. The [reproduction guide](MANUSCRIPT_REPRODUCTION.md) documents the full workflow. The separately refitted historical calculation follows below. Its different scores are not errors to overwrite with the fixed-weight values.
+
+---
+
+# Historical refitted-weight spot-volume comparison
+
+This historical extension reproduces six readings using separately re-estimated weights. It does not reproduce the current fixed-weight replacement values 0.85 and 6.15. It compares the reduced market and behavioral index with its volume-excluded and spot taker-buy replacement variants. All three use Sample A calibration, from 1 November 2021 to 26 August 2026, and a 90-observation normalization window.
 
 | Construction | LUNA 11 May 2022 | FTX 8 November 2022 |
 | --- | ---: | ---: |

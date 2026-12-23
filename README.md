@@ -1,96 +1,75 @@
 # Bitcoin sentiment index research code
 
-This repository examines how component selection and weighting affect Bitcoin sentiment indices. It implements family-balanced equal weighting (EW), stress-informed component weighting (CW), and a training-only PCA comparator. Benchmark agreement, crisis interpretation, return associations and investment performance are separate questions.
+Code and numerical references for *Bitcoin Fear and Greed Indices: When Panic Looks Like Greed*. The study distinguishes benchmark agreement, crisis interpretation, return associations, and investment performance.
 
-## What is included
+## Current manuscript workflow
 
-- Portable offline analysis of the corrected common-anchor Google component and frozen legacy Reddit aggregates.
-- The original five sample/specification combinations across normalization windows of 7, 30, 60 and 90 observations.
-- A complete component-exclusion grid: 512 configurations, each evaluated using EW, CW and PCA.
-- VIX-controlled regressions, HC3 and Newey–West inference, ADF and Granger diagnostics, descriptive quantile regressions, crisis readings and fixed event windows.
-- Fixed-training and monthly CW calibration, paired moving-block bootstrap comparisons and Bitcoin/cash allocation tests with transaction costs.
-- Optional direct-return and risk-forecasting extensions.
-- An offline public-index comparison that requires each provider's own file and source metadata.
-- Archived numerical references, unit tests and implementation provenance hashes.
+- [Reproduction commands and input requirements](docs/MANUSCRIPT_REPRODUCTION.md)
+- [Map of Exhibits 1–8, D7 and supplemental results](docs/MANUSCRIPT_RESULTS_MAP.md)
+- [Reviewer guide](docs/REVIEWER_GUIDE.md)
+- [Numerical reference tables](reference/manuscript/README.md)
+- [Verification scope and results](docs/MANUSCRIPT_VERIFICATION.md)
 
-This is research software, not an investment recommendation or a production trading system. The historical holdout has already been examined; it is not a new untouched confirmation sample. Data-publication vintages and real-time execution feasibility are not established.
+The fixed-weight crisis diagnostic retains the original weights, available-weight denominator, and baseline percentile reference. Replacing unsigned volume with spot taker-buy share changes the reduced CW scores from 65.55 to 0.85 during LUNA and from 87.92 to 6.15 during FTX. These are retrospective component diagnostics.
 
-## Setup
+The investment extension covers sixty strategies across five index methods, four allocation rules, and three decision schedules. The central daily 25/75 comparison includes 15-basis-point one-way frictions and a lagged SOFR cash proxy. It is distinct from the earlier median-switching workflow.
 
-Python 3.11 is the recommended release environment. From the repository directory:
+Full numerical association coefficients, standard errors, confidence intervals, multiplicity families, and forecast metrics are available in the reference tables. D7 contains 45 fitted association tests. E2 contains 45 frozen primary forecast models with numerical conditional intervals. These are different evaluations.
 
-```bash
+## Setup and public checks
+
+Use the dependency versions in `requirements-tested.txt`. The verification report identifies the local platform actually tested.
+
+```sh
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-tested.txt
 python -m unittest discover -s tests -v
+python -m unittest discover -s reproduction/spot_crisis -p 'test_*.py' -v
+python scripts/check_public_components.py
+python data/public/binance_spot/verify.py
+python verify_manuscript_references.py
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate` instead.
+On Windows, activate with `.venv\Scripts\activate`.
 
-## Required frozen input
+## Run the fixed-weight crisis diagnostic
 
-The analysis starts from a prepared daily CSV, not fresh API downloads. The required snapshot has 3,297 dates from 17 August 2017 to 26 August 2026. Its SHA-256 is recorded in `data/input_manifest.json`. A hash mismatch stops the run. The Google ratio covers 4 August 2021 onward; earlier Google-ratio values remain missing. Reddit is the frozen legacy aggregate, not a newly collected or rescored history.
+```sh
+python reproduce_manuscript_crises.py --input data/private/analysis_input.csv --out results/manuscript-crises
+```
 
-**The input is not distributed in this release.** It combines third-party sources whose redistribution conditions need separate review. Obtaining an authorized copy of the identified snapshot is a prerequisite for exact numerical reproduction. There is no public download link in this version. Raw Reddit texts, API caches, manuscripts and personal documents are not included. See `DATA_DISTRIBUTION.md` for the current release boundary.
+The authorized prepared input must match `data/input_manifest.json`. The public Binance spot CSV is supplied. This focused command needs no SOFR file.
 
-Place an authorized copy at `data/private/analysis_input.csv` or supply another location with `--input`. This directory is ignored by Git.
+## Run the ordered extensions
 
-## Run without changing inputs or earlier results
+```sh
+python run_research_extensions.py --input data/private/analysis_input.csv --sofr-response /authorized/sofr_official_response.json --out results/research
+```
 
-Every output path must be a new directory. The offline analysis makes no network requests and checks that its input hash remains unchanged.
+The command runs nine stages using explicit frozen inputs and earlier outputs from that same run. Optional source-snapshot and provider stages, and the separate capitalization-dominance addendum, are documented in the [reproduction guide](docs/MANUSCRIPT_REPRODUCTION.md). Every output directory must be new.
 
-```bash
-python run_analysis.py --input data/private/analysis_input.csv --output results/check-input --mode validate
+## Data boundary
+
+Selected [Wikipedia, Google Trends and Alternative.me components](data/public/README.md) and [Binance spot inputs](data/public/binance_spot/README.md) are public under their source terms. [CW parameters](docs/CW_BASELINE_WEIGHTS.md) and [36 Reddit dictionary additions](docs/REDDIT_LEXICON.md) are documented separately.
+
+The complete prepared input, private provider histories, raw Reddit text, access manifests, and response caches are not bundled. Redistribution permissions have not been established for every combined source. Reviewers can contact the manuscript's corresponding author to discuss permitted access. No authorization to transfer all inputs is implied. A fresh live collection is a different data vintage.
+
+Selected author-generated summary tables are included. Daily calculated index values, signals, portfolio paths, and forecast ledgers are generated by the authorized local workflow. This update does not bundle those private-run files.
+
+## Interpretation and historical workflows
+
+The later period was already examined. Neither expanding ranks nor training-only coefficients eliminate component-selection uncertainty or establish historical publication vintages. Benchmark alignment is not sentiment validation. No consistently superior investment strategy is claimed.
+
+Original commands remain available:
+
+```sh
 python run_analysis.py --input data/private/analysis_input.csv --output results/baseline --mode baseline
 python run_analysis.py --input data/private/analysis_input.csv --output results/full --mode full
 ```
 
-The baseline run checks the original configurations against archived calibration parameters and investment metrics, including future-information perturbation checks. Full mode runs the component grid, statistics, monthly calibration and bootstrap. It can take substantially longer and uses four worker processes for statistical jobs. Optional extensions are requested with `--mode full --forecast-extensions` and include a large risk bootstrap. Running only baseline does not reproduce every manuscript table.
-
-The portable full workflow, including the forecasting extensions, completed locally on 24 October 2026. Twenty-four numerical output files were compared with the archived calculations and passed the stated tolerances. Code comments and docstrings were removed in a separate release copy; its executable syntax tree is unchanged apart from docstrings. Unit tests and the baseline integration check also passed on that cleaned copy. See `VALIDATION.md` and `validation_results.json`.
-
-## Methods and outputs
-
-CW weights use absolute Spearman correlations with next-day absolute log returns on upper-decile stress dates. Component direction is assigned separately. Fixed chronological training ends on 31 December 2024; the common index holdout is 1 January 2025–26 August 2026. Investment returns cover 4 January 2025–26 August 2026. A and B identify different calibration histories, not independent holdout periods.
-
-Formal regressions use unranked composite indices. Expanding percentile scores are for display and crisis descriptions. EW averages available components within each family and then available family means. CW renormalizes available weights each day. PCA uses complete cases, training-only scaling and orientation against training EW.
-
-`reference/` contains archived author-generated summaries, not raw provider histories. Full-grid correlation summaries use common PCA-complete dates and should not be confused with available-case EW correlations. Full-mode results are exploratory across many configurations; preserve the reported multiplicity families rather than choosing the best observed specification.
-
-## Public-index comparisons
-
-Supply a private directory with a `providers.json` list. Each record needs `name`, `file`, `source_url` and `collection_method`. Each CSV must contain ISO `date` and numeric `value` columns, unique dates, and no missing values. Every provider needs a distinct file. Chart-read approximations and short direct collections must be labelled in the metadata.
-
-```bash
-python compare_public_indices.py --input-dir data/private/public-indices --output results/public-indices
-```
-
-These inputs are not included. Old public-index matrices and manuscript figures are not distributed as verified reference outputs in this release. This command does not automatically update a manuscript.
-
-## Collection and data preparation
-
-The optional Google collector documents the common-anchor procedure. A live query is a new retrieval vintage and is not guaranteed to reproduce historical observations. The legacy Reddit scoring excerpt documents the archived definition but does not regenerate the frozen snapshot. The remaining raw-source collection and merge pipeline is not yet packaged as an end-to-end public workflow. This release must not be described as reproduction from raw downloads alone.
+The original full expanded suite, historical refitted-weight crisis script, and optional LP quantile companion are separate workflows. Historical investment metrics are not the current 25/75/SOFR results. Original 30-day VIX regressions use unranked composites, while the extended controlled-level tests use fixed-reference scores. The [historical README](docs/HISTORICAL_README.md) and [numerical-companion note](docs/NUMERICAL_CANDIDATE.md) preserve earlier specifications and their limits. The current verification does not claim to rerun the entire historical expanded/LP suite.
 
 ## License and citation
 
-Original project code is provided under MIT; see `LICENSE`. Third-party software and datasets retain their own terms. No license to redistribute third-party data is implied. Please cite the software using `CITATION.cff`; an article DOI can be added after publication. Citation is requested but is not a condition added to MIT.
-
-## Reviewer guide
-
-- [Reproducibility guide for reviewers](docs/REVIEWER_GUIDE.md)
-- [CW weights for all original specifications](docs/CW_BASELINE_WEIGHTS.md)
-- [Reddit lexicon: all 36 additions and scores](docs/REDDIT_LEXICON.md)
-
-
-## Spot crisis reproduction
-
-[Spot crisis reproduction](docs/SPOT_CRISIS_REPRODUCTION.md)
-
-This supplement to the earlier documentation reproduces the retrospective LUNA and FTX crisis diagnostics using historical Bitcoin spot taker-buy volume.
-
-## Public spot-volume data
-
-[Frozen Binance spot volume and taker-buy share](data/public/binance_spot/README.md)
-
-The public CSV provides the spot-volume input for the retrospective LUNA and FTX diagnostic. Source attribution, changes, and the CC BY-NC-SA 4.0 data license are documented beside the file. The complete prepared input is still required for the other index components.
+Original project code is MIT-licensed. Third-party datasets and software retain their own terms. Cite the software using `CITATION.cff`. `MANUSCRIPT_SNAPSHOT.json` identifies the document copies used for alignment, and `MANUSCRIPT_RELEASE_MANIFEST.json` identifies this package. Historical manifests retain their earlier scope and do not describe the current package.

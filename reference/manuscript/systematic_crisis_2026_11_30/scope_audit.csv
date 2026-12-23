@@ -1,0 +1,3 @@
+scope,start,end,calibration_end,requested_days,common_days,jointly_excluded_days,loss_days,gain_days,min_full_components,min_reduced_components
+Retrospective,2021-11-01,2026-08-26,2026-08-26,1760,1760,0,60,60,10,8
+Later period,2025-01-01,2026-08-26,2024-12-31,603,603,0,11,13,12,9

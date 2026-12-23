@@ -1,0 +1,25 @@
+{
+  "manuscript_title": "Bitcoin Fear and Greed Indices: When Panic Looks Like Greed",
+  "main_exhibits": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "supplemental_primary_regression_exhibit": "D7",
+  "main_pages_in_LibreOffice": 26,
+  "supplement_pages_in_LibreOffice": 21,
+  "documents": {
+    "2026_cryptoindexDormanAlon_JAI.docx": {
+      "sha256": "9164d8dd610e1c9cbee7b019278a83a053f16dbc511d1105cc6634cff28e44fd"
+    },
+    "2026_cryptoindexDormanAlon_Supplemental_Material.docx": {
+      "sha256": "dddca51328e361f861273f32adc50a1f60f0e2aefea8d1474850442dc0be178b"
+    }
+  },
+  "documents_not_bundled": true
+}

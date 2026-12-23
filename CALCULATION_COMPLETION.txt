@@ -1,0 +1,33 @@
+Historical preparation record. Current instructions: docs/MANUSCRIPT_REPRODUCTION.md.
+
+Local calculation completion candidate
+
+The optional provider stage now requires thirteen distinct frozen provider or
+comparator files and three earlier snapshots. Bitcoin Magazine Pro is excluded
+because the original retained values cannot be authenticated. No Alternative.me
+copy or any other replacement is accepted as BMP.
+
+The primary publication view retains approximate CoinGlass chart readings with
+explicit labeling. A separate view excludes CoinGlass too. Pairwise overlap
+dates, exact-match counts and non-rounded coefficients are preserved. Removing
+these records does not change any other retained provider pair.
+
+The ten other research stages retain their previous specifications. The old
+release manifests describe the historical release, not this modified candidate.
+The independently generated delivery manifest identifies this exact copy.
+
+This is not an uploaded release or a manuscript update. No private provider
+histories, private combined dataset or local manifest paths are included in the
+deliverable archive. Full reproduction still requires authorized frozen inputs.
+
+Continuous actual liquidation histories and stablecoin exchange flows remain
+untested without suitable inputs. Supply growth and spot taker-buy share are
+separately defined checks, not substitutes for those data.
+
+After the eleven-stage verification, an additional public-source search located
+daily Bitcoin and total crypto market capitalizations at CoinCodex. A separate
+fixed-weight diagnostic is provided alongside this candidate, under
+dominance_addendum/. It does not change the eleven-stage baseline or replace
+the retained private input. Its protocol, source checks and independent scalar
+audit are separate. It is an exploratory current-vintage check, not a new
+untouched holdout. The daily source histories are not included in this archive.

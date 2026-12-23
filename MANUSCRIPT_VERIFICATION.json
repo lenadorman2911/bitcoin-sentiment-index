@@ -1,0 +1,108 @@
+{
+  "status": "passed_local_verification",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.0.2",
+      "pandas": "2.3.3",
+      "scipy": "1.13.1",
+      "statsmodels": "0.14.6",
+      "packaging": "26.4",
+      "patsy": "1.0.3",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "tzdata": "2026.6"
+    }
+  },
+  "unit_tests_passed": 32,
+  "historical_spot_unit_tests_passed": 4,
+  "ordered_stages_passed": 11,
+  "stage_execution": [
+    {
+      "stage": "fixed_weight_crisis_2026_11_30",
+      "returncode": 0,
+      "elapsed_seconds": 0.7628277079202235,
+      "script_sha256": "003fae92e1674d3174b482132a351b732afac213e48a11125479ffde5d1a1f15"
+    },
+    {
+      "stage": "investment_extension_2026_11_30",
+      "returncode": 0,
+      "elapsed_seconds": 7.749211790971458,
+      "script_sha256": "0e1c8b35162a69306e2bd3585eaee377a1c039c20f179b8b9607bd2c89a8139a"
+    },
+    {
+      "stage": "systematic_crisis_2026_11_30",
+      "returncode": 0,
+      "elapsed_seconds": 2.050064167007804,
+      "script_sha256": "00dad3c03603d808414808608da7fd9ed4f3cb53f347325503b544368acfc93e"
+    },
+    {
+      "stage": "weight_stability_2026_11_30",
+      "returncode": 0,
+      "elapsed_seconds": 14.622700833017007,
+      "script_sha256": "80e60d8952f2b0b1db929a2eb688e091c27dcdfc85131cb7521a3c649a9364d8"
+    },
+    {
+      "stage": "coverage_missingness_2026_11_30",
+      "returncode": 0,
+      "elapsed_seconds": 2.7840486250352114,
+      "script_sha256": "e76aaae05a5df3a73b7e7622d409309b1666e094951144cc9e74ce141a702c3d"
+    },
+    {
+      "stage": "directional_index_2026_12_01",
+      "returncode": 0,
+      "elapsed_seconds": 1.83744991698768,
+      "script_sha256": "c3114212c672e2709981a977d20cd5826cd810646d6c44a1542d665f8b70232d"
+    },
+    {
+      "stage": "forward_returns_2026_12_01",
+      "returncode": 0,
+      "elapsed_seconds": 6.301336582982913,
+      "script_sha256": "80d040ada153347c79c473ebc20bfce4967833e827e174f032ccc6f6aa14566f"
+    },
+    {
+      "stage": "sample_regime_2026_12_01",
+      "returncode": 0,
+      "elapsed_seconds": 5.973116291919723,
+      "script_sha256": "8346e253ca142e8e051d113bf879c03c207bf694e5158730b07a052aaea58f68"
+    },
+    {
+      "stage": "remaining_diagnostics_2026_12_01",
+      "returncode": 0,
+      "elapsed_seconds": 3.541066874982789,
+      "script_sha256": "a8d50d3f3d721f4d268fa351b07e0af7c09a9d5c4aa4e5a0c4ceeb32b0ff4e4f"
+    },
+    {
+      "stage": "source_checks_2026_12_01",
+      "returncode": 0,
+      "elapsed_seconds": 2.8150612500030547,
+      "script_sha256": "e6c0c6861933be0f41d6fd558dcc5f8a386a1069e8cd93016f64c04879ef01e4"
+    },
+    {
+      "stage": "provider_checks_2026_12_03",
+      "returncode": 0,
+      "elapsed_seconds": 0.5595031250268221,
+      "script_sha256": "c227d5108392b83c88f53062a7e9e00546e8ba5aaf17a788fc800285223ae7e6"
+    }
+  ],
+  "matched_csv_files": 117,
+  "matched_rows": 787761,
+  "numeric_comparison_absolute_tolerance": 1e-10,
+  "numeric_comparison_relative_tolerance": 1e-08,
+  "integer_counts_and_keys_exact": true,
+  "public_source_summary_files_compared_with_final_runs": 71,
+  "document_reference_values_checked": 397,
+  "focused_fixed_weight_command_passed": true,
+  "public_component_check_passed": true,
+  "public_spot_rows_verified": 3297,
+  "protected_numerical_input_files_unchanged": 22,
+  "private_histories_or_combined_input_bundled": false,
+  "scope_limits": [
+    "Existing isolated environment reused; no fresh dependency download/install in this session.",
+    "The original expanded historical suite and full LP quantile companion were not rerun in full by this update.",
+    "Finished Word/Excel charts are separate from the numerical package.",
+    "GitHub Actions and remote publication have not yet been executed for this candidate.",
+    "Numerical agreement does not validate sentiment, historical publication vintages or investment superiority."
+  ]
+}

@@ -1,3 +1,5 @@
+Historical update note. For the current manuscript use docs/MANUSCRIPT_REPRODUCTION.md and docs/MANUSCRIPT_RESULTS_MAP.md.
+
 # Spot crisis reproduction update
 
 This additive update packages the historical spot taker-buy diagnostic in the revised Bitcoin sentiment article. Copy the `reproduction/spot_crisis/` directory and the three new `docs/` files into the repository. No existing analysis script needs replacement.

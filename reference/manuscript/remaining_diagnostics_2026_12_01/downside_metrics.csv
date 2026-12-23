@@ -1,0 +1,97 @@
+window,method,scope,variant,n,reference_correlation,loss_days,high_on_loss,gain_days,low_on_gain
+7,Full EW,Formal retrospective,Baseline,1670,-0.003410321386117712,50,1,59,24
+7,Full EW,Formal retrospective,Baseline reference,1670,-0.004527780928588701,50,1,59,18
+7,Full EW,Formal retrospective,Own reference,1670,-0.003476271189229599,50,1,59,18
+7,Full EW,Later evaluation,Baseline,603,0.09825306403169214,11,0,13,4
+7,Full EW,Later evaluation,Baseline reference,603,0.09702578797597533,11,0,13,4
+7,Full EW,Later evaluation,Own reference,603,0.0965049644880619,11,0,13,4
+7,Full CW,Formal retrospective,Baseline,1670,-0.007516397692197339,50,1,59,14
+7,Full CW,Formal retrospective,Baseline reference,1670,-0.006268459765308449,50,1,59,7
+7,Full CW,Formal retrospective,Own reference,1670,-0.005270611752493635,50,1,59,5
+7,Full CW,Later evaluation,Baseline,603,0.09411979703008587,11,0,13,3
+7,Full CW,Later evaluation,Baseline reference,603,0.08895027146410629,11,0,13,3
+7,Full CW,Later evaluation,Own reference,603,0.0895665864655499,11,0,13,1
+7,Reduced EW,Formal retrospective,Baseline,1670,0.01558966745479621,50,3,59,3
+7,Reduced EW,Formal retrospective,Baseline reference,1670,0.01175524656879323,50,1,59,1
+7,Reduced EW,Formal retrospective,Own reference,1670,0.014243789475216937,50,1,59,1
+7,Reduced EW,Later evaluation,Baseline,603,0.12827595916448575,11,0,13,1
+7,Reduced EW,Later evaluation,Baseline reference,603,0.11815912785421322,11,0,13,1
+7,Reduced EW,Later evaluation,Own reference,603,0.12174082264704494,11,0,13,1
+7,Reduced CW,Formal retrospective,Baseline,1670,0.0005818866590237822,50,1,59,3
+7,Reduced CW,Formal retrospective,Baseline reference,1670,-0.0039508638656961,50,1,59,2
+7,Reduced CW,Formal retrospective,Own reference,1670,-0.003191374168764644,50,1,59,1
+7,Reduced CW,Later evaluation,Baseline,603,0.09160264551620464,11,0,13,1
+7,Reduced CW,Later evaluation,Baseline reference,603,0.08243514544398585,11,0,13,1
+7,Reduced CW,Later evaluation,Own reference,603,0.08201375529095935,11,0,13,1
+30,Full EW,Formal retrospective,Baseline,1670,0.0418014917211409,50,2,59,26
+30,Full EW,Formal retrospective,Baseline reference,1670,0.049286480970607366,50,1,59,21
+30,Full EW,Formal retrospective,Own reference,1670,0.050254769501237556,50,1,59,21
+30,Full EW,Later evaluation,Baseline,603,0.22990740458150777,11,0,13,5
+30,Full EW,Later evaluation,Baseline reference,603,0.21362447031442094,11,0,13,3
+30,Full EW,Later evaluation,Own reference,603,0.2135972521423265,11,0,13,3
+30,Full CW,Formal retrospective,Baseline,1670,0.05672550979369829,50,1,59,25
+30,Full CW,Formal retrospective,Baseline reference,1670,0.06778845763565201,50,0,59,23
+30,Full CW,Formal retrospective,Own reference,1670,0.06770046268064167,50,0,59,23
+30,Full CW,Later evaluation,Baseline,603,0.22872325914383954,11,0,13,4
+30,Full CW,Later evaluation,Baseline reference,603,0.2058817987340383,11,0,13,4
+30,Full CW,Later evaluation,Own reference,603,0.2046323624879266,11,0,13,4
+30,Reduced EW,Formal retrospective,Baseline,1670,0.0756457359760532,50,5,59,8
+30,Reduced EW,Formal retrospective,Baseline reference,1670,0.07989454518170247,50,3,59,6
+30,Reduced EW,Formal retrospective,Own reference,1670,0.08171013779350353,50,3,59,4
+30,Reduced EW,Later evaluation,Baseline,603,0.24348225209056093,11,0,13,3
+30,Reduced EW,Later evaluation,Baseline reference,603,0.21360520661095098,11,0,13,2
+30,Reduced EW,Later evaluation,Own reference,603,0.21432253295162232,11,0,13,0
+30,Reduced CW,Formal retrospective,Baseline,1670,0.07916808649820568,50,10,59,5
+30,Reduced CW,Formal retrospective,Baseline reference,1670,0.08041846077099653,50,8,59,4
+30,Reduced CW,Formal retrospective,Own reference,1670,0.08114174717384022,50,8,59,2
+30,Reduced CW,Later evaluation,Baseline,603,0.19835751484668102,11,1,13,0
+30,Reduced CW,Later evaluation,Baseline reference,603,0.16079254250225866,11,1,13,0
+30,Reduced CW,Later evaluation,Own reference,603,0.15972226432420006,11,1,13,0
+60,Full EW,Formal retrospective,Baseline,1670,0.1017484689527285,50,2,59,23
+60,Full EW,Formal retrospective,Baseline reference,1670,0.10497409040486341,50,1,59,23
+60,Full EW,Formal retrospective,Own reference,1670,0.10469217622637476,50,1,59,23
+60,Full EW,Later evaluation,Baseline,603,0.3769182049801264,11,0,13,4
+60,Full EW,Later evaluation,Baseline reference,603,0.331775480086969,11,0,13,4
+60,Full EW,Later evaluation,Own reference,603,0.3316194531335602,11,0,13,4
+60,Full CW,Formal retrospective,Baseline,1670,0.10159001394893119,50,3,59,21
+60,Full CW,Formal retrospective,Baseline reference,1670,0.1029463051685023,50,4,59,20
+60,Full CW,Formal retrospective,Own reference,1670,0.10312323732269377,50,4,59,20
+60,Full CW,Later evaluation,Baseline,603,0.3024377232302486,11,0,13,4
+60,Full CW,Later evaluation,Baseline reference,603,0.2814160009179039,11,0,13,4
+60,Full CW,Later evaluation,Own reference,603,0.2803255430152274,11,0,13,4
+60,Reduced EW,Formal retrospective,Baseline,1670,0.1457598412437981,50,6,59,9
+60,Reduced EW,Formal retrospective,Baseline reference,1670,0.14402233889554683,50,5,59,7
+60,Reduced EW,Formal retrospective,Own reference,1670,0.14410912474516518,50,5,59,7
+60,Reduced EW,Later evaluation,Baseline,603,0.3433199495047011,11,0,13,2
+60,Reduced EW,Later evaluation,Baseline reference,603,0.28165873803662234,11,0,13,1
+60,Reduced EW,Later evaluation,Own reference,603,0.27908060367132587,11,0,13,1
+60,Reduced CW,Formal retrospective,Baseline,1670,0.09699941294367131,50,17,59,2
+60,Reduced CW,Formal retrospective,Baseline reference,1670,0.09569334736562847,50,16,59,2
+60,Reduced CW,Formal retrospective,Own reference,1670,0.09621673229344159,50,16,59,2
+60,Reduced CW,Later evaluation,Baseline,603,0.16417509867756536,11,3,13,0
+60,Reduced CW,Later evaluation,Baseline reference,603,0.13962839174874414,11,3,13,0
+60,Reduced CW,Later evaluation,Own reference,603,0.13931437981752773,11,3,13,0
+90,Full EW,Formal retrospective,Baseline,1670,0.13026573384064094,50,3,59,24
+90,Full EW,Formal retrospective,Baseline reference,1670,0.14514221468702448,50,3,59,23
+90,Full EW,Formal retrospective,Own reference,1670,0.14427694634916552,50,3,59,23
+90,Full EW,Later evaluation,Baseline,603,0.4685810658960922,11,0,13,5
+90,Full EW,Later evaluation,Baseline reference,603,0.42850003557011546,11,0,13,5
+90,Full EW,Later evaluation,Own reference,603,0.4272457449556015,11,0,13,5
+90,Full CW,Formal retrospective,Baseline,1670,0.15006254057649412,50,2,59,28
+90,Full CW,Formal retrospective,Baseline reference,1670,0.1566280976099083,50,3,59,27
+90,Full CW,Formal retrospective,Own reference,1670,0.15731005628013242,50,3,59,27
+90,Full CW,Later evaluation,Baseline,603,0.3950336051444474,11,0,13,6
+90,Full CW,Later evaluation,Baseline reference,603,0.37855254603356797,11,0,13,6
+90,Full CW,Later evaluation,Own reference,603,0.3802594911005244,11,0,13,6
+90,Reduced EW,Formal retrospective,Baseline,1670,0.18755004830401686,50,8,59,7
+90,Reduced EW,Formal retrospective,Baseline reference,1670,0.20225180910910245,50,7,59,7
+90,Reduced EW,Formal retrospective,Own reference,1670,0.20295566548514654,50,7,59,7
+90,Reduced EW,Later evaluation,Baseline,603,0.4260101367505118,11,0,13,2
+90,Reduced EW,Later evaluation,Baseline reference,603,0.373672606214647,11,0,13,2
+90,Reduced EW,Later evaluation,Own reference,603,0.3737523830649743,11,0,13,2
+90,Reduced CW,Formal retrospective,Baseline,1670,0.14089137669608284,50,24,59,2
+90,Reduced CW,Formal retrospective,Baseline reference,1670,0.14605750497923048,50,22,59,2
+90,Reduced CW,Formal retrospective,Own reference,1670,0.1468214295258088,50,22,59,2
+90,Reduced CW,Later evaluation,Baseline,603,0.2316953438433234,11,3,13,0
+90,Reduced CW,Later evaluation,Baseline reference,603,0.21661017480666994,11,3,13,0
+90,Reduced CW,Later evaluation,Own reference,603,0.21771747558792398,11,3,13,0

@@ -1,0 +1,19 @@
+scope,method,high_on_loss,ci_lower,ci_upper,valid_draws,draws,block_days
+Retrospective,Alternative.me,0.1,0.0,0.2554564172958138,4999,4999,60
+Retrospective,Full EW,0.016666666666666666,0.0,0.05555555555555555,4999,4999,60
+Retrospective,Full CW,0.016666666666666666,0.0,0.05555555555555555,4999,4999,60
+Retrospective,Reduced EW,0.06666666666666667,0.011351010101010101,0.15,4999,4999,60
+Retrospective,Reduced CW,0.15,0.05660377358490566,0.2800350877192984,4999,4999,60
+Retrospective,Reduced EW zero volume,0.05,0.0,0.12,4999,4999,60
+Retrospective,Reduced CW zero volume,0.05,0.0,0.11627906976744186,4999,4999,60
+Retrospective,Reduced EW spot share,0.03333333333333333,0.0,0.09803921568627451,4999,4999,60
+Retrospective,Reduced CW spot share,0.05,0.0,0.13043478260869565,4999,4999,60
+Later period,Alternative.me,0.09090909090909091,0.0,0.4,4999,4999,60
+Later period,Full EW,0.0,0.0,0.0,4999,4999,60
+Later period,Full CW,0.0,0.0,0.0,4999,4999,60
+Later period,Reduced EW,0.0,0.0,0.0,4999,4999,60
+Later period,Reduced CW,0.2727272727272727,0.0,0.5333333333333333,4999,4999,60
+Later period,Reduced EW zero volume,0.0,0.0,0.0,4999,4999,60
+Later period,Reduced CW zero volume,0.0,0.0,0.0,4999,4999,60
+Later period,Reduced EW spot share,0.0,0.0,0.0,4999,4999,60
+Later period,Reduced CW spot share,0.0,0.0,0.0,4999,4999,60
